@@ -1,143 +1,24 @@
 [
   {
-    "id": "jobicy-ba985c1fd550",
-    "title": "Director of Demand Generation",
-    "company": "Help Scout",
-    "location": "USA",
+    "id": "jobicy-8c3d1ca00028",
+    "title": "Performance Marketer (Remote - Turkey)",
+    "company": "EverAI",
+    "location": "Türkiye",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Who we are Help Scout started in 2011 with a simple premise: support software should treat customers like people, not tickets. 3+ billion conversations later, more than 10,000 companies use Help Scout to grow relationships with customers of all types, from clients to patients and beyond. Now we’re in a new chapter: not only building&hellip;",
+    "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
     "required_skills": [
       "marketing & sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165235-director-of-demand-generation-4",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165385-performance-marketer-remote-turkey",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-6da7f7cb4808",
-    "title": "Compiler Engineer – MLIR / PyTorch Infrastructure",
-    "company": "Mythic",
-    "location": "Canada,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About us Mythic is building the future of AI computing with breakthrough analog technology that delivers 100× the performance of traditional digital systems at the same power and cost. This unlocks bigger, more capable models and faster, more responsive applications—whether in edge devices like drones, robotics, and sensors, or in cloud and data center environments.&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165234-compiler-engineer-mlir-pytorch-infrastructure",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-40bfca206e65",
-    "title": "Manager, Payments & Reconciliation",
-    "company": "Maven Clinic",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting&hellip;",
-    "required_skills": [
-      "finance & accounting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165233-manager-payments-reconciliation",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-5d440401569d",
-    "title": "Account Manager (US, Remote)",
-    "company": "Eleos Health",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who is Eleos Health? The people who deliver care in our communities and homes do some of the most important work in healthcare. But too often, theyʼre asked to spend their time navigating paperwork, administrative burden, and problems they only discover after something has already gone wrong. Eleos exists to change that. Weʼre building the&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165232-account-manager-us-remote",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-8199e1b6c789",
-    "title": "Enterprise Account Executive",
-    "company": "Standard Template Labs",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "STLabs is an AI service management platform that resolves employee requests end-to-end, grounded in a living model of the enterprise. This matters because we're able to resolve requests with full context - the people, systems, services, and policies that define how an organization actually runs. Requests that used to take days of back-and-forth resolve in&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165231-enterprise-account-executive-45",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-24fd9032300c",
-    "title": "Senior Developer Advocate, OpenTelemetry",
-    "company": "Datadog",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Developer Advocates at Datadog are engineers who share their expertise with practitioners across the community, customers and non-customers alike. Our Senior Developer Advocates are technical leaders and mentors who own projects, connect teams, and help engineers solve real-world challenges. In this role, you’ll build on Datadog’s established work in OpenTelemetry (OTel), working alongside engineers who&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165230-senior-developer-advocate-opentelemetry",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-0332a2c6f12b",
-    "title": "Associate Mental Health Therapist",
-    "company": "Valera Health",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Are you looking for a career that aligns your passion and values with your purpose? Then we are looking for you! At Valera Health we are at the forefront of tele-mental health. We are committed to delivering compassionate mental health care that is accessible and affordable to all. To learn more about Valera, check us&hellip;",
-    "required_skills": [
-      "healthcare & medical"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165229-associate-mental-health-therapist",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-e5de5dbc4223",
-    "title": "Principal Cloud DX Software Engineer (CI/CD)",
-    "company": "AlphaSense",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings,&hellip;",
-    "required_skills": [
-      "devops & infrastructure"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165228-principal-cloud-dx-software-engineer-ci-cd",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-585763627a51",
-    "title": "Affiliate Manager (Remote - Ukraine)",
+    "id": "jobicy-1623ac94bb2e",
+    "title": "Performance Marketer (Remote - Ukraine)",
     "company": "EverAI",
     "location": "Ukraine",
     "remote": true,
@@ -145,35 +26,18 @@
     "salary": null,
     "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
     "required_skills": [
-      "business development"
+      "marketing & sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165226-affiliate-manager-remote-ukraine",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165384-performance-marketer-remote-ukraine",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-b992b72cd834",
-    "title": "Public Sector Partnerships - Australia",
-    "company": "Elevenlabs",
-    "location": "Australia",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of&hellip;",
-    "required_skills": [
-      "business development"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165225-public-sector-partnerships-australia-2",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-2d1d242c1354",
-    "title": "Performance Marketer (Remote - Poland)",
+    "id": "jobicy-c55dad9e029e",
+    "title": "Affiliate Manager (Remote - Estonia)",
     "company": "EverAI",
-    "location": "Poland",
+    "location": "Estonia",
     "remote": true,
     "location_restriction": null,
     "salary": null,
@@ -183,303 +47,14 @@
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165224-performance-marketer-remote-poland",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165383-affiliate-manager-remote-estonia",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-8338967be616",
-    "title": "Enterprise Account Executive - Japan",
-    "company": "Elevenlabs",
-    "location": "Japan",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165223-enterprise-account-executive-japan-2",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-556d3cd112f1",
-    "title": "Affiliate Manager (Remote - Italy)",
-    "company": "EverAI",
-    "location": "Italy",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-    "required_skills": [
-      "business development"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165222-affiliate-manager-remote-italy",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-58d283c3913b",
-    "title": "Staff Software Engineer, Windows/Enterprise",
-    "company": "Mozilla",
-    "location": "Belgium",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165221-staff-software-engineer-windows-enterprise",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-3a750ad78642",
-    "title": "Software Asset Management Analyst",
-    "company": "Dropbox",
-    "location": "Mexico",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Role Description As a Software Asset Management (SAM) Analyst on Dropbox's Software, AI and Systems Engineering team, you will play a key role in building and scaling our Software Asset Management program. You will drive visibility, governance, and lifecycle management across our enterprise software ecosystem, enabling Dropbox to make informed decisions about software investments, optimize&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165220-software-asset-management-analyst",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-23853b99a801",
-    "title": "Senior Software Engineer, Windows/Enterprise",
-    "company": "Mozilla",
-    "location": "Finland",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165219-senior-software-engineer-windows-enterprise",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-0200b2916243",
-    "title": "Senior Cloud Security Engineer (f/m/d)",
-    "company": "ecosio",
-    "location": "Austria",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). Our brand slogan is Connections That Work as we believe strong&hellip;",
-    "required_skills": [
-      "cybersecurity"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165218-senior-cloud-security-engineer-f-m-d-2",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-d571e9fe6426",
-    "title": "Full Stack Product Software Engineer",
-    "company": "Dropbox",
-    "location": "Poland",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Role Description As a Full Stack Engineer at Dropbox, you will help design and develop the seamless, scalable, and user-friendly experiences Dropbox users depend on. Your work will encompass both front-end and back-end development, supporting products that empower millions worldwide. You will work closely with cross-functional teams to transform ideas into reliable, scalable features that&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165217-full-stack-product-software-engineer-2",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-c9c8c49843be",
-    "title": "Commercial Counsel, EMEA",
-    "company": "Cresta",
-    "location": "UK",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
-    "required_skills": [
-      "legal & compliance"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165216-commercial-counsel-emea",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-3655e6a852f8",
-    "title": "Senior Software Engineer, Installer/Updater",
-    "company": "Mozilla",
-    "location": "Spain",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165215-senior-software-engineer-installer-updater",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-dec4340b43ef",
-    "title": "E-invoicing & EDI Integration Engineer (f/m/d) - with German & English",
-    "company": "ecosio",
-    "location": "Austria,  Croatia,  France,  Germany,  Hungary,  Italy,  Poland,  Portugal,  Spain,  UK",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). Our brand slogan is Connections That Work as we believe strong&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165214-e-invoicing-edi-integration-engineer-f-m-d-with-german-english",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-e68c2e26ef2d",
-    "title": "People Operations and Rewards Analyst",
-    "company": "UpGuard",
-    "location": "Philippines",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who are we? At UpGuard, we are replacing manual security bottlenecks with AI-driven precision. Fresh off a US$75M Series C, we are scaling our infrastructure to process around 10 billion risk signals daily. This isn’t just growth; it’s a total reimagining of how the world manages cyber risk. We build the Risk Operations Center, the&hellip;",
-    "required_skills": [
-      "hr & recruiting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165213-people-operations-and-rewards-analyst",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-ddaa38817c4b",
-    "title": "Backend Product Software Engineer",
-    "company": "Dropbox",
-    "location": "Mexico",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver exceptional user experiences. You will work closely with cross-functional teams, turning innovative ideas into robust, scalable, and&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165212-backend-product-software-engineer-2",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-7b996f78a967",
-    "title": "Account Manager, Japan",
-    "company": "StackAdapt",
-    "location": "Japan",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable results across the entire customer journey. The most forward-thinking marketers choose StackAdapt to orchestrate high-impact campaigns across&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165211-account-manager-japan",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-05b72366eecc",
-    "title": "Product Manager, Enterprise Integrations and API",
-    "company": "XBOW",
-    "location": "Europe,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About XBOW XBOW is a leader in autonomous offensive security. In June 2025, XBOW became the first autonomous system to reach No. 1 on HackerOne’s U.S. leaderboard. It later reached No. 1 globally. In its March 2026 Patch Tuesday release, Microsoft credited XBOW for a critical vulnerability its AI discovered autonomously, a first for Microsoft&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165210-product-manager-enterprise-integrations-and-api",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-8785d3c822b4",
-    "title": "Senior Software Engineer (Java)",
-    "company": "Binance",
-    "location": "Singapore",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165209-senior-software-engineer-java-2",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-2a768b29c9f7",
-    "title": "Technical Project Manager (Managed Kubernetes)",
-    "company": "Nebius",
-    "location": "Europe",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
-    "required_skills": [
-      "project & program management"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165207-technical-project-manager-managed-kubernetes",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-efe74452830f",
-    "title": "Supply Chain Manager",
-    "company": "Nebius",
-    "location": "APAC",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165205-supply-chain-manager-2",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-25d4d08992a7",
-    "title": "Account Executive - Enterprise",
+    "id": "jobicy-dcfd13d5c114",
+    "title": "Sales Account Executive Enterprise- Expansion",
     "company": "Zscaler",
-    "location": "South Korea",
+    "location": "Germany",
     "remote": true,
     "location_restriction": null,
     "salary": null,
@@ -489,29 +64,318 @@
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165204-account-executive-enterprise-7",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165382-sales-account-executive-enterprise-expansion",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-29443b0536ce",
-    "title": "Strategic Account Executive, Defence - Nordics & Baltics",
-    "company": "Axon",
-    "location": "Norway",
+    "id": "jobicy-d1973db1145e",
+    "title": "Performance Marketer (Remote - Greece)",
+    "company": "EverAI",
+    "location": "Greece",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers,&hellip;",
+    "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165381-performance-marketer-remote-greece",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-9be9bb4c4e69",
+    "title": "Principal Sales Engineer - France",
+    "company": "Zscaler",
+    "location": "France",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the&hellip;",
     "required_skills": [
       "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165203-strategic-account-executive-defence-nordics-baltics",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165380-principal-sales-engineer-france",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-742be8f646a8",
-    "title": "Regional Data Center Security Manager",
+    "id": "jobicy-d3d65640ee94",
+    "title": "Performance Marketer (Remote - Bulgaria)",
+    "company": "EverAI",
+    "location": "Bulgaria",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165379-performance-marketer-remote-bulgaria",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-509090de5516",
+    "title": "Head of Platform & Infrastructure Engineering",
+    "company": "Ashby",
+    "location": "Canada,  UK,  USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Hi , I’m Abhik, Ashby’s Co-Founder and CTO. Ashby is growing fast, which means exponential growth across every product metric: jobs, applications, interviews, you name it. We’re not slowing down, and as a result, keeping Ashby performant and reliable is a company priority. We need your leadership to do that now and in the future.&hellip;",
+    "required_skills": [
+      "devops & infrastructure"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165378-head-of-platform-infrastructure-engineering-2",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-ed53bf352dfc",
+    "title": "Performance Marketer (Remote - Romania)",
+    "company": "EverAI",
+    "location": "Romania",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165377-performance-marketer-remote-romania",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-f327ab89d34f",
+    "title": "Sales Recruiter",
+    "company": "EDB",
+    "location": "Japan",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world. Serving more than 1,500 customers globally&hellip;",
+    "required_skills": [
+      "hr & recruiting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165376-sales-recruiter-4",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-8229935d1afc",
+    "title": "Jr. Accounting Associate",
+    "company": "Manay CPA Inc.",
+    "location": "Türkiye",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Are you ready to expand your expertise in U.S. accounting and tax practices while working with a diverse client base across multiple industries? We’re looking for motivated professionals who enjoy variety in their work and are eager to build hands-on experience with U.S. GAAP, tax codes, and business operations. Who We Are Manay CPA is&hellip;",
+    "required_skills": [
+      "finance & accounting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165375-jr-accounting-associate-3",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-72fbd727b992",
+    "title": "Product Support Engineer - APAC",
+    "company": "Ashby",
+    "location": "Australia,  Japan,  New Zealand,  Singapore,  South Korea",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Hello! I’m Allie, Head of Support at Ashby. I’m excited to share that we’re hiring a Support Engineer in APAC We’re expanding our global Support team to provide 24/7 coverage across time zones. You’ll join a global team while establishing the technical Support Engineering presence in APAC, with the ownership and visibility that come&hellip;",
+    "required_skills": [
+      "technical support"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165374-product-support-engineer-apac-2",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-3b5de62e5154",
+    "title": ".NET Devs Services - Remote (Only Mexico)",
+    "company": "Orion Innovation",
+    "location": "Mexico",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, and maturity. We work with a wide range of clients across many industries including financial services, professional services, telecommunications and&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165373-net-devs-services-remote-only-mexico",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-ac3640a6ec42",
+    "title": "Service Coordinator ll",
+    "company": "Palmetto Clean Technology",
+    "location": "Philippines",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Company Description Palmetto helps homeowners make home energy more affordable, reliable and accessible. Palmetto’s consumer home energy platform provides homeowners with a single destination to discover, purchase, finance, install, monitor and manage their home’s energy. By offering one integrated platform Palmetto is building the operating platform for the consumer energy transition, one home at a&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165372-service-coordinator-ll",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-6f62a7aaa62f",
+    "title": "Manager, Security Engineering",
+    "company": "Tenable",
+    "location": "Germany",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk and close critical exposures at machine speed. Learn more at tenable.com. What makes Tenable&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165371-manager-security-engineering",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-bf81a61f86e8",
+    "title": "Head of Sales, Pampas",
+    "company": "Halter",
+    "location": "Argentina",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165370-head-of-sales-pampas",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-788a872085f1",
+    "title": "Head of Performance Creative",
+    "company": "Superside",
+    "location": "Spain",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Superside is looking for a Head of Performance Creative to own the creative behind our growth: the direction, quality bar, and ideation system for every ad we put in market across Meta, LinkedIn, Google, and YouTube. We sell creative that performs, so our own ads have to be the proof. You'll lead our in-house marketing&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165369-head-of-performance-creative",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-f00d0f3cc844",
+    "title": "Senior Solutions Consultant - Philippines",
+    "company": "D2L",
+    "location": "Philippines",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "D2L is a cloud company that is modernizing education and building the Future of Work. The old models of teaching and learning are in the midst of the largest transformation in history, and D2L is at the heart of that fundamental shift. New models of teaching and learning enable a personalized, student-centric experience – and&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165365-senior-solutions-consultant-philippines",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-ec1cb5f15534",
+    "title": "Solutions Delivery Manager - German Fluency",
+    "company": "Zip",
+    "location": "Germany",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Zip Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world’s most influential enterprises trust Zip, including T-Mobile, OpenAI,&hellip;",
+    "required_skills": [
+      "project & program management"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165368-solutions-delivery-manager-german-fluency",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-75de24c5477f",
+    "title": "EMEA Partner & Alliances Lead",
+    "company": "LaunchDarkly",
+    "location": "EMEA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About the Job: We're looking for an experienced partner leader to own and build LaunchDarkly's partner and alliances business across Europe, the Middle East, and Africa. Based in or near London, you'll develop and execute the regional strategy that turns our partner ecosystem into a meaningful driver of revenue and market expansion. Our priorities are&hellip;",
+    "required_skills": [
+      "business development"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165367-emea-partner-alliances-lead",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-7d8941d1f88f",
+    "title": "Account Executive (German-Speaking)",
+    "company": "Supabase",
+    "location": "EMEA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We’re looking for a creative and driven German-Speaking Commercial Account Executive to help grow our customer&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165366-account-executive-german-speaking",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-2c55673a50cc",
+    "title": "Security Engineering Manager - Enterprise Security",
+    "company": "Spotify",
+    "location": "Sweden,  UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "The Platform team creates the technology that enables Spotify to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work; creating the infrastructure, tooling, frameworks, and capabilities needed to welcome a billion customers. Our Security team helps keep&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165364-security-engineering-manager-enterprise-security",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-77e72143b15c",
+    "title": "Software Engineer in Hardware Infrastructure",
     "company": "Nebius",
     "location": "Europe",
     "remote": true,
@@ -519,203 +383,186 @@
     "salary": null,
     "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
     "required_skills": [
-      "cybersecurity"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165202-regional-data-center-security-manager",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-a1fcfaa6a645",
-    "title": "Senior Software Engineer | CX Tech",
-    "company": "Wellhub",
-    "location": "Brazil",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we’re&hellip;",
-    "required_skills": [
       "software engineering"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165201-senior-software-engineer-cx-tech",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165361-software-engineer-in-hardware-infrastructure-2",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-9753d08c29e0",
-    "title": "Principal Solutions Architect, Japan",
-    "company": "Nebius",
-    "location": "Japan",
+    "id": "jobicy-38eefc286e82",
+    "title": "Lead Product Manager, Veriff Network",
+    "company": "Veriff",
+    "location": "Estonia,  Spain,  USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+    "description": "About Veriff Veriff is building trust infrastructure for the internet. Our AI-powered identity verification and fraud prevention platform helps businesses across fintech, crypto, gaming, mobility and marketplaces know who their users are, and whether they can be trusted, in 230+ countries and territories. We build our own technology end to end, and every verification we&hellip;",
     "required_skills": [
-      "sales"
+      "product & operations"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165199-principal-solutions-architect-japan-2",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165360-lead-product-manager-veriff-network-2",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-c128f445379b",
-    "title": "Regional Director",
-    "company": "Instructure",
-    "location": "Japan",
+    "id": "jobicy-28341b22c947",
+    "title": "Technical Support Engineer",
+    "company": "Plaid",
+    "location": "UK",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "At Instructure, we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and careers.We do this by giving smart, creative, passionate people&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165198-regional-director",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-cd469b58f5fa",
-    "title": "Senior Backend Engineer",
-    "company": "Zerion",
-    "location": "Portugal",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "We're looking for a Senior Backend Engineer to join our backend team at Zerion.This team builds and evolves the backend systems at the core of our products and customer-facing solutions.In this role, you'll design and operate distributed systems, work with Web3 infrastructure, and collaborate closely with product, support, and the clients building on our API&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165197-senior-backend-engineer-17",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-c9b6f157d2c2",
-    "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
-    "company": "Lemonade",
-    "location": "France,  Netherlands",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "We're looking for an empathetic, communicative claims specialist to help customers get through property losses with speed and care. You'll join our Claims Experience team and work alongside our Claims Experience Advocates. Together, you'll settle simple and fast-track claims in a way that changes what people expect from insurance. We believe three things matter for&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165195-claims-experience-advocate-french-market-netherlands-or-france-remote",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-adaadea6adb8",
-    "title": "Product Designer, Money",
-    "company": "Consensys",
-    "location": "EMEA,  LATAM,  Canada,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with&hellip;",
-    "required_skills": [
-      "web, ui & ux design"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165194-product-designer-money",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-c1dce3d5d94f",
-    "title": "Regional Sales Director-Eastern Europe",
-    "company": "Jet Support Services, Inc.",
-    "location": "Austria,  Germany",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About JSSI Founded in 1989 and headquartered in Chicago, Jet Support Services, Inc. (JSSI) is the largest independent provider of hourly cost maintenance programs for business aviation. JSSI delivers comprehensive coverage for engines, airframes, and auxiliary power units (APUs) across more than 300 different aircraft makes and models, helping owners and operators stabilize maintenance budgets,&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165192-regional-sales-director-eastern-europe",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-e1fd1a496b60",
-    "title": "Enterprise Account Executive - Travel & Hospitality",
-    "company": "Qualtrics",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients globally. Building a category takes grit, determination, and a disdain for&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165191-enterprise-account-executive-travel-hospitality",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-637c7d6a4312",
-    "title": "Technical Integration Specialist",
-    "company": "Vesta Innovations Inc.",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "What we're doing: Owning a home is a foundational part of building financial security and wealth in America. Yet the tools and technology supporting homeownership are antiquated, relying on fax machines, handwritten documentation, and hours of manual review. We're here to change that. Vesta is the next-generation system of record powering the multi-trillion dollar mortgage&hellip;",
+    "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people rely on to live a healthier financial life.&hellip;",
     "required_skills": [
       "technical support"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165190-technical-integration-specialist",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165358-technical-support-engineer-10",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-ea430a3a8b5c",
-    "title": "Senior Software Engineer",
-    "company": "Babylist",
-    "location": "Canada",
+    "id": "jobicy-e7576820377c",
+    "title": "Senior Site Reliability Engineer",
+    "company": "GoDaddy",
+    "location": "UK",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "What The Role Is As a Senior Engineer at Babylist, you take on hard problems and own them end-to-end. Millions of families depend on what we build. Agents write most of the code now. So the hard part is yours: what to build, how it should work and whether what shipped was right. You're still&hellip;",
+    "description": "Location Details: At GoDaddy the future of work looks different for each team. Some teams work in the office full-time; others have a hybrid arrangement (they work remotely some days and in the office some days) and some work entirely remotely.​ Remote: This is a remote position, so you’ll be working remotely from your home. You&hellip;",
     "required_skills": [
-      "software engineering"
+      "devops & infrastructure"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165189-senior-software-engineer-34",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165357-senior-site-reliability-engineer-8",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-97b4dbf3ef57",
-    "title": "Enterprise Account Executive - Technology and Telecommunications",
-    "company": "Qualtrics",
-    "location": "USA",
+    "id": "jobicy-587cae06ad95",
+    "title": "Sales Coordinator (Permanent work from home)",
+    "company": "Lightspeed Commerce",
+    "location": "Philippines",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients globally. Building a category takes grit, determination, and a disdain for&hellip;",
+    "description": "Hi there! Thanks for stopping by Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! We have bike enthusiasts, foodies, video game heroes, dog and cat lovers, movie buffs, musicians, and every variety of people. Lightspeed was founded on the principles&hellip;",
     "required_skills": [
       "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165188-enterprise-account-executive-technology-and-telecommunications",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165356-sales-coordinator-permanent-work-from-home",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-8c6f8115e200",
-    "title": "Product Marketing Lead",
+    "id": "jobicy-c0a315b0c833",
+    "title": "Backend Engineer, Trusted Agentic Development",
+    "company": "GitLab",
+    "location": "Poland",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165355-backend-engineer-trusted-agentic-development",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-d08b53023cf6",
+    "title": "Site Selection & Colocation Manager – Data Centers",
+    "company": "Nebius",
+    "location": "Europe",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165353-site-selection-colocation-manager-data-centers-2",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-34d017546ea9",
+    "title": "Channel Manager, APAC",
+    "company": "UpGuard",
+    "location": "Australia",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who are we? At UpGuard, we are replacing manual security bottlenecks with AI-driven precision. Fresh off a US$75M Series C, we are scaling our infrastructure to process around 10 billion risk signals daily. This isn’t just growth; it’s a total reimagining of how the world manages cyber risk. We build the Risk Operations Center, the&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165352-channel-manager-apac",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-26b93dc892d3",
+    "title": "Enterprise Applications Engineer",
+    "company": "Nebius",
+    "location": "Europe",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+    "required_skills": [
+      "devops & infrastructure"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165351-enterprise-applications-engineer",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-b863ee696f58",
+    "title": "Platform Software Engineer",
+    "company": "BlackCloak",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "BlackCloak’s mission is to protect corporate executives and high-profile individuals in their personal lives, mitigating risks to their families, companies, reputation, and finances. We defend our clients’ digital lives from hackers, privacy leaks, and identity theft. If you are passionate about helping to protect others, then keep reading - this may be your next great&hellip;",
+    "required_skills": [
+      "devops & infrastructure"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165350-platform-software-engineer",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-db866d518713",
+    "title": "1-on-1 Math Tutor for Grades 5-8",
+    "company": "Think Academy US",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Job type: Part-Time (less than 20hrs/week) Location: Remote in US Intended Start Date: As soon as possible Pay Range: $20–25/hr Who we are: Think Academy US (www.TheThinkAcademy.com), a 100% owned subsidiary of TAL Education Group(NYSE: TAL), is recently established education technology (Ed-Tech) company to provide K-12 extra-curricular learning services through science and technology. At Think&hellip;",
+    "required_skills": [
+      "education & e-learning"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165349-1-on-1-math-tutor-for-grades-5-8-2",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-244b792570e1",
+    "title": "Talent Sourcing Specialist",
     "company": "Vesta Innovations Inc.",
     "location": "USA",
     "remote": true,
@@ -723,131 +570,284 @@
     "salary": null,
     "description": "What we're doing Owning a home is a foundational part of building financial security and wealth in America. However, the tools and technology that support homeownership are antiquated, dependent on things like fax machines, handwritten documentation, and hours of manual review. We're here to change it. Vesta was founded to rebuild the mortgage LOS from&hellip;",
     "required_skills": [
-      "marketing & sales"
+      "hr & recruiting"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165187-product-marketing-lead-6",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165348-talent-sourcing-specialist",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-41291b194721",
-    "title": "Senior Product Manager, Shopping",
-    "company": "Babylist",
+    "id": "jobicy-a2ab20dd6387",
+    "title": "Customer Success Manager (API)",
+    "company": "Vonage",
+    "location": "Poland",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Join Vonage and help us innovate cloud communications for businesses worldwide! About Vonage API Vonage API is a global leader in Communications Platform as a Service (CPaaS), enabling businesses to seamlessly integrate messaging, voice, video, and authentication capabilities into their applications. Our mission is to power meaningful conversations and connections through innovative cloud communications solutions.&hellip;",
+    "required_skills": [
+      "customer support & success"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/165347-customer-success-manager-api",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-1eb429a64e38",
+    "title": "Senior Manager, Revenue Operations",
+    "company": "brightwheel",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "What the Role Is Babylist guides nearly a million expectant parents every year through a major life change: adding a baby to their home. They need to make hundreds of decisions about the gear they will or won’t need and how it fits into their lives and Babylist is there each step of the way.&hellip;",
+    "description": "Our Mission and Opportunity Early education is one of the most important determinants of childhood outcomes, a critical support for working families, and a $175B market that remains underserved by modern technology. Brightwheel is the largest, fastest growing, and most loved platform in early ed, trusted by millions of educators and families every day. We&hellip;",
     "required_skills": [
       "product & operations"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165186-senior-product-manager-shopping",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165346-senior-manager-revenue-operations",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-014f7da28949",
-    "title": "Enterprise Account Executive - SLG",
-    "company": "Qualtrics",
+    "id": "jobicy-bfa0d6044ec3",
+    "title": "Director, Solutions Architecture - Enterprise",
+    "company": "Nebius",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients globally. Building a category takes grit, determination, and a disdain for&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165185-enterprise-account-executive-slg-2",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-6dd3463864aa",
-    "title": "Vice President, Growth Marketing",
-    "company": "CookUnity",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About CookUnity: Food has lost its soul to modern convenience. And with it, it has lost the power to nourish, inspire, and connect us. So in 2018, CookUnity was founded as the first-of-its-kind platform that connects the world with the source of truly great food: chefs. Today, CookUnity delivers 50 million meals a year from&hellip;",
-    "required_skills": [
-      "marketing & sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165184-vice-president-growth-marketing",
-    "date_posted": "2026-12-01"
-  },
-  {
-    "id": "jobicy-7eac8892b9dc",
-    "title": "Software Engineer - Infrastructure",
-    "company": "Vesta Innovations Inc.",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "What we're doing Owning a home is a foundational part of building financial security and wealth in America. However, the tools and technology that support homeownership are antiquated, dependent on things like fax machines, handwritten documentation, and hours of manual review. We're here to change it. Vesta is the next-generation system of record to power&hellip;",
+    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
     "required_skills": [
       "devops & infrastructure"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165183-software-engineer-infrastructure",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165345-director-solutions-architecture-enterprise",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-cbc72bfc5f1e",
-    "title": "Senior Manager, Yield Strategy & Operations",
-    "company": "Babylist",
+    "id": "jobicy-8205cc27432a",
+    "title": "Enterprise Relationship Manager",
+    "company": "BlackCloak",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "What The Role Is Babylist Media sells onsite and offsite advertising to the brands that growing families rely on. This role owns the supply side of that business: our Koddi ad stack, how onsite inventory is structured and served, how it's monetized, and how campaigns are distributed offsite. It's a new role. Until now, this&hellip;",
+    "description": "BlackCloak’s mission is to protect corporate executives and high-profile individuals in their personal lives, mitigating risks to their families, companies, reputation, and finances. We defend our clients’ digital lives from hackers, privacy leaks, and identity theft. If you are passionate about helping to protect others, then keep reading - this may be your next great&hellip;",
     "required_skills": [
-      "product & operations"
+      "customer support & success"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165182-senior-manager-yield-strategy-operations",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165344-enterprise-relationship-manager",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-dc64d54f2f61",
-    "title": "Enterprise Account Executive - Retail & Restaurants",
-    "company": "Qualtrics",
+    "id": "jobicy-6e120ab2afaa",
+    "title": "1 on 1 AMC Tutor (Remote in US)",
+    "company": "Think Academy US",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients globally. Building a category takes grit, determination, and a disdain for&hellip;",
+    "description": "Job type: Part-Time (15-20hrs/week) Location: Remote Intended Start Date: As soon as possible Pay Range: $20-$25/hr Who we are: Think Academy US (www.TheThinkAcademy.com), a 100% owned subsidiary of TAL Education Group(NYSE: TAL), is recently established education technology (Ed-Tech) company to provide K-12 extra-curricular learning services through science and technology. At Think Academy, we provide full&hellip;",
     "required_skills": [
-      "sales"
+      "education & e-learning"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165181-enterprise-account-executive-retail-restaurants",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165343-1-on-1-amc-tutor-remote-in-us-4",
+    "date_posted": "2026-12-02"
   },
   {
-    "id": "jobicy-325efd04382c",
-    "title": "Staff Product Manager, Shopping Experience",
-    "company": "CookUnity",
-    "location": "Canada,  USA",
+    "id": "jobicy-e0aa925cc2cd",
+    "title": "Sr Manager, People",
+    "company": "Vesta Innovations Inc.",
+    "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "About CookUnity: Food has lost its soul to modern convenience. And with it, it has lost the power to nourish, inspire, and connect us. So in 2018, CookUnity was founded as the first-of-its-kind platform that connects the world with the source of truly great food: chefs. Today, CookUnity delivers 50 million meals a year from&hellip;",
+    "description": "What we're doing Owning a home is a foundational part of building financial security and wealth in America. However, the tools and technology that support homeownership are antiquated, dependent on things like fax machines, handwritten documentation, and hours of manual review. We're here to change it. Vesta was founded to rebuild the mortgage LOS from&hellip;",
     "required_skills": [
-      "product & operations"
+      "hr & recruiting"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/165180-staff-product-manager-shopping-experience",
-    "date_posted": "2026-12-01"
+    "url": "https://jobicy.com/jobs/165342-sr-manager-people",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-27898d21cd06",
+    "title": "AI Trainers Network - Korean",
+    "company": "Welo Global",
+    "location": "Australia,  Brazil,  Canada,  China,  Germany,  Japan,  Malaysia,  New Zealand,  Philippines,  Singapore,  South Korea,  Thailand,  UK,  USA,  Vietnam",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter&hellip;",
+    "required_skills": [
+      "data science & analytics"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/158328-ai-trainers-network-korean",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-9d618daa5f6e",
+    "title": "AI Trainers Network - Flemish",
+    "company": "Welo Global",
+    "location": "Belgium",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter&hellip;",
+    "required_skills": [
+      "data science & analytics"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/158352-ai-trainers-network-flemish",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-eeaea2e95be4",
+    "title": "Senior Software Engineer",
+    "company": "Spotify",
+    "location": "Canada",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "The Platform team creates the technology that enables Spotify to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work; creating the infrastructure, tooling, frameworks, and capabilities needed to welcome a billion customers. Spotify is looking for a&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/158394-senior-software-engineer-19",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-ad0193ddb926",
+    "title": "Impact Producer",
+    "company": "Elevenlabs",
+    "location": "UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of&hellip;",
+    "required_skills": [
+      "project & program management"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/158360-impact-producer",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-641dc3c8b578",
+    "title": "Security Engineer - Detection and Response",
+    "company": "Spotify",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "The Platform team creates the technology that enables Spotify to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work; creating the infrastructure, tooling, frameworks, and capabilities needed to welcome a billion customers. Security engineers at Spotify protect&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/158384-security-engineer-detection-and-response-2",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-da02f81686fb",
+    "title": "Senior Software Engineer - Enterprise AI",
+    "company": "Spotify",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "The Platform team creates the technology that enables Spotify to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work; creating the infrastructure, tooling, frameworks, and capabilities needed to welcome a billion customers. Enterprise AI builds and operates&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/158399-senior-software-engineer-enterprise-ai",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-4c3062450a6b",
+    "title": "AI Trainers Network - Greek",
+    "company": "Welo Global",
+    "location": "Greece",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter&hellip;",
+    "required_skills": [
+      "data science & analytics"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/158367-ai-trainers-network-greek",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-3938ff6e28a2",
+    "title": "AI Trainers Network - German",
+    "company": "Welo Global",
+    "location": "Argentina,  Austria,  Brazil,  France,  Germany,  Italy,  Poland,  Spain,  Switzerland,  Türkiye,  UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter&hellip;",
+    "required_skills": [
+      "data science & analytics"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/158364-ai-trainers-network-german",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-360d1a4e2660",
+    "title": "AI Trainers Network - Georgian",
+    "company": "Welo Global",
+    "location": "Europe",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter&hellip;",
+    "required_skills": [
+      "data science & analytics"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/158361-ai-trainers-network-georgian",
+    "date_posted": "2026-12-02"
+  },
+  {
+    "id": "jobicy-916b16f9600e",
+    "title": "AI Trainers Network - Galician",
+    "company": "Welo Global",
+    "location": "Spain",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries. At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter&hellip;",
+    "required_skills": [
+      "data science & analytics"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/158358-ai-trainers-network-galician",
+    "date_posted": "2026-12-02"
   },
   {
     "id": "remotive-1124e20ed2cc",
@@ -1317,147 +1317,293 @@
     "date_posted": "2026-11-02"
   },
   {
-    "id": "arbeitnow-ac9e57a65fe5",
-    "title": "Security Sales Engineer (m/w/d) German C1",
-    "company": "LocateRisk GmbH",
+    "id": "arbeitnow-177cc88ec41e",
+    "title": "Senior Business Analyst / Requirements Engineer (m/w/d)",
+    "company": "Auralis Group",
     "location": "Berlin",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Du begeisterst dich für IT-Sicherheit, innovative Technologien und den direkten Austausch mit Kunden? Du möchtest dein technisches Fachwissen mit deinen kommunikativen und vertrieblichen Fähigkeiten verbinden? Dann bist du bei LocateRisk genau richtig. Wir sind ein aufstrebendes Cybersecurity-Unternehmen mit einer innovativen Lösung, die IT-Sicherheit transparent, messbar und für jeden verständlich macht. Um gemeinsam die Zukunft der Cybersicherheit zu gestalten, suchen wir ab sofort Verstärkung an der Schnittstelle zwischen technischer Beratung und Vertrieb. Aufgaben Was die Arbeit bei uns interessant macht: Du vertrittst unser Cybersecurity-Unternehmen aktiv auf Fachveranstaltungen, Messen und Konferenzen deutschlandweit und bist eine kompetente Kontaktperson für potenzielle Kund:innen und Partner. Du führst eigenständig technische Beratungsgespräche und Produktpräsentationen durch – sowohl virtuell als auch vor Ort. Du identifizierst individuelle Sicherheitsanforderungen unserer Kund:innen und zeigst ihnen auf, wie unsere Lösung sie bei der Verbesserung ihrer IT-Sicherheit unterstützen kann. Du überzeugst potenzielle Kund:innen vom technischen und wirtschaftlichen Mehrwert unserer Cybersecurity-Lösung und begleitest sie während des Vertriebsprozesses. Du begeisterst dich für innovative Technologien und treibst gemeinsam mit uns die Cybersicherheit in Deutschland voran. Du arbeitest eigenständig in einem agilen Team und bringst eigene Ideen zur kontinuierlichen Verbesserung unserer Produkte und Prozesse ein. Du verfolgst aktuelle Marktentwicklungen und technologische Trends im Bereich Cybersecurity und lässt deine Erkenntnisse in deine Kundenberatung einfließen. Dank deiner Arbeit werden die IT-Sicherheitslandschaften unserer Kund:innen kontinuierlich überprüft und optimiert. Qualifikation Was du mitbringen solltest: Mehrjährige Berufserfahrung im Bereich IT-Sicherheit, idealerweise in der technischen Kundenberatung, im Consulting oder im Sales Engineering Fundierte Kenntnisse in IT-Sicherheitsstandards, Technologien und Methoden, bspw. ISO 27001, BSI-Grundschutz, Penetration Testing oder Security-Audits Begeisterung für Cybersecurity, innovative Technologien und technischen Vertrieb Die Fähigkeit, komplexe technische Zusammenhänge verständlich und zielgruppengerecht zu vermitteln Kommunikationsstärke, Kundenorientierung und ein überzeugendes Auftreten Erfahrung in der eigenständigen Durchführung von Kundengesprächen und Präsentationen Ausgeprägte analytische und organisatorische Fähigkeiten sowie eine eigenverantwortliche Arbeitsweise Sehr gute Deutschkenntnisse (mindestens C1) und gute Englischkenntnisse Reisebereitschaft zu Veranstaltungen, Kund:innen und Partnern (ca. alle zwei Wochen) Benefits Was wir dir bieten: Eine verantwortungsvolle und abwechslungsreiche Tätigkeit in der zukunftsorientierten Cybersecurity-Branche Spannende Projekte mit nationalen und internationalen Partnern und Kund:innen Die Möglichkeit, technisches Fachwissen mit vertrieblichen Fähigkeiten zu verbinden Flexible Arbeitszeiten und mobiles Arbeiten Ein motiviertes und dynamisches Team mit flachen Hierarchien Kurze Entscheidungswege und die Möglichkeit zur aktiven Mitgestaltung unserer Strukturen und Prozesse Attraktives Vergütungspaket mit leistungsorientierter Bezahlung Kontinuierliche Weiterbildung und fachliche Entwicklungsmöglichkeiten Eigenverantwortliches Arbeiten mit viel Raum für deine Ideen Über uns Bei LocateRisk zu arbeiten heißt, die Zukunft der Cybersicherheit mit einer intelligenten B2B-SaaS-Lösung zu gestalten. Über 1000 (inter)nationale Kund:innen setzen auf unser Produkt. Wir sind ein hochmotiviertes Team und haben große Ziele: Wir wollen den IT-Sicherheitsprozess transformieren. Dazu brauchen wir engagierte Kolleg:innen, die Ihre Arbeit mit Leidenschaft erfüllen. Find more English Speaking Jobs in Germany on Arbeitnow",
+    "description": "Wir sind ein junges IT Unternehmen, aktuell 90 MA, und suchen nun weiterhin Verstärkung, um große Software-Projekte durchzuführen und zu leiten. Aufgaben Du analysierst Geschäftsprozesse und erarbeitest Anforderungen gemeinsam mit Fachbereichen, IT und weiteren Beteiligten. Du übersetzt fachliche Ziele in Fachkonzepte, Prozessmodelle, User Stories und prüfbare Akzeptanzkriterien. Du klärst Geschäftsregeln, Datenflüsse und Schnittstellen und machst Abhängigkeiten frühzeitig sichtbar. Du moderierst Workshops, führst unterschiedliche Perspektiven zusammen und bereitest Entscheidungen vor. Du begleitest die Umsetzung, beantwortest fachliche Rückfragen und unterstützt Tests und Abnahmen. Du gestaltest unseren Bereich mit, etwa durch gemeinsame Angebote, Wissenstransfer und die Weiterentwicklung unserer Arbeitsweisen. Qualifikation Das bringst du mit: Mehrjährige Erfahrung als Business Analyst oder Requirements Engineer in anspruchsvollen IT-Projekten, von der ersten Anforderung bis zur produktiven Umsetzung. Einen belegbaren fachlichen Schwerpunkt, beispielsweise Banking, Energiewirtschaft oder Identity & Access Management. Du musst nicht alle Bereiche abdecken. Technisches Verständnis für Datenmodelle, Schnittstellen und Systemabhängigkeiten. Kenntnisse in SQL oder API-Konzepten helfen dir dabei. Methodenkenntnisse in Prozess- und Anforderungsanalyse, beispielsweise BPMN oder UML, sowie Erfahrung mit Jira und Confluence. Eine strukturierte Arbeitsweise auch bei widersprüchlichen Anforderungen und die Fähigkeit, gemeinsam tragfähige Lösungen zu finden. Sehr gute Deutschkenntnisse und gute Englischkenntnisse. Zertifizierungen in Requirements Engineering, Product Ownership oder agiler Zusammenarbeit, etwa IREB, PSPO oder SAFe, sind für uns ein wichtiger Pluspunkt. Sie ergänzen deine praktische Projekterfahrung. Uns interessiert, wie du das Wissen im Projekt anwendest und welche Ergebnisse du damit erreicht hast. Wir freuen uns auf Dich! Find more English Speaking Jobs in Germany on Arbeitnow",
     "required_skills": [
       "remote",
-      "sales engineer"
+      "consulting",
+      "engineering"
     ],
     "requirements": [],
     "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/locaterisk-gmbh/security-sales-engineer-german-c1-berlin-224522",
+    "url": "https://www.arbeitnow.com/jobs/companies/auralis-group/senior-business-analyst-requirements-engineer-berlin-308978",
     "date_posted": null
   },
   {
-    "id": "arbeitnow-f015884d034d",
-    "title": "(Senior) Support Engineer Omnissa Workspace ONE UEM (m/f/d)",
-    "company": "evoila Frankfurt GmbH",
+    "id": "arbeitnow-ef261099785a",
+    "title": "Media Buyer / Meta Ads (m/w/d)",
+    "company": "Finanzklar GmbH",
     "location": "Berlin",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "(Senior) Support Engineer Omnissa Workspace ONE UEM (m/f/d) – Hybrid / Remote Karriere bei der evoila Ingolstadt GmbH Du möchtest dein nächstes Karrierelevel erreichen und in einem dynamischen, leistungsstarken Team mit echten Zukunftschancen arbeiten? Die evoila Ingolstadt GmbH ist ein eigentümergeführtes IT‑Unternehmen mit Fokus auf Cloud, Security und Data. Unsere Kunden schätzen besonders unsere zukunftsorientierten Lösungen und unser DevOps‑Modell – von IT Consulting über Konzeption, Entwicklung und Implementierung bis hin zu Managed Services und Support. Bei uns erlebst du Teamgeist und ein Umfeld, in dem du aktiv mitgestalten kannst, mit klaren Perspektiven für deine persönliche und fachliche Weiterentwicklung. (Senior) Support Engineer Omnissa Workspace ONE UEM (m/f/d) – Hybrid Wir suchen zur Verstärkung unseres Teams in Ingolstadt/Gaimersheim einen (Senior) Support Engineer Omnissa Workspace ONE UEM (m/f/d) für unsere Business Unit Modern Collaboration. Als (Senior) Support Engineer Omnissa Workspace ONE UEM (m/f/d) stellst du den stabilen Betrieb einer großskaligen On-Premises-Plattform für einen Kunden aus dem öffentlichen Sektor mit perspektivisch bis zu 150.000 verwalteten Geräten sicher. Du analysierst und behebst Störungen im Second-Level-Support und grenzt Fehlerursachen technisch sauber ab. Im Senior-Level übernimmst du zusätzlich die technische Federführung bei komplexen Incidents und unterstützt den Know-how-Transfer im Team. Tätigkeitsschwerpunkte: Bearbeitung und Priorisierung qualifizierter Störungsmeldungen im Second-Level-Support nach ITIL, insbesondere im Incident und Problem Management Analyse, Eingrenzung und Behebung von Incidents in Workspace ONE UEM, unter anderem in den Bereichen Konsole, Rollen und Mandanten, Enrollment, Profile, Compliance, Smart Groups und Application Management Installation, Konfiguration und Betreuung von UEM-Komponenten wie AirWatch Cloud Connector (ACC), Unified Access Gateway (UAG), Relay Server, Access Connector und File Storage Durchführung von Logauswertungen und Root-Cause-Analysen sowie Entwicklung und Dokumentation geeigneter Workarounds Technische Abgrenzung und Aufbereitung komplexer Störungen sowie qualifizierte Übergabe und Nachverfolgung von UEM-Cases bei Plattform- und Infrastrukturpartnern Bewertung von Updates, Upgrades und Herstellerinformationen sowie Beratung zu den Auswirkungen geplanter Maintenance-Maßnahmen Teilnahme an einer 24/7-Rufbereitschaft im Team für kritische Störungen Deine Qualifikation: Du verfügst über Berufserfahrung, Studium oder Ausbildung im Bereich der IT Fundierte praktische Erfahrung im Betrieb oder Support von Omnissa Workspace ONE UEM (ehemals VMware Workspace ONE / AirWatch), idealerweise in On-Premises-Umgebungen Praxiserfahrung im Management von Windows-, macOS-, iOS- und/oder Android-Geräten über UEM Erfahrung mit Installation, Konfiguration und Troubleshooting von UAG, ACC, Relay Server und Access Connector inklusive Tunneling und Zertifikatsintegration Strukturierte Vorgehensweise bei Fehleranalyse, Logauswertung, Fehlerreproduktion und Root-Cause-Analyse Grundverständnis von Netzwerk- und Infrastrukturthemen wie DMZ, Reverse Proxy, DNS und Load Balancing zur technischen Abgrenzung von Fehlerursachen Kenntnisse im IT-Service-Management nach ITIL 4 sowie Erfahrung mit Ticketsystemen und SLA-basierten Supportprozessen Gute Kommunikationsfähigkeit sowie eine schnelle Auffassungsgabe Deutsch in Wort und Schrift (C1) / Englisch mind. B2 Bereitschaft, sich einer für die Tätigkeit erforderlichen Sicherheitsüberprüfung nach dem Landessicherheitsüberprüfungsgesetz Schleswig-Holstein (LSÜG) zu unterziehen; eine bereits abgeschlossene entsprechende Sicherheitsüberprüfung ist von Vorteil Darüber hinaus verfügst du idealerweise über: Scripting-Kenntnisse in PowerShell und REST APIs Zertifizierungen wie Omnissa Certified Professional, VCP-DTM oder ITIL 4 Foundation Wir bieten dir u.a.: Betriebliche Altersvorsorge Teamorientierte Unternehmenskultur mit regelmäßigen Teamevents Gezielte Förderung deiner fachlichen Weiterentwicklung Corporate Benefits Programm Moderner Arbeitsplatz mit zeitgemäßer Ausstattung Remote-Work-Möglichkeiten Wir freuen uns auf deine Online-Bewerbung, werde Teil unseres Teams und profitiere von unseren länderspezifischen Unternehmens-Benefits. Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "remote",
-      "helpdesk"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/evoila-frankfurt-gmbh/senior-support-engineer-omnissa-workspace-one-uem-berlin-371166",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-81d9be518f27",
-    "title": "Social Media - Manager:in",
-    "company": "even logistics",
-    "location": "Berlin",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Social Media ist bei uns keine Nebenaufgabe, sondern ein strategisches Werkzeug: Über unsere Kanäle erreichen wir die Menschen, die in der Logistik entscheiden, und das wirkt direkt auf den Erfolg von even. Deshalb suchen wir eine Person, die diese Kanäle mit uns verantwortet. Du erklärst komplizierte Themen so, dass sie hängen bleiben? Du denkst von der Zielgruppe aus und willst etwas bewegen, statt Posts abzuarbeiten? Dann lass uns reden. Wir suchen dich in Vollzeit, ab sofort oder nach Absprache. Das sind wir: Wir bei even finden, dass die Vielfalt an Logistiklösungen zwar schier unbegrenzte Möglichkeiten bietet, die meisten Menschen aber eher überfordert. Deshalb schaffen wir Überblick: even ist die unabhängige Vergleichsplattform für Logistiklösungen im DACH-Raum. Wir bringen Anwender und Anbieter zusammen, mit Formaten wie Webevents, Reports und Lagertreffs. Unser Ansatz: Logistikmarketing muss nicht trocken und glatt sein. even ist eine Marke mit Ecken, Kanten und einer guten Portion Witz, und dabei zählt für uns vor allem Content mit echtem Mehrwert. LinkedIn ist dafür unser wichtigster Kanal. Logistik ist nicht dein Fachgebiet? Das Fachwissen lernst du bei uns, die Neugier bringst du mit. Das sind deine Aufgaben: Du verantwortest Social Media bei even, von der Idee bis zur Wirkung. Was du auf unseren Kanälen aufbaust, bestimmt mit, wie even wahrgenommen wird und wie erfolgreich unsere Formate sind. Strategie und Botschaften: Du entwickelst mit uns, wie even auf LinkedIn, YouTube und Co. auftritt, und übersetzt unsere Themen in Botschaften, die Logistikverantwortliche und Anbieter ansprechen. Content und Umsetzung: Du machst aus unseren Formaten wie Webevents, Reports und Lagertreffs Posts, Visuals und Videos auf Deutsch und Englisch, übernimmst die Nachbereitung unserer Webevents mit Recap-Beitrag und Snippets, planst alles im Social Kalender und postest eigenständig. Anbieter mitnehmen: Du hilfst unseren Anbietern, unsere Formate auf ihren eigenen Kanälen zu nutzen, zum Beispiel mit Social-Media-Kits. Wirkung und Weiterentwicklung: Du wertst aus, was funktioniert, und entwickelst Kanäle und Formate laufend weiter. Eigene Ideen sind ausdrücklich erwünscht. Das bringst du mit: Du hast Eigeninitiative: Du siehst, was zu tun ist, und packst es an, statt auf den nächsten Auftrag zu warten. Du willst deinen eigenen Impact spüren und Verantwortung für Ergebnisse übernehmen, von der Idee bis zur Wirkung. Du arbeitest eigenverantwortlich und holst dir Unterstützung, wann immer du sie brauchst. Fragen sind bei uns jederzeit willkommen. Du denkst von der Zielgruppe aus und verstehst, was Menschen bewegt. Du schreibst auf Deutsch und auf Englisch gleichermaßen gut und bringst eine Idee in wenigen Zeilen auf den Punkt. Du hast Erfahrung im Social Media Management oder in der Content-Erstellung, gern aus Werkstudium oder Praktika. B2B ist ein Plus, aber kein Muss. Du hast Spaß an Tools wie Canva und CapCut und probierst gern neue aus, auch KI-Tools. Bonus: Du hast Lust, hier und da auch mal selbst vor der Kamera zu stehen. Super wäre, wenn du in Stuttgart oder München wohnst, das macht regelmäßige Treffen mit dem Marketingteam einfacher :) Ein Studium oder eine Ausbildung in Kommunikation, Marketing oder Medien ist gut. Ein Portfolio, das zeigt, wie du denkst und arbeitest, ist besser. Alles andere lässt sich lernen. Das bieten wir dir: Ein Produkt mit echter Reichweite: rund 4.000 Entscheider*innen im Monat auf der Plattform und Content, der in der Branche gelesen wird. Einen Kanal, der bei uns strategisch zählt, und die Verantwortung dafür. Dein Beitrag ist von Anfang an sichtbar. Ein kleines Team mit kurzen Wegen: Du bist direkt an der Entwicklung von Formaten und Inhalten beteiligt und bekommst vielseitige Einblicke. Viel Gestaltungsspielraum: Du kannst Ideen ausprobieren und Formate selbst weiterentwickeln. Remote arbeiten und frei einteilen, wann und wo du arbeitest. Idealerweise wohnst du in Stuttgart oder Hamburg, damit wir uns ab und zu treffen und gemeinsam Content drehen können. So bewirbst du dich: Schick uns keinen langen Anschreibentext. Uns interessiert, wie du denkst und was du schon gemacht hast. Dafür brauchen wir zwei Dinge: Deinen Lebenslauf. Zwei bis drei Arbeitsproben. Links reichen. Dazu je ein, zwei Sätze: Was war das Ziel, und was hast du selbst gemacht? Bitte gib bei deiner Bewerbung deinen frühestmöglichen Starttermin an. Wir freuen uns auf dich! Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "remote",
-      "social media manager"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/even-logistics/social-media-managerin-berlin-298343",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-ff29b3f821cf",
-    "title": "Finanzberater (m/w/d) Remote Quereinsteiger",
-    "company": "StigRock Hiring",
-    "location": "Konz",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "100 % Homeoffice | Ortsunabhängig | Provisionsbasiert | Verdienst nach oben offen Du bist kommunikativ, ehrgeizig und möchtest selbst bestimmen, wie viel du verdienst? Dann werde Teil unseres Vertriebsteams! Wir suchen motivierte Finanzberater (m/w/d), die Lust haben, im Direktvertrieb durchzustarten. Bei uns zählen Engagement, Eigeninitiative und Verkaufserfolg – unabhängig davon, wo du wohnst oder von wo aus du arbeitest. Deine Aufgaben Aktive Gewinnung und Betreuung von Neukunden Präsentation und Vermittlung unserer Produkte und Dienstleistungen Führen von Verkaufsgesprächen und individuelle Kundenberatung Aufbau und Pflege langfristiger Kundenbeziehungen Eigenständige Organisation deiner Vertriebsaktivitäten Begleitung potenzieller Kunden vom Erstkontakt bis zum Abschluss Das bieten wir dir 100 % Homeoffice: Arbeite von überall aus. Ortsunabhängigkeit: Kein Büro, keine tägliche Präsenzpflicht. Attraktives Provisionsmodell: Deine Vergütung richtet sich nach deinem Verkaufserfolg. Verdienst nach oben offen: Dein Einkommen bestimmst du durch deine Leistung selbst. Freie Zeiteinteilung: Gestalte deinen Arbeitsalltag flexibel. Keine Einkommensgrenze: Je erfolgreicher du bist, desto mehr kannst du verdienen. Unterstützung und Einarbeitung: Wir lassen dich beim Einstieg nicht allein. Langfristige Perspektive: Baue dir eine nachhaltige Tätigkeit im Vertrieb auf. Das bringst du mit Freude am Umgang mit Menschen Kommunikationsstärke und Überzeugungskraft Motivation, Ehrgeiz und Eigeninitiative Selbstständige und strukturierte Arbeitsweise Zuverlässigkeit und Abschlussorientierung Idealerweise erste Erfahrungen im Vertrieb – Quereinsteiger sind ausdrücklich willkommen! Wichtig: Kein Schneeballsystem! Wir distanzieren uns ausdrücklich von Schneeballsystemen, unseriösen Vertriebsmodellen und kostenpflichtigen Einstiegskonstruktionen. Bei uns steht der tatsächliche Verkauf von Produkten und Dienstleistungen an echte Kunden im Mittelpunkt. Klingt interessant? Dann nutze deine Chance und werde Teil unseres Vertriebsteams! Wenn du motiviert bist, gerne verkaufst und deine Einkommensmöglichkeiten selbst gestalten möchtest, freuen wir uns darauf, dich kennenzulernen. Jetzt unverbindlich bewerben und den nächsten Schritt machen! Find Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "remote",
-      "private banking"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/stigrock-hiring/finanzberater-remote-quereinsteiger-konz-491517",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-d35fcdb84a49",
-    "title": "Grafikdesigner:in für statische Werbeanzeigen (100% remote)",
-    "company": "Kolibrim",
-    "location": "Hamburg",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Über Kolibrim Wir sind Kolibrim, ein kleines Beratungsteam für E-Commerce. Wir unterstützen Unternehmen dabei, ihren Onlinevertrieb auszubauen – unter anderem mit Online-Shops, Meta Ads, Google Ads und E-Mail-Marketing. Deine Aufgaben Du erstellst etwa 20 statische Werbe-Creatives pro Monat für unsere Kunden. Wir geben dir ein Konzept, Impulse und die gewünschte Werberichtung. Daraus entwickelst du eigenständig passende Hooks, Headlines, Botschaften und Call-to-Actions. Du setzt die Anzeigen im jeweiligen Markenstil um und achtest auf klare Gestaltung und gute Lesbarkeit. Meta Ads stehen im Fokus. Erfahrung mit statischen Anzeigen für andere Plattformen ist ebenfalls relevant. Du arbeitest Feedback ein und überarbeitest die Motive, bis sie passen. Das bringst du mit Mindestens zwei Jahre Berufserfahrung im Grafikdesign oder in einer vergleichbaren Designrolle Erfahrung mit der Erstellung von Werbe-Creatives, idealerweise Performance Creatives für Meta Ads Du entwickelst aus einem vorgegebenen Konzept selbstständig starke Hooks und Headlines. Du formulierst kurze, verständliche Werbetexte sicher auf Deutsch. Canva-Kenntnisse sind erwünscht, aber kein Muss. Du kannst auch mit einem anderen Gestaltungsprogramm arbeiten. Du arbeitest zuverlässig, selbstständig und sorgfältig mit Feedback. Erfahrung mit verschiedenen Marken oder aus einer Agentur ist ein Plus. Rahmen der Zusammenarbeit Etwa 20 bis 30 Stunden pro Monat Flexible Arbeitszeiten und vollständig remote Start: so bald wie möglich Zunächst drei Monate; bei guter Zusammenarbeit ist eine Fortsetzung möglich Freelance-Zusammenarbeit oder Anstellung auf Minijob-Basis möglich Vergütung Unser monatlicher Budgetrahmen liegt bei 400 bis maximal 500 Euro . Beschäftigungsmodell und Vergütung stimmen wir passend zur Zusammenarbeit gemeinsam ab. Bewerbung Bewirb dich bitte über JOIN und schick uns dein Portfolio oder einige aktuelle Arbeitsproben – am besten statische Werbe-Creatives, die du selbst erstellt hast. Besonders interessiert uns, woran du zuletzt gearbeitet hast. Eine kurze Motivation kannst du gern ergänzen; sie ist aber kein Muss. Wenn dein Profil passt, schicken wir dir im nächsten Schritt eine kleine Gestaltungsaufgabe. Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "remote",
-      "graphic arts and communication design"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/kolibrim/grafikdesignerin-fur-statische-werbeanzeigen-100-remote-hamburg-209576",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-bfc6da232de4",
-    "title": "Werkstudent (m/w/d) Online Marketing & Shop Management - 100 % Homeoffice",
-    "company": "Nutrition-Plus GmbH",
-    "location": "Berlin",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Bei nutri+ glauben wir an eine Welt, in der Tiere respektiert werden und niemand zurückgelassen wird. Deshalb setzen wir uns nicht nur für hochwertige vegane Produkte ein, sondern engagieren uns aktiv für den Tierschutz. Unser Online-Shop wächst stetig und damit auch die Möglichkeiten, noch mehr zu bewegen. Zur Unterstützung unseres Teams suchen wir ab sofort eine zuverlässige und motivierte Werkstudent:in (m/w/d) im Bereich Marketing & Contentpflege . Deine Mission Du bist die Person, die den Unterschied zwischen „passt schon“ und „wirklich korrekt“ sieht. Du hältst Inhalte, Daten und Texte in unserem Online-Shop aktuell, erkennst Fehler, bevor andere sie bemerken, und pflegst Listen und Datenbestände mit großer Sorgfalt. Mit Deiner strukturierten und gewissenhaften Arbeitsweise trägst Du maßgeblich zur Qualität unserer Marketingprozesse bei. Aufgaben Du unterstützt unser Team im Online Marketing und bei der Betreuung und Weiterentwicklung unseres Online Shops: Du pflegst Produkte, Kategorien, Bilder und Texte in Shopware und achtest auf vollständige, korrekte und ansprechend aufbereitete Inhalte Du erstellst und überarbeitest Shop-Seiten und Landingpages und überprüfst deren Darstellung und Verlinkungen Du unterstützt bei der Umsetzung von Marketingkampagnen, Rabattaktionen und Produktlaunches im Shop sowie bei der Aufbereitung von Newsletter-Inhalten Du unterstützt bei der Suchmaschinenoptimierung unserer Shop-Inhalte und wertest Shop- und Marketingkennzahlen aus Du erkennst Fehler und Verbesserungspotentiale, setzt Anpassungen nach Abstimmung eigenständig um und überprüfst anschließend das Ergebnis Du unterstütz das Marketing-Team und das Shop Management bei organisatorischen Aufgaben im Tagesgeschäft Qualifikation Du bist Student:in im Bereich Online Marketing, Betriebswirtschaft oder einer vergleichbaren Fachrichtung und bringst gute Studien- und schulische Leistungen mit Du hast idealerweise bereits Erfahrung mit Shopware oder einem vergleichbaren Shopsystem gesammelt Du arbeitest sorgfältig, zuverlässig und strukturiert, hast ein ausgeprägtes Auge fürs Detail und überprüfst Deine Arbeitsergebnisse auf Vollständigkeit und Korrektheit Du gibst Dich nicht vorschnell mit „passt schon“ zufrieden, sondern erkennst Verbesserungspotentiale und packst selbst an, um Dinge voranzubringen Du organisierst Dich im Homeoffice eigenständig, hältst Absprachen ein und bringst Aufgaben zuverlässig zu Ende Du verfügst über sehr gute Deutschkenntnisse in Wort und Schrift und bist sicher im Umgang mit MS-Office, insbesondere Excel Du teilst unsere Philosophie Benefits 100 % Remote – arbeite von überall in Deutschland Einen Stundenlohn von 16 € brutto Ein motiviertes, engagiertes Team mit einer gemeinsamen Mission Regelmäßige Team-Events Attraktive Mitarbeiter-Rabatte Die Möglichkeit, einen direkten Einfluss auf den Erfolg eines nachhaltig ausgerichteten Unternehmens zu nehmen Du findest Dich hier wieder und hast Lust ein wichtiger Teil unseres Teams zu werden? Dann bewirb Dich jetzt direkt bei unserer COO Svenja! Schicke uns Deine kompletten Bewerbungsunterlagen mit Lebenslauf, Anschreiben (inkl. frühestmöglichem Einstiegsdatum und der Info, wie lange Du noch studierst) und Zeugnissen (Abitur und Uni-Zwischenzeugnis mit Noten). Wir freuen uns auf Deine Bewerbung! Find more English Speaking Jobs in Germany on Arbeitnow",
+    "description": "Wer sind wir? Entstanden sind wir aus Deutschlands größter Finanzbildungsorganisation. Über 250.000 jungen Menschen haben wir gezeigt, wie Finanzen wirklich funktionieren. Aus dieser Mission ist Finanzklar entstanden. Denn Wissen allein reicht nicht – die meisten Menschen scheitern nicht am Verstehen, sondern an der Umsetzung. Genau hier setzen wir an: Wir helfen ganz konkret dabei, die richtigen Finanzentscheidungen zu treffen. Ohne Provisionslogik gegen den Kunden. Ohne undurchsichtige Produkte. Sondern mit echter, unabhängiger Beratung. Unsere Mission: Gute Finanzentscheidungen dürfen nicht länger nur den Experten überlassen sein – wir demokratisieren sie. Und dafür suchen wir dich. Als Media Buyer entscheidest du mit darüber, ob Menschen Finanzklar überhaupt kennenlernen. Wir suchen dafür jemanden, der nicht einfach Anzeigen schaltet, sondern versteht warum manche Kampagnen Menschen bewegen und andere nicht. Aufgaben Du planst, schaltest und optimierst unsere Meta-Ads-Kampagnen – von der Zielgruppe über das Budget bis zur täglichen Auswertung der Zahlen. Parallel entwickelst du die Creatives dazu: Anzeigenbilder, Videos und Texte, die unsere Botschaft transportieren. Du bringst zwei Dinge zusammen: Du analysierst Zahlen und verstehst, was sie bedeuten – und du entwickelst daraus Bilder und Texte, die Menschen wirklich ansprechen. Deine Aufgaben im Detail: Eigenständige Planung, Aufbau und Steuerung von Meta Ads Kampagnen (Facebook & Instagram) – von der Strategie bis zur Umsetzung Verwaltung und Optimierung von Werbebudgets mit klarem Fokus auf messbaren Ergebnissen (CPL, CTR, ROAS) Entwicklung von Kampagnenstrategien auf Basis von Zielgruppenanalysen und Marktbeobachtung Erstellung und Weiterentwicklung von Ad-Creatives – statisch und videobasiert – eigenständig oder in Zusammenarbeit mit dem Team Strukturiertes Testing von Zielgruppen, Creatives, Botschaften und Landingpages nach klarer Testlogik Regelmäßige Analyse der Kampagnenergebnisse und Ableitung konkreter Optimierungsmaßnahmen Erstellung verständlicher KPI-Reportings zur internen Auswertung und Weiterentwicklung der Strategie Aktive Mitgestaltung der Gesamtmarketingstrategie von Finanzklar Qualifikation Stellenanforderungen – was du mitbringst Fachlich: Analytisches Denkvermögen – du erkennst Muster in Zahlen, ziehst logische Schlüsse und kannst Daten in Entscheidungen übersetzen Grundverständnis für digitales Marketing und Social Media – du weißt wie Plattformen wie Facebook und Instagram funktionieren Affinität zu digitalen Tools und Systemen – neue Software erschließt du dir schnell und eigenständig Erste Erfahrungen mit Meta Ads, Google Ads oder vergleichbaren Plattformen sind ein Plus – kein Muss Meta Blueprint Zertifizierung von Vorteil – aber kein Ausschlusskriterium Sauberes, fehlerfreies Deutsch in Wort und Schrift – Pflicht Kreativ: Gespür für visuelle Wirkung – du erkennst was Menschen anspricht und was nicht Fähigkeit, Werbebotschaften klar und zielgruppengerecht zu formulieren Grundkenntnisse in Design- oder Videotools (z.B. Canva, Adobe Express, CapCut) von Vorteil – oder die Bereitschaft, sie zu erlernen Interesse an Storytelling und der Frage warum bestimmte Inhalte funktionieren und andere nicht Persönlich: Hohe Eigenmotivation – du treibst dich selbst an, auch wenn niemand nachfragt Schnelle Auffassungsgabe und Lernbereitschaft – du bist bereit, in kurzer Zeit viel aufzunehmen und anzuwenden Strukturierte und gewissenhafte Arbeitsweise – du arbeitest präzise, dokumentierst sauber und hältst dich an definierte Prozesse Offenheit für Feedback und Bereitschaft zur kontinuierlichen Weiterentwicklung Teamfähigkeit – du arbeitest eng mit Geschäftsführung und Team zusammen und kommunizierst proaktiv Vorerfahrung im Media Buying ist ein Plus – aber kein Muss. Entscheidend ist wer du als Mensch bist, nicht was auf deinem Lebenslauf steht. Benefits Was du bekommst Intensives Onboarding über ca. 6 Monate – du wirst hier wirklich aufgebaut, nicht ins kalte Wasser geworfen Attraktives Fixgehalt plus variable Bonusvergütung bei Zielerreichung – dein Einsatz wird direkt belohnt Einen Arbeitsplatz in einem Team das wächst, direkt kommuniziert und zusammenhält Echte Entwicklungsperspektive: wer hier gut wird, übernimmt wachsende Budgetverantwortung und gestaltet die Marketingstrategie aktiv mit Vollzeit oder Teilzeit – wir finden gemeinsam das Modell das passt Ein Unternehmen mit echter Mission – du hilfst Menschen, bessere finanzielle Entscheidungen zu treffen Find more English Speaking Jobs in Germany on Arbeitnow",
     "required_skills": [
       "remote",
       "online marketing"
     ],
     "requirements": [],
     "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/nutrition-plus-gmbh/werkstudent-online-marketing-shop-management-100-homeoffice-berlin-374050",
+    "url": "https://www.arbeitnow.com/jobs/companies/finanzklar-gmbh/media-buyer-meta-ads-berlin-112356",
     "date_posted": null
   },
   {
-    "id": "arbeitnow-d1fbc026dbac",
-    "title": "Sales Manager Factoring (m/w/d) mit 100 % Homeoffice",
-    "company": "PaKo Consulting",
+    "id": "arbeitnow-17c574040929",
+    "title": "Performance Marketing Manager / Meta Ads (m/w/d)",
+    "company": "Finanzklar GmbH",
     "location": "Berlin",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Startdatum: Ab sofort Einsatzort: Wohnort und Umgebung Vertragsart: Festanstellung durch unseren Kunden Über das Unternehmen Unser Mandant ist eine spezialisierte Bank mit Fokus auf Finanzierungslösungen für kleine und mittelständische Unternehmen. Der Schwerpunkt liegt dabei auf Factoring, Leasingrefinanzierung sowie individuellen Konsumentenkrediten. Das Unternehmen ist seit mehreren Jahrzehnten erfolgreich am Markt etabliert und bietet ein dynamisches, wachstumsorientiertes Arbeitsumfeld mit flachen Hierarchien und kurzen Entscheidungswegen. Durch seine offene Unternehmenskultur sowie regelmäßige Auszeichnungen im Bereich Innovation und Arbeitgeberattraktivität bietet unser Mandant hervorragende Perspektiven für Fachkräfte im Finanzsektor. Sales Manager Factoring (m/w/d) mit 100 % Homeoffice Ihre Aufgaben Verantwortung für den Vertrieb in Ihrer Region Identifikation und Gewinnung von Neukunden Nachhaltige Betreuung und Weiterentwicklung bestehender Kundenbeziehungen Pflege und Ausbau von Kooperationen sowie strategische Erweiterung unternehmerischen Netzwerks im Gebiet Ihr Profil Erfolgreich abgeschlossene kaufmännische Ausbildung, vorzugsweise im Bankwesen oder abgeschlossenes betriebswirtschaftliches Studium Erfahrung im Vertrieb von Factoring-Produkten, idealerweise im Außendienst Sehr gute betriebswirtschaftliche Kenntnisse Treffen nicht alle Punkte auf Sie zu? Senden Sie uns dennoch Ihren Lebenslauf . Unsere Erfahrung zeigt, dass viele Kriterien bei der Besetzung einer Position entscheidend sind, nicht immer nur die Offensichtlichen. Unser Kunde bietet: Attraktives Gehaltspaket Flexible Arbeitszeiten Mobiles Arbeiten / Homeoffice Mehr als 30 Urlaubstage Dienstwagen, auch zur privaten Nutzung Flache Hierarchien und kurze Entscheidungswege Gestaltungsfreiraum Beihilfeversicherung ergänzend zur GKV Betriebliche Altersvorsorge und VWL Gruppenunfallversicherung Vergünstigungen bei Verbundpartnern und Fitnessstudio Gesundheitsmanagement Fahrradleasing Firmenevents Regelmäßige Schulungen und Weiterbildungen Interesse? Sie finden die Jobbeschreibung spannend? Senden Sie uns direkt Ihren Lebenslauf und Ihre Gehaltsvorstellung. Wir freuen uns Sie kennen zu lernen und Sie bei unserem Kunden vorzustellen. Selbstverständlich versuchen wir auch alle offenen Fragen im Vorfeld mit Ihnen zu besprechen und fragen auch gerne nochmal bei unseren Kunden nach. Gerne können Sie uns unter Tel: 0211 976359632 kontaktieren. Diskretion hat bei uns oberste Priorität. Wir können Ihnen versichern, dass alle Daten und Unterlagen zu 100% vertraulich behandelt werden und wir keine Daten ohne Ihre vorherige Zustimmung weiterleiten werden.. Find Jobs in Germany on Arbeitnow",
+    "description": "Wer sind wir? Entstanden sind wir aus Deutschlands größter Finanzbildungsorganisation. Über 250.000 jungen Menschen haben wir gezeigt, wie Finanzen wirklich funktionieren. Aus dieser Mission ist Finanzklar entstanden. Denn Wissen allein reicht nicht – die meisten Menschen scheitern nicht am Verstehen, sondern an der Umsetzung. Genau hier setzen wir an: Wir helfen ganz konkret dabei, die richtigen Finanzentscheidungen zu treffen. Ohne Provisionslogik gegen den Kunden. Ohne undurchsichtige Produkte. Sondern mit echter, unabhängiger Beratung. Unsere Mission: Gute Finanzentscheidungen dürfen nicht länger nur den Experten überlassen sein – wir demokratisieren sie. Und dafür suchen wir dich. Als Performance Marketing Manager (m/w/d) entscheidest du mit darüber, ob Menschen Finanzklar überhaupt kennenlernen. Wir suchen dafür jemanden, der nicht einfach Anzeigen schaltet, sondern versteht warum manche Kampagnen Menschen bewegen und andere nicht. Aufgaben Du planst, schaltest und optimierst unsere Meta-Ads-Kampagnen – von der Zielgruppe über das Budget bis zur täglichen Auswertung der Zahlen. Parallel entwickelst du die Creatives dazu: Anzeigenbilder, Videos und Texte, die unsere Botschaft transportieren. Du bringst zwei Dinge zusammen: Du analysierst Zahlen und verstehst, was sie bedeuten – und du entwickelst daraus Bilder und Texte, die Menschen wirklich ansprechen. Deine Aufgaben im Detail: Eigenständige Planung, Aufbau und Steuerung von Meta Ads Kampagnen (Facebook & Instagram) – von der Strategie bis zur Umsetzung Verwaltung und Optimierung von Werbebudgets mit klarem Fokus auf messbaren Ergebnissen (CPL, CTR, ROAS) Entwicklung von Kampagnenstrategien auf Basis von Zielgruppenanalysen und Marktbeobachtung Erstellung und Weiterentwicklung von Ad-Creatives – statisch und videobasiert – eigenständig oder in Zusammenarbeit mit dem Team Strukturiertes Testing von Zielgruppen, Creatives, Botschaften und Landingpages nach klarer Testlogik Regelmäßige Analyse der Kampagnenergebnisse und Ableitung konkreter Optimierungsmaßnahmen Erstellung verständlicher KPI-Reportings zur internen Auswertung und Weiterentwicklung der Strategie Aktive Mitgestaltung der Gesamtmarketingstrategie von Finanzklar Qualifikation Stellenanforderungen – was du mitbringst Fachlich: Analytisches Denkvermögen – du erkennst Muster in Zahlen, ziehst logische Schlüsse und kannst Daten in Entscheidungen übersetzen Grundverständnis für digitales Marketing und Social Media – du weißt wie Plattformen wie Facebook und Instagram funktionieren Affinität zu digitalen Tools und Systemen – neue Software erschließt du dir schnell und eigenständig Erste Erfahrungen mit Meta Ads, Google Ads oder vergleichbaren Plattformen sind ein Plus – kein Muss Meta Blueprint Zertifizierung von Vorteil – aber kein Ausschlusskriterium Sauberes, fehlerfreies Deutsch in Wort und Schrift – Pflicht Kreativ: Gespür für visuelle Wirkung – du erkennst was Menschen anspricht und was nicht Fähigkeit, Werbebotschaften klar und zielgruppengerecht zu formulieren Grundkenntnisse in Design- oder Videotools (z.B. Canva, Adobe Express, CapCut) von Vorteil – oder die Bereitschaft, sie zu erlernen Interesse an Storytelling und der Frage warum bestimmte Inhalte funktionieren und andere nicht Persönlich: Hohe Eigenmotivation – du treibst dich selbst an, auch wenn niemand nachfragt Schnelle Auffassungsgabe und Lernbereitschaft – du bist bereit, in kurzer Zeit viel aufzunehmen und anzuwenden Strukturierte und gewissenhafte Arbeitsweise – du arbeitest präzise, dokumentierst sauber und hältst dich an definierte Prozesse Offenheit für Feedback und Bereitschaft zur kontinuierlichen Weiterentwicklung Teamfähigkeit – du arbeitest eng mit Geschäftsführung und Team zusammen und kommunizierst proaktiv Vorerfahrung im Performance Marketing Management ist ein Plus – aber kein Muss. Entscheidend ist wer du als Mensch bist, nicht was auf deinem Lebenslauf steht. Benefits Was du bekommst Intensives Onboarding über ca. 6 Monate – du wirst hier wirklich aufgebaut, nicht ins kalte Wasser geworfen Attraktives Fixgehalt plus variable Bonusvergütung bei Zielerreichung – dein Einsatz wird direkt belohnt Einen Arbeitsplatz in einem Team das wächst, direkt kommuniziert und zusammenhält Echte Entwicklungsperspektive: wer hier gut wird, übernimmt wachsende Budgetverantwortung und gestaltet die Marketingstrategie aktiv mit Vollzeit oder Teilzeit – wir finden gemeinsam das Modell das passt Ein Unternehmen mit echter Mission – du hilfst Menschen, bessere finanzielle Entscheidungen zu treffen Find more English Speaking Jobs in Germany on Arbeitnow",
     "required_skills": [
       "remote",
-      "private banking"
+      "online marketing"
     ],
     "requirements": [],
     "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/pako-consulting/sales-manager-factoring-mit-100-homeoffice-berlin-282195",
+    "url": "https://www.arbeitnow.com/jobs/companies/finanzklar-gmbh/performance-marketing-manager-meta-ads-berlin-333743",
     "date_posted": null
   },
   {
-    "id": "arbeitnow-3a014323b5e2",
-    "title": "Projektleiter (m/w/d) Customer Service | 100 % remote",
-    "company": "hey contact heroes GmbH",
-    "location": "Hamburg",
+    "id": "arbeitnow-069e08de0f86",
+    "title": "Account Executive, Sales Specialist (Cloud) - DACH",
+    "company": "Rubrik",
+    "location": "Remote",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Wir sind hey contact heroes, ein Kundenservice-Dienstleister aus dem Herzen von Hamburg, im Zentrum der HafenCity. Seit 2021 betreuen wir für Marken wie Telefónica, 1&1, Hamburg Wasser und enviaM deren Kundinnen und Kunden am Telefon, per Mail und im Chat. Mehr als 500 Teammitglieder arbeiten bei uns europaweit remote, und in den letzten Jahren sind wir jedes Jahr um 8 bis 10 Prozent gewachsen. Für unsere Kundenprojekte suchen wir eine Projektleiterin oder einen Projektleiter (m/w/d), die oder der Projekte im Customer Service eigenverantwortlich führt und für unsere Auftraggeber die erste Ansprechperson ist. Die Stelle ist zu 100 % remote und kann von überall auf der Welt besetzt werden. Aufgaben Du verantwortest eines oder mehrere unserer Kundenprojekte im Customer Service und bist die zentrale Ansprechperson für unsere Auftraggeber. Du führst die regelmäßigen Abstimmungen mit dem Kunden, nimmst Anforderungen auf, setzt sie gemeinsam mit dem Team um und sorgst dafür, dass die vereinbarten Ziele bei Servicelevel, Qualität und Produktivität erreicht werden. Im Alltag steuerst du das Projekt zusammen mit Teamleitungen, Workforce Management und Qualitätsmanagement. Du behältst die Kennzahlen im Blick, erstellst Reportings und leitest Maßnahmen ab, wenn etwas nicht rund läuft. Neue Projekte begleitest du vom Start an, koordinierst Schulungen und Einarbeitungen und kümmerst dich um Eskalationen. Qualifikation Für diese Stelle gibt es zwei feste Voraussetzungen. Bewerbungen, die nicht beide erfüllen, können wir leider nicht berücksichtigen. Erstens sprichst du Deutsch als Muttersprache oder mindestens auf C1/C2-Niveau, in Wort und Schrift. Zweitens hast du mindestens 2 Jahre Berufserfahrung als Projektmanager/in oder Account Manager/in im Customer Service. Darüber hinaus kennst du die typischen Kennzahlen im Kundenservice wie Servicelevel, Erreichbarkeit, AHT und Qualitätswerte und weißt, wie man sie beeinflusst. Du trittst gegenüber Kunden sicher auf, kommunizierst klar und behältst auch bei vielen Themen gleichzeitig den Überblick. Du arbeitest strukturiert, selbstständig und lösungsorientiert, und der Umgang mit Excel oder Google Sheets sowie mit gängigen CRM- und Ticketsystemen ist für dich selbstverständlich. Benefits Du arbeitest zu 100 % remote, egal wo auf der Welt du lebst. Du übernimmst Verantwortung für Projekte mit bekannten Marken und hast dabei viel Gestaltungsspielraum. Unsere Wege sind kurz, Entscheidungen fallen schnell, und du arbeitest eng mit der Geschäftsführung zusammen. Dazu kommt ein Team, das sich gegenseitig unterstützt, und ein Arbeitgeber, der wächst. Klingt nach dir und erfüllst du beide Voraussetzungen? Dann bewirb dich direkt hier über JOIN mit deinem Lebenslauf und gern ein paar Sätzen zu den Projekten oder Kunden, die du bisher im Customer Service betreut hast. Alles Weitere zu Vertrag und Vergütung besprechen wir gemeinsam im ersten Gespräch. Wir freuen uns auf dich! Find Jobs in Germany on Arbeitnow",
+    "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;h3 data-lfile-container=&quot;50e5774d-d563-4a55-8f08-ef895f573991&quot; data-pm-slice=&quot;1 1 []&quot;&gt;About the Team &amp;amp; Role&lt;/h3&gt; &lt;p&gt;Rubrik&#39;s Product Line Sales organisation drives focused growth across Rubrik&#39;s specialised workloads. The Cloud Product Line Sales team owns the cloud data protection and cyber recovery business across AWS, Azure, Google Cloud and OCI, including cloud-native workloads, DevOps platforms, cloud object storage and Rubrik Cloud Vault. The team partners closely with core Account Executives, Sales Engineers, Customer Success, channel partners and cloud alliances to bring deep product and technical expertise into every cloud opportunity, from first conversation through technical validation to close.&lt;/p&gt; &lt;p&gt;We&#39;re hiring a Cloud Product Line Sales Specialist to own and accelerate Rubrik&#39;s cloud business across Germany, Austria and Switzerland (DACH). This is a highly technical, quota-carrying overlay role. You&#39;ll be the subject-matter expert who can go deep on multi-account and multi-cloud architecture, native backup and recovery limits, the shared responsibility model and cloud cyber recovery, and use that fluency to win against cloud-native tools and point solutions. You&#39;ll reach personas that core often doesn&#39;t: Head of Cloud, Platform Engineering Leader, VP of Cloud Infrastructure and Cloud Cyber Manager.&lt;/p&gt; &lt;h3&gt;What You&#39;ll Do&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;Own the cloud product line number: partner with core Account Executives to identify, qualify and close cloud opportunities across existing and net-new accounts in DACH.&lt;/li&gt; &lt;li&gt;Win the must-win deals: work directly with customers to discover their challenges and priorities, build the sales artifacts (Champion and Economic Buyer presentations, TCO models, cloud risk summaries and financial justification), and build relationships with senior leaders to land our next largest cloud customers.&lt;/li&gt; &lt;li&gt;Lead with technical credibility: articulate Rubrik&#39;s cloud architecture and security posture, and the gaps in native cloud tools, and run or co-lead technical discovery, demos and proof-of-concept engagements alongside Sales Engineers.&lt;/li&gt; &lt;li&gt;Win competitive deals: build and defend positioning against cloud-native services, backup competitors and DIY scripting, translating technical differentiation into business value.&lt;/li&gt; &lt;li&gt;Build and run sales plays: partner with core leaders to build, implement and measure cloud plays, and deliver propensity lists, ideal customer profiles and field enablement.&lt;/li&gt; &lt;li&gt;Land lighthouse wins and scale through one-to-many: own adoption of new cloud-native features and workloads at launch, then scale the repeatable patterns through customer workshops, regional events, user groups and internal, channel and alliance enablement.&lt;/li&gt; &lt;li&gt;Leverage the ecosystem: co-sell with cloud alliances, marketplaces and channel partners across DACH.&lt;/li&gt; &lt;li&gt;Forecast with discipline: maintain accurate pipeline and forecast data in Salesforce, hold core accountable for execution on plays, and participate in regular business reviews.&lt;/li&gt; &lt;li&gt;Stay current: keep deep knowledge of Rubrik&#39;s cloud roadmap, the AWS, Azure, Google Cloud and OCI ecosystems and the competitive landscape, and bring field insight back to Product Management and Enablement.&lt;/li&gt; &lt;/ul&gt; &lt;h3&gt;Experience You&#39;ll Need&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;Complex infrastructure sales: 3+ years of quota-carrying experience selling complex infrastructure, data protection, security or cloud solutions to enterprise customers.&lt;/li&gt; &lt;li&gt;Cloud-native selling experience: comfortable selling cloud workload solutions, with experience at a cloud hyperscaler or another ISV focused on cloud workloads.&lt;/li&gt; &lt;li&gt;Genuine technical depth: comfortable discussing cloud architecture (accounts and subscriptions, IAM, storage and databases, Kubernetes), native backup and recovery mechanics, and security and compliance frameworks without relying solely on a Sales Engineer.&lt;/li&gt; &lt;li&gt;Proven technical selling motion: a track record of running or co-leading technical discovery and proof-of-concept engagements, not just handing off to a technical resource.&lt;/li&gt; &lt;li&gt;High-quality artifacts: able to build Champion and Economic Buyer decks and business cases on your own.&lt;/li&gt; &lt;li&gt;Overlay/specialist experience: prior success in a platform-selling model alongside core Account Executives, Sales Engineers and Customer Success.&lt;/li&gt; &lt;li&gt;Ecosystem fluency: able to work with cloud alliance and channel partners to source and close deals.&lt;/li&gt; &lt;li&gt;Track record: consistent quota attainment and strong pipeline generation.&lt;/li&gt; &lt;li&gt;Language: professional fluency in German and English, written and spoken, to engage technical and executive buyers across DACH.&lt;/li&gt; &lt;li&gt;Education: bachelor&#39;s degree or equivalent practical experience.&lt;/li&gt; &lt;/ul&gt; &lt;h3&gt;Preferred Qualifications&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;Experience at a cloud hyperscaler, a cloud infrastructure, security or infrastructure vendor, or a data platform company.&lt;/li&gt; &lt;li&gt;Hands-on cloud or DevOps credentials (AWS, Azure or GCP certifications, Kubernetes, infrastructure as code).&lt;/li&gt; &lt;li&gt;Familiarity with data platforms and data foundations (analytics, data warehouses).&lt;/li&gt; &lt;li&gt;Existing relationships with cloud, platform engineering or security buyers in target accounts across DACH. &lt;ul&gt; &lt;li&gt;Experience running field events, workshops or executive briefings.&lt;/li&gt; &lt;/ul&gt; &lt;/li&gt; &lt;/ul&gt; &lt;p&gt;#LI-remote #LI-CH2&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;h2&gt;Join Us in Securing and Accelerating the World&#39;s AI Transformation&lt;/h2&gt; &lt;p&gt;Rubrik (NYSE: RBRK) is the Security and AI Operations Company, delivering one platform built at the intersection of data, identity, and AI. The platform enables agentic cyber resilience and trusted AI operations for enterprises worldwide, built to recover before disruption strikes and stay a step ahead, so security is never the reason ambition stalls.&lt;/p&gt; &lt;p&gt;&lt;a href=&quot;https://www.linkedin.com/company/rubrik-inc/mycompany/verification/&quot;&gt;Linkedin&lt;/a&gt; | &lt;a href=&quot;https://twitter.com/rubrikinc&quot;&gt;X (formerly Twitter)&lt;/a&gt; | &lt;a href=&quot;https://www.instagram.com/rubrikinc/&quot; target=&quot;_blank&quot;&gt;Instagram&lt;/a&gt; |&amp;nbsp;&lt;a href=&quot;https://www.rubrik.com&quot;&gt;Rubrik.com&lt;/a&gt;&lt;/p&gt; &lt;h2&gt;Inclusion @ Rubrik&lt;/h2&gt; &lt;p&gt;At Rubrik, we are dedicated to fostering a culture where people from all backgrounds are valued, feel they belong, and believe they can succeed. Our commitment to inclusion is at the heart of our mission to secure the world’s data.&lt;/p&gt; &lt;p&gt;Our goal is to hire and promote the best talent, regardless of background. We continually review our hiring practices to ensure fairness and strive to create an environment where every employee has equal access to opportunities for growth and excellence. We believe in empowering everyone to bring their authentic selves to work and achieve their fullest potential.&lt;/p&gt; &lt;h3&gt;Our inclusion strategy focuses on three core areas of our business and culture:&lt;/h3&gt; &lt;ul&gt; &lt;li&gt; &lt;p style=&quot;line-height: 1;&quot;&gt;Our Company: We are committed to building a merit-based organization that offers equal access to growth and success for all employees globally. Your potential is limitless here.&lt;/p&gt; &lt;/li&gt; &lt;li style=&quot;line-height: 1;&quot;&gt; &lt;p&gt;Our Culture: We strive to create an inclusive atmosphere where individuals from all backgrounds feel a strong sense of belonging, can thrive, and do their best work. Your contributions help us innovate and break boundaries.&lt;/p&gt; &lt;/li&gt; &lt;li&gt; &lt;p style=&quot;line-height: 1;&quot;&gt;Our Communities: We are dedicated to expanding our engagement with the communities we operate in, creating opportunities for underrepresented talent and driving greater innovation for our clients. Your impact extends beyond Rubrik, contributing to safer and stronger communities.&lt;/p&gt; &lt;/li&gt; &lt;/ul&gt; &lt;h2&gt;Equal Opportunity Employer/Veterans/Disabled&lt;/h2&gt; &lt;p&gt;Rubrik is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, genetic information, protected veteran status, or any other status protected by applicable law. Rubrik provides equal employment opportunities to employees and applicants in all terms and conditions of employment, including recruiting, hiring, promotion, compensation, training, leave, and termination.&lt;/p&gt; &lt;p&gt;Rubrik provides reasonable accommodations to qualified applicants and employees with disabilities in accordance with applicable law. If you need an accommodation to participate in the application process or to perform your job, please contact&amp;nbsp;&lt;a ----- ----- Accommodations may include changes to the application process, documents in an alternate format, a sign language interpreter, or specialized equipment.&lt;/p&gt; &lt;p&gt;&lt;a href=&quot;https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf&quot; target=&quot;_blank&quot;&gt;EEO IS THE LAW&lt;/a&gt;&lt;/p&gt; &lt;p&gt;&lt;a href=&quot;https://www.dol.gov/sites/dolgov/files/olms/regs/compliance/eo_posters/employeerightsposter2page_19final.pdf&quot; target=&quot;_blank&quot;&gt;NOTIFICATION OF EMPLOYEE RIGHTS UNDER FEDERAL LABOR LAWS&lt;/a&gt;&lt;/p&gt;&lt;/div&gt; Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-sales-specialist-cloud-dach-478895",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-17dae11dcd7d",
+    "title": "Hyperscaler & Systems Integrator Partner Manager (North America)",
+    "company": "ElevenLabs",
+    "location": "Remote",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning &amp; development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend. About the role We’re looking for an experienced partnerships leader to own and scale ElevenLabs’ strategic relationships with cloud hyperscalers and Systems Integrators, the companies whose platforms, field teams and delivery capacity sit at the heart of how enterprises buy and deploy voice and customer experience AI. You’ll build and manage co-sell and marketplace programmes with AWS, Microsoft Azure and Google Cloud, and build joint GTM and delivery motions with Regional and Global Systems Integrators. The goal: get ElevenLabs deeply embedded in hyperscaler partner networks and SI practices, so that when enterprises modernize their contact centers or build on cloud infrastructure, ElevenLabs is the natural AI voice layer, and partners have both the incentive and the capacity to sell and deliver it. This is a 0→1 build in a high-leverage category. You’ll design co-sell and SI GTM frameworks, drive pipeline with hyperscaler field teams, structure marketplace and private offer motions, negotiate referral, resell and joint-offering agreements with SIs, and own the revenue and pipeline outcomes that come from these relationships. What success looks like (first 6-9 months) Partner-sourced and influenced revenue: closed-won ARR attributable to hyperscaler and SI relationships Hyperscaler marketplace and co-sell presence: listings live, co-sell registrations flowing, and active motions running with hyperscaler field teams SI practice activation: named SI practice leads, certified practitioners and at least one joint offering or solution play in market Partner-sourced pipeline: qualified opportunities sourced or co-sold through hyperscaler and SI field teams each quarter Field activation: measurable engagement with hyperscaler sellers and SI client partners and delivery teams, not just BD or alliance leads, translating to warm intros and joint account planning Requirements 8+ years in technology partnerships, alliances, or GTM roles within SaaS or cloud, with direct experience running hyperscaler partner programmes and SI/GSI partnerships Hands-on experience with hyperscaler co-sell programmes (AWS ISV Accelerate and ACE, Microsoft AI Cloud Partner Programme, Google Cloud Partner Advantage or equivalent) and marketplace operations (listings, private offers, commit burndown). You know how field co-sell actually works, not just the theory Working knowledge of the SI ecosystem: relationships with practice leads and client partners at GSIs and RSIs, and an understanding of how SIs build practices, attach services to software ARR, and allocate delivery capacity A builder mindset: experience creating co-sell and SI motions from 0→1, rather than inheriting a mature programme Comfortable with technical, API-driven products; able to work with solutions engineers to scope solution architectures and articulate ElevenLabs’ value to technical partner audiences Experience building enablement, certification or reference architectures that activate partner field and delivery teams at scale Based in North America Bonus: background combining 3-4 years in a quota-carrying sales or solutions role with 3-4 years in partnerships or alliances; prior experience at a company that successfully scaled through cloud marketplace and SI channels Location This role is remote-first, so it can be executed from anywhere in North America, with the ability to operate in US Eastern and Pacific timezones. If you prefer, you can work from our offices in New York or San Francisco. #LI-Remote We are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses. Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "revenue"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-hyperscaler-systems-integrator-partner-manager-north-america-154298",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-d6ebe919ebf5",
+    "title": "Senior Engineer Datenmigration (m/w/d) – Informatica & Oracle/PL-SQL",
+    "company": "Callista Group AG",
+    "location": "Remote job",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Dich erwartet eine anspruchsvolle Datenmigrationsaufgabe, bei der du die Ablösung von Informatica PowerCenter durch ein metadatengesteuertes Oracle-/PL/SQL-Framework aktiv mitgestaltest und die Migration der Datenlogik hands-on in einem erfahrenen, interdisziplinären Team vorantreibst. Hauptaufgaben: Migration der Ladelogik (Monat 1–9) Informatica-Mappings analysieren: SQL-Overrides (teils mehrere tausend Zeilen), Expressions, Lookups, Router, Aggregatoren, Pre-/Post-SQL Logik nach Oracle SQL bzw. PL/SQL überführen (Insert-/Update-Logik, MERGE) und als Templates im Metadaten-Framework des Kunden ablegen Am Migrationswerkzeug mitbauen: Regelwerk, Generator, Vergleichsverfahren Ergebnisgleichheit nachweisen: Abgleich alt gegen neu und Laufzeit, inklusive Performance-Tuning &nbsp; Dateischnittstellen in Oracle (ab Monat 3 parallel, ab Monat 10 vollständig) Generisches Lade-Framework für CSV-, Fixformat-, XML- und XLSX-Dateien direkt in Oracle-Staging-Tabellen (External Tables, XMLTABLE) Export-Framework für Lieferdateien an Abnehmer im unveränderten Format, inklusive EBCDIC und Fixformat (UTL_FILE) Prüfungen, Protokollierung über das Logging des Kunden, Einbindung in Automic Byte-genauer Vergleich der Ausgabedateien alt gegen neu Anforderungen: Mehrjährige Erfahrung mit Oracle SQL und PL/SQL im Data-Warehouse-Umfeld (Packages, MERGE, Bulk-Verarbeitung, Ausführungspläne) Informatica PowerCenter: Mappings und SQL-Overrides lesen und die Logik fachlich korrekt nachbauen Erfahrung mit Performance-Tuning in Oracle Sorgfältige, nachvollziehbare Arbeitsweise: Testen und Nachweisen gehört für dich dazu Deutsch verhandlungssicher in Wort und Schrift: Projektsprache, Abstimmungen mit dem Kunden und Dokumentation sind auf Deutsch Von Vorteil: External Tables, XMLTABLE, UTL_FILE, Zeichensätze und EBCDIC Metadatengesteuerte Lade-Frameworks oder Code-Generatoren Automic (UC4) oder vergleichbare Scheduler Migrationsprojekte, idealerweise eine Informatica-Ablösung Versicherungen oder Finanzdienstleister, regulatorisches Umfeld (DORA, VAIT) Python oder Shell für eigene Hilfswerkzeuge; offener Umgang mit KI-Assistenten in der Entwicklung &nbsp; Generelle Rahmenbedingungen: Pensum: Einstieg ca. 60–70 % in den ersten zwei Monaten, danach 100 % Einsatz:&nbsp; Start voraussichtlich Januar 2027 für ca. 12 Monate Arbeitsort: überwiegend remote innerhalb Deutschland; vor Ort beim Kunden in Deutschland punktuell, rund 1–3 Tage pro Monat Sehr gute Deutschkenntnisse zwingend Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "engineering",
+      "remote"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/callista-group-ag/remote-senior-engineer-datenmigration-informatica-oracle-pl-sql-frankfurt-42657",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-67eeabb9b2d2",
+    "title": "Senior Engineer Workflow-Migration (m/w/d) – Informatica & Automic",
+    "company": "Callista Group AG",
+    "location": "Remote job",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Dich erwartet eine technisch anspruchsvolle Schlüsselrolle bei der Ablösung von Informatica PowerCenter durch Automic. Du verantwortest die Konzeption und Umsetzung der Workflow-Migration und stellst durch deterministische Prozesse und gezielte Regressionstests die korrekte und nachvollziehbare Überführung in die neue Systemarchitektur sicher. Dabei arbeitest du hands-on in einem erfahrenen, interdisziplinären Projektteam. &nbsp; Hauptaufgaben: Informatica-Workflows analysieren und Muster ableiten: Sessions, Worklets, Decisions, Links mit Bedingungen, Command- und Assignment-Tasks, Restart-Logik Regelwerk für die Überführung festlegen und mit dem Kunden abstimmen, ausgerichtet auf dessen Zielbild für die Workflows Überführungswerkzeug bauen: Parser für den Informatica-XML-Export (z. B. mit Oracle XMLTABLE) und Ausgabe in das Metamodell des Kunden Bestehenden PL/SQL-Generator für Automic weiterentwickeln: Container (JOBP) für Worklets, Verzweigungen, Validierung Automatisierten Regressionstest der Ablaufreihenfolge aufbauen und Massenläufe begleiten; nicht überführbare Fälle protokollieren und lösen Übergabe mit Quellcode und Dokumentation, Abnahme im Testmandanten vorbereiten &nbsp; Anforderungen: Fundierte Erfahrung mit Informatica PowerCenter Workflow Manager: Workflows, Worklets, Sessions, Parameter, Restart-Verhalten Erfahrung mit Automic Workload Automation (UC4): JOBP, JOBS, Variablen, Abhängigkeiten Gute Oracle-SQL- und PL/SQL-Kenntnisse Erfahrung im Bau von Werkzeugen, Generatoren oder metamodellbasierten Lösungen Deutsch verhandlungssicher in Wort und Schrift: Projektsprache, Abstimmungen mit dem Kunden und Dokumentation sind auf Deutsch &nbsp; Von Vorteil: Migration von Scheduling- oder ETL-Landschaften, idealerweise Informatica → Automic XML-Verarbeitung in Oracle (XMLTABLE, XMLType) Testautomatisierung und Regressionstests für Abläufe Versicherungen oder Finanzdienstleister, regulatorisches Umfeld (DORA, VAIT) Offener Umgang mit KI-Assistenten in der Entwicklung &nbsp; Generelle Rahmenbedingungen: Pensum: Einstieg stabil ca. 70-80 % über rund 10 Monate Einsatz:&nbsp; Start voraussichtlich Januar 2027 für ca. 12 Monate Arbeitsort: überwiegend remote innerhalb Deutschland; vor Ort beim Kunden in Deutschland punktuell, rund 1–3 Tage pro Monat Sehr gute Deutschkenntnisse zwingend Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "engineering",
+      "remote"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/callista-group-ag/remote-senior-engineer-workflow-migration-informatica-automic-frankfurt-26364",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-755edc4c719b",
+    "title": "Senior SAP Analytics & AI Consultant (m/w/d)",
+    "company": "promantis GmbH",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Wer wir sind Gestalte mit uns die datengetriebene Zukunft der Energiewirtschaft Daten sind für Dich mehr als Zahlen in einem Reporting? Du möchtest Unternehmen dabei unterstützen, aus Daten echte Erkenntnisse, bessere Entscheidungen und nachhaltigen Geschäftswert zu schaffen? Dann bist Du bei promantis genau richtig. Als SAP- und IT-Beratungsunternehmen begleiten wir seit 2008 führende Unternehmen der Energiewirtschaft bei ihrer digitalen Transformation. Neben unseren etablierten Schwerpunkten rund um SAP Utilities, S/4HANA, Integration und Transformation bauen wir unsere Kompetenzen in den Bereichen Data Analytics, Business Intelligence, Cloud Data Platforms und Artificial Intelligence konsequent aus. Unsere Mission: Die digitale Zukunft der Energiewirtschaft gestalten. Dabei verbinden wir technologische Innovation mit fachlicher Expertise, pragmatischem Vorgehen und einer Kultur, die auf Vertrauen, Eigenverantwortung und Zusammenarbeit setzt. Deine Herausforderung und Aufgaben Analytics befindet sich im Wandel: Klassische Data Warehouses entwickeln sich zu intelligenten, cloudbasierten Datenplattformen. Reporting wird durch Predictive Analytics ergänzt. Künstliche Intelligenz eröffnet völlig neue Möglichkeiten der Unternehmenssteuerung. Genau hier kommst Du ins Spiel. Als Senior SAP Analytics & AI Consultant unterstützt Du unsere Kunden dabei, moderne Data-&-Analytics-Landschaften aufzubauen, bestehende SAP-BW-Umgebungen zu transformieren und neue Technologien wie SAP Datasphere, SAP Analytics Cloud oder Artificial Intelligence sinnvoll nutzbar zu machen. Dabei agierst Du nicht nur als technischer Spezialist, sondern als vertrauensvoller Sparringspartner für unsere Kunden. Deine Aufgaben: Du berätst unsere Kunden bei der Konzeption und Weiterentwicklung moderner Data-, Analytics- und BI-Lösungen. Du entwickelst zukunftsfähige Datenarchitekturen auf Basis von SAP BW/4HANA, SAP Datasphere, SAP HANA Cloud und SAP Business Technology Platform. Du konzipierst und implementierst Reporting-, Dashboarding-, Planungs- und Forecasting-Lösungen mit SAP Analytics Cloud. Du entwickelst Datenmodelle, Datenflüsse sowie ETL- und ELT-Prozesse und integrierst SAP- und Non-SAP-Datenquellen. Du unterstützt bei der Modernisierung bestehender BW-Landschaften und begleitest Transformations- und Migrationsprojekte. Du entwickelst analytische Lösungen im Umfeld von S/4HANA Embedded Analytics, CDS Views und Analytical Queries. Du identifizierst sinnvolle Einsatzmöglichkeiten für Artificial Intelligence, Generative AI, Predictive Analytics und intelligente Automatisierung. Du entwickelst gemeinsam mit Kunden konkrete Analytics- und AI-Use-Cases für Forecasting, Planung, Anomalieerkennung oder datengetriebene Entscheidungsprozesse. Du führst Workshops durch und übersetzt fachliche Anforderungen in tragfähige technische Konzepte. Du übernimmst Verantwortung für Arbeitspakete, Architekturentscheidungen und die fachliche Weiterentwicklung unserer Analytics-Kompetenzen. Das bringst Du mit Fachlich Mehrjährige Erfahrung im SAP Analytics-, BI- oder Data-Warehouse-Umfeld Sehr gute Kenntnisse in SAP BW oder SAP BW/4HANA Erfahrung mit Datenmodellierung und Reporting-Lösungen Gute Kenntnisse in SAP HANA, SQL und idealerweise SQLScript Erfahrung mit Datenintegration, Schnittstellen und modernen Analytics-Architekturen Verständnis für S/4HANA und dessen Analytics-Möglichkeiten Persönlich Du denkst analytisch, strukturiert und lösungsorientiert. Du hinterfragst Anforderungen und bringst eigene Ideen ein. Du kannst komplexe technische Zusammenhänge verständlich vermitteln. Du arbeitest gerne eigenverantwortlich und übernimmst Verantwortung. Du begeisterst Dich für neue Technologien und möchtest Dich fachlich weiterentwickeln. Du teilst Dein Wissen gerne mit Kunden und Kolleg:innen. Erfahrung in der Energiewirtschaft? Umso besser. Besonders spannend sind Kenntnisse in Bereichen wie: SAP IS-U bzw. SAP S/4 Utilities Energiedatenmanagement (EDM) Marktkommunikation Smart Metering Abrechnung & Fakturierung Regulatorisches Reporting Transformations- und Migrationsprojekte bei Energieversorgern Keine Sorge: Branchenerfahrung ist ein Plus, aber keine Voraussetzung. Viel wichtiger sind Neugier, Lernbereitschaft und Freude an komplexen Datenlandschaften. Das erwartet Dich Dein Technologie-Stack Dich erwartet ein modernes und vielseitiges Umfeld, in dem klassische SAP-BI-Kompetenzen auf Cloud-Technologien und Zukunftsthemen wie AI treffen: SAP Data & Analytics SAP BW & BW/4HANA SAP Datasphere SAP Analytics Cloud (SAC) SAP HANA & SAP HANA Cloud SAP Business Data Cloud SAP Business Technology Platform (BTP) S/4HANA Embedded Analytics CDS Views & Analytical Queries Datenintegration & Entwicklung SQL & SQLScript ABAP & ABAP Objects ODP OData & REST APIs ETL- & ELT-Prozesse BW Modeling Tools Zukunftsthemen Artificial Intelligence & Generative AI SAP Joule Predictive Analytics Data Fabric & Data Mesh Lakehouse-Architekturen Data Governance & AI Governance Optional Microsoft Fabric Databricks Snowflake Power BI Python & Machine Learning Deine Benefits bei promantis Wir glauben daran, dass die besten Lösungen dort entstehen, wo Menschen ihre Potenziale entfalten können. Deshalb erwarten Dich bei uns nicht nur spannende Aufgaben, sondern auch Rahmenbedingungen, die Flexibilität, Weiterentwicklung und Lebensqualität fördern: Beratung ohne klassischen Beratungsdruck Ca. 90 % Remote-Arbeit Planbare Reisetätigkeit statt permanenter Kundeneinsätze Flexible Arbeitszeiten und Vertrauensarbeitszeit Gehalt je nach Erfahrung und Qualifikation (ca. 80.000 100.000€ p.a.). Analytics, Cloud & AI mit Zukunft SAP Datasphere SAP Analytics Cloud SAP Business Data Cloud Artificial Intelligence & Generative AI Data-Driven Transformationen in der Energiewirtschaft Weiterbildung, die wirklich stattfindet Individuelle Schulungen und Zertifizierungen Raum für Innovation, Forschung und neue Technologien Mitarbeit beim Aufbau neuer Themenfelder Kultur, die gelebt wird Menschlichkeit & Vertrauen Echte Zusammenarbeit statt Einzelkämpfertum Offene Feedback- und Lernkultur Gestaltungsspielraum und kurze Entscheidungswege Weitere Benefits 30 Tage Urlaub Workation-Möglichkeiten Epassi - Deine Fitness- und Wellbeingplattform E-Bike-Leasing Betriebliche Altersvorsorge Zusatzkrankenversicherung Transparente Karriere- und Gehaltsmodelle Regelmäßige Team-Events Klingt nach Deinem nächsten Karriereschritt? Du möchtest Analytics neu denken, moderne Datenplattformen gestalten und Artificial Intelligence dort einsetzen, wo sie echten Mehrwert schafft? Dann freuen wir uns darauf, Dich kennenzulernen. Bewirb Dich als Senior SAP Analytics & AI Consultant (m/w/d) und gestalte gemeinsam mit uns die datengetriebene Zukunft der Energiewirtschaft. Bitte bewirb Dich über den Button auf dieser Seite. Noch mehr zu uns erfährst Du über unsere Karriereseite oder auf Kununu. Vielen Dank für Deine Zeit und Dein Interesse. Kathrin Conradsen Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "business intelligence"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/promantis-gmbh/senior-sap-analytics-ai-consultant-berlin-257730",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-e9ee76a22f25",
+    "title": "SAP IS-U / S/4 Utilities Consultant (m/w/d)",
+    "company": "promantis GmbH",
+    "location": "Remlingen",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Gestalte mit uns die digitale Zukunft der Energiewirtschaft Du kennst die Anforderungen der Energiebranche – von Marktkommunikation bis Smart Metering – und möchtest nicht nur Systeme betreiben, sondern Prozesse wirklich verstehen, verbessern und weiterentwickeln? Dann bist du bei promantis genau richtig. Wir verbinden tiefe SAP-Expertise mit energiewirtschaftlichem Know-how und begleiten führende Energieversorger bei ihrer Transformation – pragmatisch, partnerschaftlich und mit echtem Impact. Dabei arbeiten wir professionell, progressiv und proaktiv – und vor allem auf Augenhöhe. Aufgaben Deine Aufgaben Du arbeitest in einer komplexen und hoch relevanten Systemlandschaft und übernimmst Verantwortung für geschäftskritische Prozesse: Beratung und Weiterentwicklung von SAP IS-U / S/4 Utilities Systemen Verantwortung für Marktkommunikation (MaKo) und Prozesse im Messwesen (WiM) Analyse, Optimierung und Stabilisierung von End-to-End-Prozessen (z.B. Lieferantenwechsel, MSB) Umsetzung und Begleitung regulatorischer Anforderungen und Formatumstellungen (z.B. BDEW, IM4G) Fehleranalyse und Clearing im EDIFACT-/EDI-Umfeld (UTILMD, MSCONS, INVOIC etc.) Unterstützung und Umsetzung im Customizing und in ABAP (OO) Integration von Schnittstellen (IDOC, APIs, Middleware, SAP PI/PO) Mitarbeit oder Leitung von Projekten rund um Smart Metering und S/4 Transformation Durchführung von Tests sowie Qualitätssicherung Schnittstelle zwischen Fachbereich und IT – du bringst beides zusammen Qualifikation Das bringst Du mit Fachlich Erfahrung im SAP IS-U oder S/4 Utilities Umfeld Fundiertes Verständnis der Energiewirtschaft und Marktprozesse Know-how in MaKo, WiM, EDM, Bilanzierung oder MSB Erfahrung mit EDIFACT, EDI-Prozessen und Fehlerhandling Technisches Verständnis (z.B. ABAP, Schnittstellen, SAP-Architekturen) Persönlich Analytische, strukturierte und lösungsorientierte Arbeitsweise Hands-on Mentalität und Freude an komplexen Herausforderungen Kommunikationsstärke und Spaß an Zusammenarbeit Selbstständiges Arbeiten im Projektumfeld Benefits Das erwartet Dich Beratung neu gedacht – ohne klassischen Beratungsdruck ca. 90% Remote Reisen nur punktuell und planbar ( Flexibilität & Vertrauen Vertrauensarbeitszeit ohne starre Vorgaben Workation möglich ( und wird bei uns gelebt ) Weiterentwicklung, die wirklich stattfindet Individuelle Weiterbildungen & Zertifizierungen Raum für eigene Themen, Innovation & Wissenstransfer Spannende Themen mit Zukunft Smart Metering S/4HANA Transformation Digitalisierung der Energiewirtschaft Team & Kultur echtes Team statt Einzelkämpfertum offene Kommunikation & Zusammenarbeit auf Augenhöhe kurze Entscheidungswege & viel Gestaltungsspielraum Fair & transparent Klare Gehaltsbänder & Entwicklungsperspektiven Gehalt je nach Erfahrung und Qualifikation (ca. 80.000–95.000€ p.a.). 30 Tage Urlaub + flexible Zeitmodelle Warum promantis? Weil du hier nicht einfach „im Projekt arbeitest“, sondern Teil eines Teams bist, das Verantwortung übernimmt, Wissen teilt und gemeinsam besser wird. Weniger Reisedruck Mehr Vertrauen Echte Entwicklung Klingt nach Dir? Dann freuen wir uns darauf, Dich kennenzulernen – ganz unkompliziert und ohne langen Bewerbungsprozess. Falls Du Fragen hast, kontaktiere mich gerne via XING, LinkedIn , klassisch per Mail oder Telefon +49173 452 9770. Noch mehr zu uns erfährst Du über unsere Karriereseite oder auf Kununu . Vielen Dank für Deine Zeit und Dein Interesse. Kathrin Conradsen Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "sap/erp consulting",
+      "development"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/promantis-gmbh/sap-is-u-s-4-utilities-consultant-remlingen-282451",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-017e2e1d57e5",
+    "title": "Consultant HR Digitalisierung (m/w/d)",
+    "company": "DignativeX",
+    "location": "Kriftel",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Wir bei DignativeX unterstützen unsere Kunden bei der Digitalisierung ihrer HR-Prozesse. Wir implementieren moderne Softwarelösungen und automatisieren Workflows — von der Einführung von HR-Plattformen bis zur Entwicklung individueller Software. Aufgaben Als Consultant HR Digitalisierung bist du Teil unseres Teams und unterstützt unsere Kunden dabei, ihre HR-Landschaft zu modernisieren. Du arbeitest an der Schnittstelle zwischen HR-Fachbereich und Technologie. Was dich erwartet: Implementierung und Konfiguration von HR-Software bei unseren Kunden (Schwerpunkt Personio) Analyse bestehender HR-Prozesse und Entwicklung digitaler Lösungen Mitarbeit an der Entwicklung eigener Produkte und Tools mit modernen Web-Technologien (React) Nutzung von Vibe Coding / KI-gestützter Entwicklung als Teil deines täglichen Werkzeugkastens Direkte Zusammenarbeit mit Kunden — von der Anforderungsaufnahme bis zum Go-Live Qualifikation Du bringst zuminest einige der hier genannten Qualifikation mit. Noch wichtiger ist, dass Du Dich in diesen Themenbereichen weiterentwicklen möchtest: Ca. 2 Jahre Berufserfahrung im Bereich HR-Digitalisierung, HR-IT oder Software-Implementierung Erfahrung mit Personio (Konfiguration, Workflows, Schnittstellen) Kenntnisse in Power Automate zur Prozessautomatisierung KI-gestützte Entwicklung (Vibe Coding) — du nutzt moderne Tools, um schneller und smarter zu arbeiten Strukturierte, eigenverantwortliche Arbeitsweise Sehr gute Deutschkenntnisse, gute Englischkenntnisse Benefits Abwechslungsreiche Projekte bei verschiedenen Kunden Arbeit mit modernen Technologien und KI-Tools Keine Hierarchien und kurze Entscheidungswege Hybrides Arbeiten mit flexibler Zeiteinteilung Raum für Eigeninitiative und persönliche Weiterentwicklung Interesse? Bewirb dich direkt — ein kurzes Anschreiben und dein Lebenslauf reichen uns. Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "consulting",
+      "engineering"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/dignativex/consultant-hr-digitalisierung-kriftel-310578",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-943686f7c47e",
+    "title": "Praktikant (m/w/d) Human Resources / Personal Remote",
+    "company": "allaboutHRLaw GmbH",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Die allaboutHRLaw GmbH ist ein erfahrenes Beratungsunternehmen für professionelle und praxisnahe Personalarbeit. Als HR as a Service-Partner unterstützen wir Unternehmen unterschiedlicher Größen und Branchen, insbesondere Start-ups sowie kleine und mittelständische Unternehmen (KMU) bei ihren personalwirtschaftlichen Herausforderungen – flexibel, individuell und bedarfsgerecht. Ob vollständige Übernahme der Personalarbeit, Unterstützung bei einzelnen HR-Themen oder langfristige Begleitung als externe Personalabteilung: Wir entwickeln Lösungen, die zu den Anforderungen, Strukturen und Entwicklungsphasen unserer Kunden passen. Dabei setzen wir auf partnerschaftliche Zusammenarbeit, fundiertes Fachwissen und eine nachhaltige Betreuung. Unser Team aus erfahrenen HR-Profis ist bundesweit tätig, insbesondere in den Regionen Berlin, Hamburg, Frankfurt am Main, Leipzig, Düsseldorf und München. Unser Standort in Leipzig bildet dabei die zentrale Basis für unsere internen und administrativen Aufgaben. Aufgaben Du hast Lust, in die Welt der Personalentwicklung einzutauchen und möchtest uns als Praktikant (m/w/d) im Bereich Human Resources tatkräftig unterstützen? Dann suchen wir genau DICH, um unser wachsendes Team zu bereichern! Deine Aufgaben: Recruiting Support : Du hilfst bei der Stellenschaltung und -aktualisierung und unterstützt uns im gesamten Recruiting-Prozess. Bewerbermanagement : Vom ersten Kontakt bis zum Bewerbungsgespräch – Du organisierst und koordinierst den gesamten Ablauf und nimmst aktiv am Auswahlprozess teil. Administrative Tätigkeiten : Du pflegst Personalakten, bearbeitest Anfragen und kümmerst dich um die Anforderung von Personalunterlagen. Onboarding : Du gestaltest unseren Onboarding-Prozess aktiv mit und unterstützt die neuen Teammitglieder bei ihrem Start. Projektarbeit : Du übernimmst eigenständig kleinere Projekte und bringst frische Ideen in unsere HR-Strategien ein. Qualifikation Das bringst Du mit: Strukturierte Arbeitsweise : Du arbeitest genau, selbstständig und behältst auch bei mehreren Aufgaben den Überblick. Teamplayer : Du kannst gut mit anderen zusammenarbeiten und kommunizierst klar und offen. Belastbarkeit und Freundlichkeit : Du bleibst auch in stressigen Phasen freundlich und lösungsorientiert. Gute Office-Kenntnisse : Du beherrschst die gängigen Office-Programme und bist ein proaktiver Nutzer der digitalen Tools. Zeit : Du solltest mindestens 3 Monate für das Praktikum einplanen. Vorkenntnisse im HR-Bereich sind ein Plus , aber kein Muss! Benefits Das bieten wir Dir: Viel Raum für Deine Ideen : Gestalte aktiv mit und bringe Deine Ideen in unser Unternehmen ein. Steile Lernkurve : Du wirst eine Menge lernen und erhältst einen tiefen Einblick in die Personalabteilung. Flache Hierarchien : Wir bieten ein dynamisches Arbeitsumfeld mit schnellen Entscheidungswegen und einem motivierten Team. Flexibilität : Nutze flexible Arbeitszeiten, um Familie und Beruf optimal miteinander zu vereinbaren. Du bist überzeugt? Dann freuen wir uns auf Deine vollständigen Bewerbungsunterlagen unter Angabe des Jobtitels, des Standorts, des möglichen Eintrittsdatums und der gewünschten Praktikumsdauer. Bei Fragen erreichst Du uns auch telefonisch unter 089 6429 2900 oder per E-Mail. Werde Teil unserer Erfolgsgeschichte – wir freuen uns auf Dich! Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "personnel specialist"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/allabouthrlaw-gmbh/praktikant-human-resources-personal-remote-berlin-269210",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-3a4b44e3c25a",
+    "title": "Werkstudent als Founders Associate in einem Start-up (m/w/d)",
+    "company": "CBAM Estimator GmbH",
+    "location": "Stuttgart",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "CBAM Estimator ist ein innovatives Start-up, das Unternehmen dabei unterstützt, die neuen Anforderungen des Carbon Border Adjustment Mechanism (CBAM) der EU zu bewältigen. Unser Ziel ist es, Nachhaltigkeit im internationalen Handel durch smarte Softwarelösungen zu fördern und die CO2-Emissionsberichterstattung sowie Emissionshandel zu vereinfachen. Als junges Unternehmen bieten wir dir eine dynamische Start-up-Kultur mit flachen Hierarchien und viel Gestaltungsfreiraum. Aufgaben Als Founders Associate wirst du eng mit unserem Gründerteam zusammenarbeiten und einen umfassenden Einblick in die verschiedensten Bereiche eines Start-ups erhalten. Zu deinen Aufgaben gehören: Unterstützung im operativen Tagesgeschäft und in der strategischen Planung Eigenverantwortliche Übernahme von Projekten, z.B. in den Bereichen Vertrieb, Marketing oder Produktentwicklung Mitarbeit an der Entwicklung und Optimierung unserer CBAM-Lösung Analyse und Vorbereitung von Markt- und Wettbewerbsdaten Koordination von Prozessen und Unterstützung im Aufbau von Strukturen Direkte Zusammenarbeit mit Gründern bei der Ausarbeitung neuer Geschäftsideen und Strategien Qualifikation Dein Profil: Du befindest dich im Masterstudium in Betriebs- oder Volkswirtschaftslehre oder einem vergleichbaren Fach an einer Universität oder Business School Erste Berufserfahrung in einem schnelllebigen Umfeld (z. B. Beratung, Investmentbanking, wachstumsstarke Start-ups usw.) ist von Vorteil Du bist proaktiv und verfügst über eine selbständige Arbeitsweise sowie ausgeprägte organisatorische und zwischenmenschliche Fähigkeiten Du beherrschst Deutsch und Englisch fließend in Wort und Schrift Interesse an Nachhaltigkeit, Emissionshandel und klimabezogenen Vorschriften Sicherer Umgang mit MS Office (Excel, PowerPoint, Word) Hohe Lernbereitschaft und die Fähigkeit, sich schnell in neue Themen einzuarbeiten Benefits Das bieten wir dir: Ein abwechslungsreicher Job mit viel Eigenverantwortung und Raum für deine Ideen Direkte Einblicke in die Arbeit eines Start-ups und die Möglichkeit, den Aufbau eines Unternehmens aktiv mitzugestalten Zusammenarbeit mit einem motivierten, kleinen Team in einem wachsenden Markt für nachhaltige Lösungen Flexibles Arbeiten: arbeite von zu Hause und komm zu regelmäßigen Meetings nach Stuttgart Du hast die Möglichkeit, durch direkten Support der Founder einen wertvollen Beiträge zum Unternehmenserfolg zu leisten. Faire Vergütung und ein Netzwerk im Bereich Nachhaltigkeit und Emissionshandel Wir freuen uns über deine Bewerbung und sind gespannt darauf, dich kennenzulernen! Schick uns gerne deinen Lebenslauf und ein kurzes Anschreiben. Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "business operations"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/cbam-estimator-gmbh/werkstudent-als-founders-associate-in-einem-start-up-stuttgart-420510",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-875084ea547a",
+    "title": "Call Center Agent (m/w/d) – Teilzeit im 100 % Homeoffice bei O2 Telefonica",
+    "company": "RIZE Deutschland GmbH",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Ihre Aufgaben Sie betreuen Bestandskunden von O2 Telefonica Deutschland im Kundenservice und bearbeiten deren Anliegen kompetent per Telefon und schriftlichen Kanälen. Dabei beraten Sie zu bestehenden Tarifen, Vertragsänderungen und technischen Fragen im täglichen Betrieb. Sie dokumentieren alle Kundenkontakte sorgfältig in den CRM-Systemen und tragen zu einer hohen Kundenzufriedenheit bei. Ihr Profil Für diese Position in Teilzeit mit 25 Wochenstunden bringen Sie idealerweise erste Erfahrung im Kundenservice oder in der telefonischen Kundenbetreuung mit. Sie kommunizieren fließend auf Deutsch und beherrschen den Umgang mit gängigen Computersystemen sicher. Eine strukturierte und kundenorientierte Arbeitsweise zeichnet Sie aus. Unser Angebot Sie erhalten ein unbefristetes Anstellungsverhältnis mit 20 Urlaubstagen im Jahr bei einer wöchentlichen Arbeitszeit von 25 Stunden und einer sechsmonatigen Probezeit. Die Zusammenarbeit findet zu 100 % im Homeoffice statt, unterstützt durch eine entsprechende Homeoffice-Ausstattung sowie Möglichkeiten für Remote arbeiten. Zur Gesundheitsförderung stehen Ihnen ein Fitnessabo sowie Unterstützung der psychischen Gesundheit zur Verfügung. Vergütung Das Jahresgehalt für diese Position liegt bei EUR 25,500–31,000 per year. Ihr Start im Team In Ihren ersten Monaten übernehmen Sie eigenverantwortlich die ersten Kundenanfragen und arbeiten sich gezielt in die internen Systeme ein. Sie stimmen sich eng mit dem Team ab und gewinnen Sicherheit in der täglichen Beratung. Find more English Speaking Jobs in Germany on Arbeitnow",
     "required_skills": [
       "remote",
       "customer service"
     ],
     "requirements": [],
     "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/projektleiter-customer-service-100-remote-hamburg-180274",
+    "url": "https://www.arbeitnow.com/jobs/companies/rize-deutschland-gmbh/call-center-agent-teilzeit-im-100-homeoffice-bei-o2-telefonica-berlin-218722",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-68993ce7c8a8",
+    "title": "Senior Software Testautomatisierer (m/w/d) mit Karriereambitionen",
+    "company": "Auralis Group",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Wir sind ein fast zwei Jahre altes IT-Unternehmen mit aktuell 90 MA und wachsen weiter 🚀 Dafür suchen wir Verstärkung im Bereich Software Testing & Testautomatisierung, um spannende Projekte bei unseren Kunden umzusetzen. Aufgaben Du willst: Deine Arbeitszeiten selbst bestimmen? von zuhause aus arbeiten (remote)? nicht nur testen, sondern Qualität aktiv gestalten? Testautomatisierung auf das nächste Level bringen? den nächsten Schritt in Deiner Karriere gehen und lernen, wie man Teams leitet und Qualität strategisch aufbaut? einen Arbeitgeber, der Dich leistungs- und ergebnisorientiert bezahlt? Dann bist Du bei uns genau richtig. Qualifikation Du: bist seit mindestens 5 Jahren im Bereich Software Testing / QA tätig? hast fundierte Erfahrung in Testautomatisierung (z. B. mit Cucumber, Playwright, Selenium oder Cypress)? kennst Dich mit Testframeworks und BDD/TDD-Ansätzen aus? hast Erfahrung mit API-Testing (z. B. REST, Postman, REST Assured)? hast idealerweise eine ISTQB-Zertifizierung (Foundation oder höher)? bringst Erfahrung in CI/CD-Pipelines (z. B. GitLab CI, Jenkins, GitHub Actions) mit? kennst Dich mit Cloud-Umgebungen (AWS, Azure oder GCP) aus? hast ein gutes Verständnis für Softwareentwicklung (z. B. Java, JavaScript oder Python)? bist kommunikationsstark und arbeitest eng mit Dev-Teams zusammen? hast ein Growth Mindset und willst Dich ständig weiterentwickeln? bist überzeugt davon, dass Dein Potenzial noch lange nicht ausgeschöpft ist? kommunizierst sicher auf Deutsch – sowohl mündlich als auch schriftlich (mindestens C1-Niveau )? Benefits Fixum: 60.000 - 75.000 € Zielgehalt: 75.000 - 85.000 € (Umsatzbeteiligung, quartalsweise Ausschüttung) 30 Tage Urlaub IT-Equipment deiner Wahl (Mac, Linux, Windows) Intensiver interner Wissensaustausch im Bereich QA & Automation Flexible Arbeitszeiten 95 % – 100 % Remote (abhängig vom Kundenprojekt) Melde Dich bei uns! Wir sind eine Gruppe von jungen, hungrigen Techies, die gemeinsam die Firma bauen, in der wir immer arbeiten wollten – die es so aber nie gab. Wir: entwickeln nicht nur Software – wir sorgen dafür, dass sie wirklich funktioniert bringen Qualität in komplexe Systeme bauen Startups und bringen sie an den Start arbeiten mit modernen Technologien (AI, Automation, Cloud) sind ein geiles Team LET’S ROCK! 🔥 Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "quality assurance",
+      "inspection"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/auralis-group/senior-software-testautomatisierer-mit-karriereambitionen-berlin-85393",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-ac8e2ece6c3c",
+    "title": "Senior DevOps Softwareentwickler/in mit Karriereambitionen - jetzt mit uns voll durchstarten!",
+    "company": "Auralis Group",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Wir sind ein fast zwei Jahre altes IT Unternehmen, aktuell 90 MA, und suchen nun weiterhin Verstärkung, um Cloud-Projekte bei unseren Kunden durchzuführen. Aufgaben Du willst: Deine Arbeitszeiten selbst bestimmen? von zuhause aus arbeiten (remote)? den nächsten Schritt in Deiner Karriere gehen und lernen, wie man Teams leitet und ein Unternehmen führt? einen Arbeitgeber, der Dich leistungs- und ergebnisorientiert bezahlt? Qualifikation Du: bist seit 5 Jahren in Vollzeit berufstätig im Bereich Softwareentwicklung/DevOps und hast große Teile Deiner Erfahrung in Cloud-Infrastrukturen und Deployment-Prozessen gesammelt? bringst Erfahrung in einem der großen Cloud-Dienstleister (z.B. AWS, Azure) mit? bist firm in IaC (Terraform, Pulumi), Monitoring (z.B. ELK, Grafana) und CI/CD? hast einen Fokus auf eine oder mehrere Programmiersprachen wie z.B. Java, Python, C++, C, Rust oder Go und bist dort ein Experte? bist nicht kontaktscheu und kommunikationsfreudig? bist gesegnet mit einem Growth Mindset und willst im Leben immer weiterkommen? bist überzeugt davon, dass Dein Potenzial noch lange nicht ausgeschöpft ist? Benefits Fixum: 65.000 € - 75.000 € Zielgehalt: 75.000 € - 85.000 € (Umsatzbeteiligung an eigenem Umsatz, quartalsweise Ausschüttung) 30 Tage Urlaub IT Equipment deiner Wahl (Mac, Linux, Windows) Gelebter interner Expertenaustausch und Support Flexible Arbeitszeit und 95% - 100% Homeoffice (abhängig vom Kunden) Remote-Arbeit im Ausland (GF war Co-Founder von rhome) Melde Dich bei uns! Wir sind eine Gruppe von jungen und hungrigen Entwicklern, die gemeinsam die Firma betreiben, in der wir immer arbeiten wollten, die aber nicht existent war! Wir: unterstützen unsere Kunden in Software Development Projekten bauen Startups und gründen sie aus arbeiten an und mit Top Notch Technologien (AI, Quantum Computing) sind ein geiles Team LET’S ROCK! Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "system and network administration"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/auralis-group/senior-devops-softwareentwickler-in-mit-karriereambitionen-jetzt-mit-uns-voll-durchstarten-berlin-136667",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-442724280a58",
+    "title": "Java Softwareentwickler/in mit Karriereambitionen - jetzt mit uns voll durchstarten!",
+    "company": "Auralis Group",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Wir sind ein fast zwei Jahre altes IT Unternehmen, aktuell 90 MA, und suchen nun weiterhin Verstärkung, um Java-Projekte bei unseren Kunden durchzuführen. Aufgaben Du willst: Deine Arbeitszeiten selbst bestimmen? von zuhause aus arbeiten (remote)? den nächsten Schritt in Deiner Karriere gehen und lernen, wie man Teams leitet und ein Unternehmen führt? einen Arbeitgeber, der Dich leistungs- und ergebnisorientiert bezahlt? Qualifikation Du: bist seit 6 Jahren in Vollzeit berufstätig im Bereich Softwareentwicklung? hast einen starken Fokus auf eine oder mehrere Programmiersprachen wie z.B. Java (Spring Boot), oder Kotlin und bist dort ein absoluter Experte? hast Erfahrung in Cloud-Infrastrukturen und Deployment-Prozessen gesammelt? bringst Erfahrung in einem der großen Cloud-Dienstleister (AWS, Azure, GCP) mit? bringst Erfahrung im Frontend (Angular, React, oder Vue) mit? bist nicht kontaktscheu und kommunikationsfreudig? bist gesegnet mit einem Growth Mindset und willst im Leben immer weiterkommen? bist überzeugt davon, dass Dein Potenzial noch lange nicht ausgeschöpft ist? Benefits Fixum: 60.000 € - 75.000 € Zielgehalt: 70.000 € - 105.000 € (Umsatzbeteiligung an eigenem Umsatz, quartalsweise Ausschüttung) 30 Tage Urlaub IT Equipment deiner Wahl (Mac, Linux, Windows) Gelebter interner Expertenaustausch und Support Flexible Arbeitszeit und 95% - 100% Homeoffice (abhängig vom Kunden) Melde Dich bei uns! Wir sind eine Gruppe von engagierten Entwicklern, die gemeinsam die Firma betreiben, in der wir immer arbeiten wollten, die aber nicht existent war! Wir: unterstützen unsere Kunden in Software Development Projekten bauen Startups und gründen sie aus arbeiten an und mit Top Notch Technologien (AI, Quantum Computing) sind ein geiles Team LET’S ROCK! Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "software development"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/auralis-group/java-softwareentwickler-in-mit-karriereambitionen-jetzt-mit-uns-voll-durchstarten-berlin-349915",
     "date_posted": null
   }
 ]
