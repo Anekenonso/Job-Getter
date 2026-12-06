@@ -1,5 +1,175 @@
 [
   {
+    "id": "jobicy-46e1415c3503",
+    "title": "Information Security Engineer",
+    "company": "Zscaler",
+    "location": "Costa Rica",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167590-information-security-engineer-3",
+    "date_posted": "2026-12-05"
+  },
+  {
+    "id": "jobicy-719875e9064a",
+    "title": "Staff Applied AI Researcher (Agentic Search)",
+    "company": "Nebius",
+    "location": "Europe",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+    "required_skills": [
+      "data science & analytics"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167589-staff-applied-ai-researcher-agentic-search-2",
+    "date_posted": "2026-12-05"
+  },
+  {
+    "id": "jobicy-c036575acbe2",
+    "title": "Software Engineer in Hardware Infrastructure Observability",
+    "company": "Nebius",
+    "location": "Europe",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167586-software-engineer-in-hardware-infrastructure-observability-2",
+    "date_posted": "2026-12-05"
+  },
+  {
+    "id": "jobicy-2c1571234993",
+    "title": "Senior GTM Recruiter (6-month FTC)",
+    "company": "Talentful",
+    "location": "UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Talentful is shaping the future of how high-growth companies build world-class teams. We partner with some of the fastest-scaling technology businesses to turn talent into a durable competitive advantage and help them win in the market by attracting, engaging, and retaining the top talent who accelerate growth. Founded in 2015, Talentful brings together seasoned talent&hellip;",
+    "required_skills": [
+      "hr & recruiting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167584-senior-gtm-recruiter-6-month-ftc",
+    "date_posted": "2026-12-05"
+  },
+  {
+    "id": "jobicy-d4ac7d881f1f",
+    "title": "Senior Rust Developer",
+    "company": "Workato",
+    "location": "Germany",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Workato Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in production at enterprise scale. Built on more than a decade&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167581-senior-rust-developer-2",
+    "date_posted": "2026-12-05"
+  },
+  {
+    "id": "jobicy-abda09b1c965",
+    "title": "Senior Backend Software Engineer (Build Ecosystem team)",
+    "company": "Nebius",
+    "location": "Europe",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167582-senior-backend-software-engineer-build-ecosystem-team",
+    "date_posted": "2026-12-05"
+  },
+  {
+    "id": "jobicy-8175a6e1f4d7",
+    "title": "Technical Support Engineer",
+    "company": "Tenable",
+    "location": "South Korea",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk and close critical exposures at machine speed. Learn more at tenable.com. What makes Tenable&hellip;",
+    "required_skills": [
+      "technical support"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167580-technical-support-engineer-11",
+    "date_posted": "2026-12-05"
+  },
+  {
+    "id": "jobicy-9e6615e82a21",
+    "title": "Product Marketing Manager - GraphAware Solutions",
+    "company": "Neo4j",
+    "location": "Czechia,  Spain,  UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Neo4j: Neo4j is the graph intelligence platform that transforms data into knowledge to power the next generation of intelligent applications and AI systems. It includes enterprise-ready knowledge graphs for accurate, explainable, and governed AI; the most comprehensive, trusted, and easy-to-deploy graph capabilities across any environment and data source; and an unmatched ecosystem trusted by&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167579-product-marketing-manager-graphaware-solutions",
+    "date_posted": "2026-12-05"
+  },
+  {
+    "id": "jobicy-469c8a9198b2",
+    "title": "Senior ICT Technician",
+    "company": "Nabu Casa",
+    "location": "Europe",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Nabu Casa Nabu Casa is the organisation behind Home Assistant, the world's largest free and open-source smart home platform used by over two million households. Nabu Casa was established in 2018 by the founders and core contributors of Home Assistant, with the intent of making the project sustainable and to prevent burnout. Our guiding&hellip;",
+    "required_skills": [
+      "devops & infrastructure"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167578-senior-ict-technician",
+    "date_posted": "2026-12-05"
+  },
+  {
+    "id": "jobicy-fe297f8cc7a8",
+    "title": "Senior Technical Recruiter (6-month FTC)",
+    "company": "Talentful",
+    "location": "UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Talentful is shaping the future of how high-growth companies build world-class teams. We partner with some of the fastest-scaling technology businesses to turn talent into a durable competitive advantage and help them win in the market by attracting, engaging, and retaining the top talent who accelerate growth. Founded in 2015, Talentful brings together seasoned talent&hellip;",
+    "required_skills": [
+      "hr & recruiting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167576-senior-technical-recruiter-6-month-ftc",
+    "date_posted": "2026-12-05"
+  },
+  {
     "id": "jobicy-58d4cd05bfd3",
     "title": "Director of IT",
     "company": "Nex",
@@ -680,176 +850,6 @@
     "date_posted": "2026-12-05"
   },
   {
-    "id": "jobicy-47c0c78f12de",
-    "title": "Senior Product Manager",
-    "company": "Wheel",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Job Title: Senior Product Manager Location: Remote, USA About the Company Wheel is evolving the traditional care ecosystem by equipping the nation's most innovative companies with a premier platform to deliver high-quality virtual care at scale. We offer proven strategies and cutting-edge technologies to foster consumer engagement, build brand loyalty, and maximize return on investment.&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167519-senior-product-manager-21",
-    "date_posted": "2026-12-05"
-  },
-  {
-    "id": "jobicy-717da8c74b4d",
-    "title": "Home Health Aide (HHA) or Certified Nursing Assistant (CNA)",
-    "company": "Giving Home Health Care",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Since 2012, Giving Home Health Care has been supporting individuals impacted by health conditions related to their work in nuclear facilities for the Department of Energy. With a focus on personalized, in-home care, we are committed to assisting those who have dedicated their careers to these vital roles. As a fast-growing, leading provider, we proudly&hellip;",
-    "required_skills": [
-      "healthcare & medical"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167517-home-health-aide-hha-or-certified-nursing-assistant-cna",
-    "date_posted": "2026-12-05"
-  },
-  {
-    "id": "jobicy-059477f2c05f",
-    "title": "Head of Talent",
-    "company": "Fluxon",
-    "location": "Canada",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who We Are At Fluxon, we believe that how you build matters as much as what you build. We help businesses navigate their most important technology decisions with confidence, and take responsibility for seeing them through. Founded by ex-Googlers and startup veterans, we’re proud to partner with teams behind some of the most ambitious products,&hellip;",
-    "required_skills": [
-      "hr & recruiting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167516-head-of-talent",
-    "date_posted": "2026-12-05"
-  },
-  {
-    "id": "jobicy-3c1479866e0d",
-    "title": "Senior Product Manager (PayAdmin)",
-    "company": "Branch",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About us: Branch is on a mission to empower workers with financial freedom. We do this by helping companies accelerate payments and providing working Americans with accessible, free financial services. We’re committed to building and delivering more inclusive, transparent, and frictionless financial products. Our goal of empowerment extends to our own employees, too. Have a&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167515-senior-product-manager-payadmin",
-    "date_posted": "2026-12-05"
-  },
-  {
-    "id": "jobicy-68ac127729fb",
-    "title": "Platform Engineer",
-    "company": "GovSignals",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "GovSignals is next-gen acquisition for the Department of War. It can take the government longer to buy a capability than an adversary takes to field one, and we exist to close that gap. We're the only startup managing government contract data with AI in both FedRAMP High and DoW Impact Level 5 environments. Our platform&hellip;",
-    "required_skills": [
-      "devops & infrastructure"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167514-platform-engineer-4",
-    "date_posted": "2026-12-05"
-  },
-  {
-    "id": "jobicy-96251173e7df",
-    "title": "Associate Attorney",
-    "company": "Tyson &#038; Mendes LLP",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Associate Attorney | Insurance Defense | San Diego Build Your Litigation Career with a Team That Will Help You Grow An active California Bar license is required. You know the fundamentals of litigation. Now you’re ready for more experience, more responsibility, and the opportunity to become a stronger attorney. Tyson &amp; Mendes is seeking an&hellip;",
-    "required_skills": [
-      "legal & compliance"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167513-associate-attorney",
-    "date_posted": "2026-12-05"
-  },
-  {
-    "id": "jobicy-22afdb345dbb",
-    "title": "Senior Sales Executive (Data Solutions)",
-    "company": "Wheel",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Senior Sales Executive (Data Solutions) Location: Remote (US) We are Virtual care only works if the infrastructure behind it does. Wheel builds that infrastructure: the systems that let telehealth run at scale for the patients, clinicians, and companies that depend on it. We're not bolting AI onto old workflows; we're rebuilding how care gets delivered,&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167512-senior-sales-executive-data-solutions",
-    "date_posted": "2026-12-05"
-  },
-  {
-    "id": "jobicy-2feba773e8e0",
-    "title": "Staff Product Designer, Design Systems",
-    "company": "Luxury Presence",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over 30% of the WSJ Real Trends top 100 agents in the United States, use&hellip;",
-    "required_skills": [
-      "web, ui & ux design"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167511-staff-product-designer-design-systems",
-    "date_posted": "2026-12-05"
-  },
-  {
-    "id": "jobicy-9fd62457dc21",
-    "title": "Account Executive - Enterprise Insurance",
-    "company": "ProductNow",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who are we We're a tight-knit, collaborative team on a mission to make knowledge accessible to everyone in an organization — building the durable layer where decisions, context, and institutional know-how live so no one is left hunting through Slack or piecing together what happened. If you love working where curiosity is contagious, ideas travel&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167509-account-executive-enterprise-insurance",
-    "date_posted": "2026-12-05"
-  },
-  {
-    "id": "jobicy-e6e52615c72e",
-    "title": "Customer Solutions Architect",
-    "company": "KlearNow.AI",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "KlearNow.AI is redefining trade compliance and customs brokerage through intelligent automation. Our platform digitizes and accelerates the import/export lifecycle for customs brokers, freight forwarders, and importers. We sit at the intersection of AI, logistics, and regulatory compliance, and we're growing fast. Role Summary The Customer Solutions Architect is a new, purpose-built role in the Customer Success organization, part&hellip;",
-    "required_skills": [
-      "technical support"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167508-customer-solutions-architect",
-    "date_posted": "2026-12-05"
-  },
-  {
     "id": "remotive-a3903d2d4ba3",
     "title": "Freelance Copywriter",
     "company": "Coalition Technologies ",
@@ -1300,6 +1300,146 @@
     "date_posted": "2026-11-06"
   },
   {
+    "id": "arbeitnow-c2f9a92e82a7",
+    "title": "Baubarkeitsanalyst:in (w/m/d) - 100% Home Office",
+    "company": "Enpal",
+    "location": "Remote",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-gestützte Plattform Enpal.One +, die tausende Systeme intelligent vernetzt und Strombezug sowie -einspeisung effizient am Energiemarkt optimiert. Bist Du bereit für Lösungen, die mehr als nur ein Versprechen sind und täglich echte Lebensqualität in tausende Haushalte bringen? Was du bei Enpal gestaltest, liefert morgen sauberen Strom und verändert nachhaltig, wie wir Energie nutzen. Wir suchen Verstärkung für unsere Baubarkeitsabteilung. Du hast eine abgeschlossene SHK Ausbildung und kennst dich mit Wärmepumpen aus? Dann bewirb dich jetzt! ☀️ Deine Aufgaben Du prüfst die Baubarkeit der Wärmepumpen im Homeoffice anhand von Bildern und Daten. Du bist verantwortlich für die Planung des Bauvorhabens. Du stehst gelegentlich telefonisch in Kontakt mit den Kunden. Gewünscht sind Kenntnisse und etwas Erfahrung im Bereich Photovoltaik, insbesondere im Zusammenspiel mit Wärmepumpensystemen , um die technische Umsetzbarkeit und optimale Integration beider Systeme beurteilen zu können. Dein Profil Du hast eine abgeschlossene Ausbildung im SHK Bereich. Du hast fundiertes Wissen über Wärmepumpen. Du hast bereits Erfahrung mit dem Arbeiten an Computern. Du hast Interesse? Dann bewirb dich jetzt! ☀️ Darauf kannst Du Dich freuen Arbeite in Deutschlands erstem grünen Unicorn - Gestalte aktiv die solare Energiewende mit. Die Sonne scheint auf der ganzen Welt - Bei Enpal arbeitest du mit einem hochmotivierten, diversen Team aus über 65 Nationalitäten. Das ideale Setup für deinen Fokus - Wir sind überzeugt, dass exzellente Ergebnisse dort entstehen, wo die Bedingungen stimmen. Deshalb setzen wir auf ein hybrides Arbeitskonzept, das dir die Freiheit gibt, immer genau so zu arbeiten, wie es am besten zu deinen Aufgaben passt. Du brauchst neue Impulse auf internationalem Niveau? Mit Workflex bieten wir, abhängig von deiner Verantwortung, die Möglichkeit, deine Tätigkeit bis zu 30 Tage im Jahr ins Ausland zu verlegen. Grown-up Business &amp; Startup Spirit - In unserem modernen Office in Berlin-Friedrichshain findest du von höhenverstellbaren Tischen, Tischtennisplatte bis gefüllten Getränkekühlschränken und Barista-Coffee alles was das Herz begehrt. Dein Kick-start bei Enpal - Onboarding-Tag mit Welcome Bag, Buddy-Programm und einem Team, das dich wirklich abholt. Bleib auf dem Laufenden &amp; gestalte mit - Transparente All-Hands, kurze Entscheidungswege und eine offene Feedback-Kultur, denn ohne Fehler gibt es keinen Fortschritt. Energiewende geht nur gemeinsam - Bei Enpal erwartet dich ein legendärer Teamspirit und unvergessliche Team- und Companyevents. Dein Extra-Boost - 29 + 2 Urlaubstage, vergünstigte Mitgliedschaft bei Wellhub und Corporate Benefits. Alles, was dir hilft, Arbeit und Leben gut zu verbinden. Klick hier und bewirb dich jetzt! ☀️ Wir melden uns innerhalb der nächsten 24 Stunden bei dir! Wir bei Enpal sind stolz auf die Vielfältigkeit unseres Teams. Weder bei der Einstellung noch während des Beschäftigungsverhältnisses werden Entscheidungen auf Basis von Hautfarbe, Religion oder religiösen Glaubens, ethnischer oder nationaler Herkunft, Nationalität, Geschlechteridentität, sexuelle Orientierung, Behinderung oder Alter getroffen. Enpal steht für einen sicheren Arbeitsplatz und geht gegen Diskriminierung und Belästigung jeglicher Art vor. Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "installation wärmepumpe"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/enpal/remote-baubarkeitsanalystin-100-home-office-382001",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-c5ac94afdef3",
+    "title": "Montagevorbereitungsterminler:in für Wärmepumpen (w/m/d)",
+    "company": "Enpal",
+    "location": "Remote",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-gestützte Plattform Enpal.One +, die tausende Systeme intelligent vernetzt und Strombezug sowie -einspeisung effizient am Energiemarkt optimiert. Enpal Heat ist die Wärmepumpen Business Unit von Enpal. Wir sind Marktführer und installieren &gt;10.000 Wärmepumpen pro Jahr. In 2025 wurden zum ersten Mal mehr Wärmepumpen als Gasheizungen in Deutschland installiert - die Wärmewende ist in vollem Gange! Da der Wärme- und Heizungsmarkt in Deutschland sehr dynamisch bleibt, müssen wir unser Produktangebot und unsere Vertriebsstrategie im Bereich Wärme stetig weiter entwickeln. Deine Aufgaben Durchführung technischer Vor-Ort-Prüfungen beim Kunden zur Bewertung der Machbarkeit einer Wärmepumpeninstallation. Aufnahme aller relevanten Daten für die Heizlastberechnung und Bereitstellung der Informationen für die Systemauslegung. Präzise Dokumentation aller Prüfergebnisse in einem detaillierten technischen Protokoll (Maße, räumliche Bedingungen, Anschlussmöglichkeiten, Kundenanforderungen). Fachliche Beratung der Kunden zu technischen Fragen und möglichen Umsetzungsszenarien. Enge Abstimmung mit dem Innendienst, um Planung, Dimensionierung und Angebotserstellung optimal zu unterstützen. Dein Profil Abgeschlossene SHK-Ausbildung (z. B. Anlagenmechaniker SHK). Mehrjährige Berufserfahrung im SHK-Handwerk und idealerweise praktische Erfahrung mit Wärmepumpen (Installation, Service oder Wartung). Sehr gute Deutschkenntnisse in Wort und Schrift. Hohe Reisebereitschaft in der Region (circa 250km). Du hast Interesse? Dann bewirb dich jetzt! ☀️ Darauf kannst Du Dich freuen Arbeite in Deutschlands erstem grünen Unicorn - Gestalte aktiv die solare Energiewende mit. Die Sonne scheint auf der ganzen Welt - Bei Enpal arbeitest du mit einem hochmotivierten, diversen Team aus über 65 Nationalitäten. Das ideale Setup für deinen Fokus - Wir sind überzeugt, dass exzellente Ergebnisse dort entstehen, wo die Bedingungen stimmen. Deshalb setzen wir auf ein hybrides Arbeitskonzept, das dir die Freiheit gibt, immer genau so zu arbeiten, wie es am besten zu deinen Aufgaben passt. Du brauchst neue Impulse auf internationalem Niveau? Mit Workflex bieten wir, abhängig von deiner Verantwortung, die Möglichkeit, deine Tätigkeit bis zu 30 Tage im Jahr ins Ausland zu verlegen. Grown-up Business &amp; Startup Spirit - In unserem modernen Office in Berlin-Friedrichshain findest du von höhenverstellbaren Tischen, Tischtennisplatte bis gefüllten Getränkekühlschränken und Barista-Coffee alles was das Herz begehrt. Dein Kick-start bei Enpal - Onboarding-Tag mit Welcome Bag, Buddy-Programm und einem Team, das dich wirklich abholt. Bleib auf dem Laufenden &amp; gestalte mit - Transparente All-Hands, kurze Entscheidungswege und eine offene Feedback-Kultur, denn ohne Fehler gibt es keinen Fortschritt. Energiewende geht nur gemeinsam - Bei Enpal erwartet dich ein legendärer Teamspirit und unvergessliche Team- und Companyevents. Dein Extra-Boost - 29 Urlaubstage + je ein freier Tag an Heilig Abend &amp; Silvester, vergünstigte Mitgliedschaft bei Wellhub und Corporate Benefits. Alles, was dir hilft, Arbeit und Leben gut zu verbinden. Wir bei Enpal sind stolz auf die Vielfältigkeit unseres Teams. Weder bei der Einstellung noch während des Beschäftigungsverhältnisses werden Entscheidungen auf Basis von Hautfarbe, Religion oder religiösen Glaubens, ethnischer oder nationaler Herkunft, Nationalität, Geschlechteridentität, sexuelle Orientierung, Behinderung oder Alter getroffen. Enpal steht für einen sicheren Arbeitsplatz und geht gegen Diskriminierung und Belästigung jeglicher Art vor. Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "installation wärmepumpe"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/enpal/remote-montagevorbereitungsterminlerin-fur-warmepumpen-418453",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-01ac2d6d083a",
+    "title": "Senior Partner Manager - Channels (Central EMEA)",
+    "company": "Datadog",
+    "location": "Remote",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "&lt;p&gt;Our Channels &amp;amp; Alliances Team’s charter builds and activates a strategic, differentiated and high-impact partner ecosystem for our best-of-breed multi-cloud monitoring product, one partner at a time. As a Senior&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;Partner Manager, you will recruit and develop channel partners that drive new customer adoption and revenue, including Regional and Global Systems Integrators, Managed Service Providers, and Value Added Resellers.&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;em&gt;At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.&lt;/em&gt;&lt;em&gt;&lt;br&gt;&lt;/em&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;What You’ll Do:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Identify and recruit new strategic channel partners to drive revenue growth&lt;/li&gt; &lt;li&gt;Enable and activate existing partners through training, planning and joint selling activities&lt;/li&gt; &lt;li&gt;Coordinate the technical and marketing aspects of integrated partnership launches&lt;/li&gt; &lt;li&gt;Host regular business reviews with partners to drive accountability and report on success metrics&lt;/li&gt; &lt;li&gt;Work hand-in-hand with Datadog’s regional enterprise and commercial sales organizations&lt;/li&gt; &lt;li&gt;Generate partner-sourced net-new sales pipeline and revenue&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Who You Are:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Experienced in 7+ years of partner-facing, quota-carrying business development, strategic alliances, or channel sales at a cloud services or software as a service organization&lt;/li&gt; &lt;li&gt;Proven in driving sales opportunities from lead generation to closure, effectively negotiating agreements and building long-lasting partnerships&lt;/li&gt; &lt;li&gt;Able to quickly comprehend technical concepts and architectural scenarios, and explain them to others verbally and in writing&lt;/li&gt; &lt;li&gt;Proficiency in managing premier Cloud MSP partners will be advantageous&lt;/li&gt; &lt;li&gt;Willing to travel 20-30% of the time&lt;br&gt;&lt;br&gt;&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;em&gt;Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That&#39;s okay. If you’re passionate about technology and want to grow your skills, we encourage you to apply.&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Benefits and Growth:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;High income earning opportunities based on self performance&lt;/li&gt; &lt;li&gt;New hire stock equity (RSU) and employee stock purchase plan (ESPP)&lt;/li&gt; &lt;li&gt;Continuous professional development, product training, and career pathing&amp;nbsp;&lt;/li&gt; &lt;li&gt;Sales training in MEDDIC and Command of the Message&amp;nbsp;&lt;/li&gt; &lt;li&gt;Intra-departmental mentor and buddy program for in-house networking&amp;nbsp;&lt;/li&gt; &lt;li&gt;An inclusive company culture, opportunity to join our Community Guilds&lt;/li&gt; &lt;li&gt;Generous global benefits&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;em&gt;Benefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog.&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;hr&gt; &lt;p&gt;&lt;strong&gt;About Datadog:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on &lt;a href=&quot;https://www.instagram.com/datadoghq/?hl=en&quot; target=&quot;_blank&quot;&gt;Instagram&lt;/a&gt;, &lt;a href=&quot;https://www.linkedin.com/company/datadog&quot; target=&quot;_blank&quot;&gt;LinkedIn,&lt;/a&gt; and &lt;a href=&quot;https://learn.datadoghq.com/&quot; target=&quot;_blank&quot;&gt;Datadog Learning Center. &lt;/a&gt;&lt;/p&gt; &lt;hr&gt; &lt;p data-renderer-start-pos=&quot;215&quot;&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;Equal Opportunity at Datadog:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Datadog is proud to offer &lt;a href=&quot;https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf&quot; target=&quot;_blank&quot;&gt;equal employment opportunity&lt;/a&gt; to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our &lt;a href=&quot;https://www.datadoghq.com/legal/candidate-legal-notices/&quot; target=&quot;_blank&quot;&gt;Candidate Legal Notices&lt;/a&gt; for your reference.&amp;nbsp;&lt;/p&gt; &lt;p&gt;Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete &lt;a href=&quot;https://docs.google.com/forms/d/e/1FAIpQLSeoJeduEZ2NdZF_65uZmWUrCM-zee7yADXX1s6Xr9zAGq8iKA/viewform&quot; target=&quot;_blank&quot;&gt;this form&lt;/a&gt;. This form is for accommodation requests only and cannot be used to inquire about the status of applications.&amp;nbsp;&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;662&quot;&gt;&lt;strong data-renderer-mark=&quot;true&quot;&gt;Privacy and AI Guidelines:&lt;/strong&gt;&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;662&quot;&gt;Any information you submit to Datadog as part of your application will be processed in accordance with Datadog’s&amp;nbsp;&lt;a class=&quot;c-link&quot; href=&quot;https://www.datadoghq.com/legal/applicant-candidate-privacy/&quot; target=&quot;_blank&quot; data-stringify-link=&quot;https://www.datadoghq.com/legal/applicant-candidate-privacy/&quot; data-sk=&quot;tooltip_parent&quot;&gt;Applicant and Candidate Privacy Notice&lt;/a&gt;. For information on our AI policy, please visit &lt;a href=&quot;https://www.datadoghq.com/legal/interviewing-at-datadog-ai-guidelines/&quot; target=&quot;_blank&quot;&gt;Interviewing at Datadog AI Guidelines&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt; Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "channels & alliances"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-channels-central-emea-453665",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-f79b5b907b7f",
+    "title": "US Tax and Accounting Specialist (CPA / EA), Part-time",
+    "company": "Ruby Labs",
+    "location": "Remote",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About us Ruby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking for passionate individuals to join us. Learn more about our story at: https://rubylabs.com/about-us/ About the role We are hiring a part-time US tax and accounting specialist (US CPA or Enrolled Agent) to own federal and state tax compliance for about 10 US group companies, and to keep their books accurate, consistent and ready for tax. We are bringing return preparation in-house. We are now building internal tooling on Claude Code and agentic AI to draft Form 1120, Form 5472 and the supporting workpapers directly from the books, and you will help shape it. You bring the judgment. You review and correct those drafts, decide positions, and help make the automation better with every cycle. Part-time, about 4–6 hours a day. Key Responsibilities Federal compliance Review and finalise Form 1120 with its schedules (C, J, K, L, M-1 or M-3, M-2, G), Form 1125-E and Form 4562 Form 5472 for each related party with reportable transactions, and Form 5471 where required; related-party reconciliations Book-tax differences, estimated payments, extensions and IRS notices Set up and run e-filing for every federal and state return and extension (Form 7004), and keep the IRS acknowledgments State and indirect tax State income and franchise tax returns; nexus reviews Sales tax: review our tax-engine filings against billing data Group and advisory Intercompany documentation and cross-border questions, including FDDEI (formerly FDII); coordinate transfer-pricing studies with outside advisors Tax provision support for our IFRS books; answers for auditors and PBC requests Be our in-house first opinion, so that outside advisors are engaged only when really needed Accounting and data quality Book and review transactions in our cloud accounting system under the group's accounting policy (IFRS) Review what colleagues and our automations have booked; flag errors, missing documents and inconsistencies across the US companies Keep accounts, mappings and intercompany balances consistent, so the books feed the tax returns without rework Support the month-end close of the US companies Automation Review AI-drafted returns and workpapers, find the rule each mistake breaks, and turn it into a check or an instruction in Claude Code Keep the tax procedures written down so that each cycle runs faster than the last Qualifications 5+ years of US corporate tax, including foreign-owned or multi-entity groups Comfort with ledger exports, CSV/Excel and basic SQL or Python: you do not need to be a developer, but you should be able to read a script and run it Experience with APIs, MCP servers or AI agents in finance work is a strong plus Care for accuracy, documentation and audit trails An active PTIN, or the ability to obtain one before the filing season: you sign the returns you prepare as the paid preparer Hands-on experience e-filing corporate returns (MeF) with professional tax software Hands-on accounting under US GAAP or IFRS: booking, reviewing and reconciling transactions, not only tax An active US CPA licence from any state (preferred) or Enrolled Agent (EA) status, with hands-on experience preparing corporate returns (1120, 5472, state). We test real corporate and international return experience in the interview: it counts more than the title Real, daily use of AI tools, ideally Claude Code, and the curiosity to automate your own work Nice to have Form 5471, Subpart F and NCTI (formerly GILTI), FDDEI (formerly FDII), transfer pricing Sales tax for digital or subscription businesses IFRS knowledge (our books are kept under IFRS) Git and working from a shared repository; experience as an ERO, or holding an EFIN Location Ruby Labs operates within the CET (Central European Time) zone. Applicants from any country are welcome to apply for the position as long as they are located within approximately ± 4 hours of CET. This ensures optimal collaboration and communication during working hours. Benefits Discover the perks of being part of our vibrant team! We offer: Remote Work Environment: Embrace the freedom to work from anywhere, anytime, promoting a healthy work-life balance. Unlimited PTO: Enjoy unlimited paid time off to recharge and prioritize your well-being, without counting days. Paid National Holidays: Celebrate and relax on national holidays with paid time off to unwind and recharge. Company-provided MacBook: Experience seamless productivity with top-notch Apple MacBooks provided to all employees who need them. Flexible Independent Contractor Agreement: Unlock the benefits of flexibility, autonomy, and entrepreneurial opportunities. Benefit from tax advantages, networking opportunities, reduced employment obligations, and the freedom to work from anywhere. Read more about it here: https://docs.google.com/document/d/1nkrN76JlZkbKj9WSOhlT1_mni_CZeDkHdwfIjPXVwvk/preview?tab=t.0#heading=h.ndsdl4wapxtt Be part of our fast-growing team and seize this excellent opportunity for personal and professional growth! Interview Process After submitting your application, we conduct a thorough review which typically takes 3 to 5 days, but may occasionally take longer due to the volume of applications received. If we see a potential fit, we proceed with the following steps: Recruiter Screening (40 minutes) Technical Interview (90 minutes) Final Interview (60 minutes) Life at Ruby Labs At Ruby Labs, we move fast, aim high, and expect the same from our team. We’re not here to play small—we’re here to build, grow, and win. That means we look for people who are ambitious, driven, and ready to give their best every single day. This is a place for individuals who thrive under pressure, embrace challenges, and see opportunity in every obstacle. If you’re hungry to achieve, motivated by impact, and want to grow at the speed of your own ambition, Ruby Labs offers the platform to make it happen. Here, effort is matched with reward. We recognize those who go all in and deliver results, and we create space for people who want more—more responsibility, more growth, and more success. #LI-Remote Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "operations"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/ruby-labs/remote-us-tax-and-accounting-specialist-cpa-ea-part-time-129787",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-6cd8ab83e9cf",
+    "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Homeoffice",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Justice. DEINE MISSION Als Kubernetes Administrator/Private Cloud Engineer (m/w/d) stellst du sicher, dass unsere Container-Infrastruktur reibungslos läuft und zukunftsfähig bleibt. Deine Mission ist es, eine hochverfügbare, skalierbare und sichere Plattform zu schaffen, auf der unsere Anwendungen zuverlässig betrieben und weiterentwickelt werden können. Gemeinsam mit deinem Team treibst du die Automatisierung und Optimierung unserer Cloud-Umgebung voran. Deine Aufgaben Beratung, Konzeption und Implementierung von Private Cloud Plattformen Zusammenarbeit mit weiteren Fachteams zur Bereitstellung der nötigen Infrastruktur Messung, Analyse und Optimierung der Performance und Stabilität Aufbau und Betrieb verteilter Systeme unter Anwendung des DevOps-Ansatzes Förderung von Continuous Integration &amp; Deployment-Prozessen für eine effiziente und schnelle Bereitstellung der Lösungen Fehleranalyse und -behebung in Container-Umgebungen DAS IST UNS WICHTIG Mindestens 5 Jahre relevante Berufserfahrung im Cloud-/Plattformbetrieb Erfahrung in der agilen Entwicklung und im Betrieb von verteilten Systemen Fundierte Kenntnisse in Kubernetes und Ansible sind unerlässlich Erfahrung in der Fehleranalyse und -behebung in Container-Umgebungen Erfahrung in Konfiguration und Betrieb sowie in der Entstörung von Proxies Ein tiefes Verständnis für DevOps-Praktiken ist von Vorteil Erfahrungen mit CI/CD-Pipelines OpenShift und mit JavaEE sind ein Plus Sehr gute Deutschkenntnisse (C1-Niveau) sowie Englischkenntnisse auf Konversationsniveau DEIN NEUER ARBEITSPLATZ Was bei uns zählt? Klar definierte Rollen, echtes Miteinander und ein gemeinsames Ziel. Wir nennen das Responsiveness – transparent, wertschätzend und zielorientiert. Hier bist du am Wandel direkt beteiligt, wenn du möchtest. – Nimm Teil an Projekten, die uns als Unternehmen weiterentwickeln. Flexible Arbeitszeiten und Remote Work? – Sind selbstverständlich. Individuelles Hardware-Budget? – Stell dir deinen Arbeitsplatz so zusammen, wie du dich am wohlsten fühlst. Mental Health? – Dein mentales Wohlbefinden ist uns wichtig. Mit OpenUp unterstützen wir dich und bieten dir jederzeit kostenlosen Zugang zu professioneller psychologischer Unterstützung. Individuelles Weiterbildungsbudget? – Egal ob die nächste Zertifizierung oder ein lang ersehnter Sprachkurs – du entscheidest, worin und wann du dich weiterbildest. Mitarbeiter:innen-PC-Programm? – Lease dir dein nächstes Device zur rein privaten Nutzung einfach über virtual7. JobRad oder Firmenwagen? – Wir helfen dir dabei, so mobil zu sein, wie du es brauchst Erzähl mir, wer du bist und wann du anfangen kannst. Gerne auch über Ishan De Recruiting Specialist +49 176 30017959 Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "customer cluster justice",
+      "remote"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-a81ccb7578e7",
+    "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Homeoffice",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Senior GCA Infrastructure Engineer (m/w/d). Projektstandort: deutschlandweit Zeitraum: 1. Januar bis 31. Dezember 2027, Verlängerung möglich Arbeitsmix: 90% Remote (nur in Deutschland möglich) Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine hochsichere Cloud-Infrastruktur auf Basis von Google Distributed Cloud Air-gapped (GCA) im öffentlichen Sektor aufzubauen. Ziel des Projekts ist es, eine abgeschottete Cloud-Umgebung bereitzustellen und deren sicheren und stabilen Betrieb zu gewährleisten. Die Aufgaben im Detail: Deployment, Installation und Betrieb von GCA-Instanzen gemäß Google Operator Documentation Begleitung und Überprüfung von Hardwareanlieferungen einschließlich Transportschäden, Siegeln, Plomben und Hardware Delivery Checklists Durchführung von Rack-Inspektionen (Verkabelung, Patchpanels, Statusanzeigen, Boot Loops und redundante Stromversorgung) sowie Hardware-Resets Bearbeitung von Incident-, Service- und Change-Tickets Dokumentation technischer Aktivitäten in Jira, SharePoint und Confluence MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Google GCA Infrastructure Operator Training oder vergleichbares Training Mindestens ein eigenständig durchgeführtes GCA-Deployment gemäß Google Operator Documentation Mindestens 5 Jahre Erfahrung in der Kubernetes-Administration Mindestens 5 Jahre Erfahrung in der Linux-Administration (OS- und Netzwerkmanagement, Troubleshooting, PXE Boot, systemd, journalctl, Container, Namespaces, Bash, Vim, tmux, SSH sowie Bash- oder Python-Scripting) Mindestens 5 Jahre Erfahrung im Networking (Switching, VLANs, Subnetting, Routing, IP-Adressierung und -Konfiguration, DHCP, DNS, TLS, Troubleshooting und Paketanalyse, Linux-Netzwerktools sowie OOB-Schnittstellen) Mindestens 5 Jahre Erfahrung mit Hardware und Rechenzentrumsinfrastruktur (iLO, OOB, Verkabelung, Storage Appliances, HSM, Server, NTP-Server, Switches und Firewalls) Mindestens 3 Jahre Erfahrung im Advanced Networking (Cisco-Switch-Konsolen, VXLAN, EVPN, VRF, OSPF, LLDP und BGP) Mindestens 3 Jahre Erfahrung mit Istio, Service-Mesh-Konzepten und Envoy Proxy Mindestens 3 Jahre Erfahrung mit PKI (SSL-/TLS-Zertifikate, Root CA, Intermediate CA, CSR, Zertifikatserneuerung und OpenSSL) Jeweils mindestens 3 Jahre Erfahrung mit Ansible, Prometheus, Cilium, Grafana/Loki und Virtualisierung in Kubernetes Mindestens 3 Jahre Erfahrung mit Scrum und ITIL Nice to have: Mindestens 3 Jahre Erfahrung mit ServiceNow Mindestens 3 Jahre Erfahrung mit Security-Tools (Nessus, Splunk, Trellix EDR/ENS, Elasticsearch, Burp Suite und ClamAV) Mindestens 3 Jahre Erfahrung mit Terraform DEIN NEUER PROJEKTEINSATZ Flexible Arbeitszeiten: Aufgaben können zeitlich flexibel erledigt werden. Remote-Möglichkeit: Ortsunabhängiges Arbeiten, z. B. im Homeoffice oder mobil. Freie Projektwahl: Projekte werden passend zum Profil und zu den Interessen ausgewählt. Selbstbestimmte Organisation: Eigenständige Planung und Strukturierung der Arbeit. Fairer Austausch: Klare Kommunikation und wertschätzende Zusammenarbeit auf Augenhöhe. #LI-DNI Wenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung. Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen. Jörg, Anna-Lena und Alicja virtual7 Recruiting-Team Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker +49 721 619017 31 Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "customer cluster defense & public security",
+      "remote"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-263342",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-9532ee47fa75",
+    "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Homeoffice",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: deutschlandweit Zeitraum: 1. Januar bis 31. Dezember 2027, Verlängerung möglich Arbeitsmix: 90% Remote (nur in Deutschland möglich) Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine sichere Software Supply Chain für eine hochsichere, physisch isolierte Multi-Cloud-Plattform (Air-gapped) im öffentlichen Sektor weiterzuentwickeln. Ziel des Projekts ist es, den automatisierten, sicheren und nachvollziehbaren Transfer von Software-Artefakten aus externen Quellen in isolierte Cloud-Umgebungen zu ermöglichen. Die Aufgaben im Detail: Konzeption und Weiterentwicklung einer flexiblen Secure Software Supply Chain für unterschiedliche Cloud-Technologie-Stacks Automatisierter Bezug von Software-Artefakten aus externen Repositories Integration skalierbarer, Kubernetes-basierter Antivirus-Scanner in Artefakt-Import-Pipelines Verarbeitung unterschiedlicher Artefaktformate (OCI Container Images, Helm Charts, ISO-Images, Archive und Binärdateien) Sicherstellung der Artefakt-Integrität durch kryptografische Prüfsummen und Signaturen (z. B. Cosign) Bündelung, Kompression und Vorbereitung von Artefakten für den Air-Gap-Transfer (z. B. OCI, TAR, OCM) Betrieb einer skalierbaren, mandantenfähigen Artefakt-Registry-Infrastruktur auf Kubernetes Entwicklung und Betrieb von Kubernetes-Operatoren in Go (Golang) und API Extensions zur automatisierten Beschaffung, Verwaltung und Prüfung von Artefakten MUST-HAVES FÜR DIESE POSITION Mindestens 3 Jahre Erfahrung mit Go (Golang), Python und der Entwicklung von Kubernetes-Operatoren Mindestens 3 Jahre Erfahrung im Bereich DevOps oder DevSecOps, insbesondere im Aufbau und in der Nutzung von CI/CD-Pipelines Mindestens 3 Jahre Erfahrung im Aufbau und Betrieb von Kubernetes-Umgebungen Mindestens 3 Jahre Erfahrung mit Linux, Automatisierung und Scripting Mindestens 3 Jahre Erfahrung mit Infrastructure as Code (IaC) und GitOps Mindestens 3 Jahre Erfahrung mit SDLC, Codeversionierung und Git Mindestens 3 Jahre Erfahrung mit Ceph, Rook und Object Storage Mindestens 3 Jahre Erfahrung im Betrieb von OCI-Registries auf Kubernetes (z. B. Harbor, Nexus Repository, Artifactory, Zot) Mindestens 3 Jahre Erfahrung mit Artefakt-Signierung, kryptografischen Hashes (SHA-256/512) und Provenance (Herkunftsnachweis) Mindestens 3 Jahre Erfahrung mit SBOMs (Software Bill of Materials) und automatisierten Security-Scannern (z. B. Falco) Mindestens 3 Jahre Erfahrung in der Dokumentation von User Stories und Features in Jira Mindestens 3 Jahre Erfahrung mit agilen Methoden (Scrum oder Kanban) Nice to have: Mindestens 2 Jahre Erfahrung mit physisch oder logisch isolierten IT-Umgebungen (Air-gapped) Mindestens 2 Jahre Erfahrung in der resilienten Verarbeitung von Großdateien über 10 GB (Multipart-Downloads, Chunking, Resume-Mechanismen und On-the-fly-Prüfsummenvalidierung) DEIN NEUER PROJEKTEINSATZ Flexible Arbeitszeiten: Aufgaben können zeitlich flexibel erledigt werden. Remote-Möglichkeit: Ortsunabhängiges Arbeiten, z. B. im Homeoffice oder mobil. Freie Projektwahl: Projekte werden passend zum Profil und zu den Interessen ausgewählt. Selbstbestimmte Organisation: Eigenständige Planung und Strukturierung der Arbeit. Fairer Austausch: Klare Kommunikation und wertschätzende Zusammenarbeit auf Augenhöhe. #LI-DNI Wenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung. Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen. Jörg, Anna-Lena und Alicja virtual7 Recruiting-Team Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker +49 721 619017 31 Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "customer cluster defense & public security",
+      "remote"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-eb9f6534645b",
+    "title": "Senior Service Mesh Engineer – Linkerd & Multicluster (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Homeoffice",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Senior Service Mesh Engineer – Linkerd &amp; Multicluster (m/w/d) Projektstandort: deutschlandweit Zeitraum: 1. Januar bis 31. Dezember 2027, Verlängerung möglich Arbeitsmix: 95% Remote (nur in Deutschland möglich) Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine clusterübergreifende Service-Mesh-Architektur auf Basis von Linkerd für verteilte Cloud- und Edge-Infrastrukturen im öffentlichen Sektor zu entwickeln. Ziel des Projekts ist es, eine sichere, resiliente und interoperable Vernetzung unterschiedlicher Kubernetes-Cluster und Edge-Systeme in einem multinationalen Umfeld zu ermöglichen. Die Aufgaben im Detail: Konzeption und prototypische Umsetzung sicherer Multicluster-Verbindungen ohne Offenlegung der Kubernetes-API Evaluierung und Konzeption clusterübergreifender Vertrauens- und Identitätsmodelle auf Basis von SPIFFE/SPIRE Federation Aufbau von Testumgebungen, Durchführung und Auswertung von Netzwerktests sowie Ableitung technischer Optimierungen Integration von virtuellen Maschinen, Servern und Single-Node-Edge-Geräten mittels Linkerd Mesh Expansion Definition von Schnittstellen zu externen Diensten und Vorbereitung systemübergreifender Interoperabilitätstests Erstellung von Deployment-Leitfäden und Referenzkonfigurationen (z. B. Helm Charts, Open Component Model) Prototypische Entwicklung von Kubernetes-CRDs und Controllern zur Cluster-Vernetzung und Verwaltung von Vertrauensbeziehungen MUST-HAVES FÜR DIESE POSITION Mindestens 2 Jahre Erfahrung mit Linkerd und fundiertes Verständnis der technischen Implementierung Mindestens 2 Jahre Erfahrung in der Softwareentwicklung mit Rust und Go (Golang) Mindestens 2 Jahre Erfahrung mit Kubernetes und Platform Engineering Englisch als Arbeitssprache DEIN NEUER PROJEKTEINSATZ Flexible Arbeitszeiten: Aufgaben können zeitlich flexibel erledigt werden. Remote-Möglichkeit: Ortsunabhängiges Arbeiten, z. B. im Homeoffice oder mobil. Freie Projektwahl: Projekte werden passend zum Profil und zu den Interessen ausgewählt. Selbstbestimmte Organisation: Eigenständige Planung und Strukturierung der Arbeit. Fairer Austausch: Klare Kommunikation und wertschätzende Zusammenarbeit auf Augenhöhe. #LI-DNI Wenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung. Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen. Jörg, Anna-Lena und Alicja virtual7 Recruiting-Team Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker +49 721 619017 31 Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "customer cluster defense & public security",
+      "remote"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-113468",
+    "date_posted": null
+  },
+  {
     "id": "arbeitnow-fd461e53afe9",
     "title": "Werkstudent (m/w/d) Content Creation",
     "company": "Claudius Wurth Agrarberatung",
@@ -1307,7 +1447,7 @@
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Als Werkstudent (m/w/d) im Bereich Content Creation bei Claudius Wurth Agrarberatung haben Sie die einzigartige Gelegenheit, Ihr Wissen und Ihre Kreativität in einem spezialisierten Beratungsunternehmen für die Landwirtschaft einzubringen. Unser Unternehmen, das sich auf betriebswirtschaftliche Beratung für landwirtschaftliche Betriebe spezialisiert hat, bietet Ihnen die Chance, an der Erstellung und Optimierung von Inhalten mitzuwirken, die unsere Kunden über Hofübergaben, Gutachten, Neuausrichtungen und Direktvermarktung informieren. Sie werden Teil eines kleinen, dynamischen Teams sein, das innovative Lösungsansätze fördert und den landwirtschaftlichen Sektor durch fundierte Beratung unterstützt. Nutzen Sie diese Gelegenheit, um wertvolle Erfahrungen in der Content-Erstellung zu sammeln und gleichzeitig einen Beitrag zur nachhaltigen Entwicklung landwirtschaftlicher Betriebe zu leisten. Wenn Sie eine Leidenschaft für die Landwirtschaft und hervorragende Kommunikationsfähigkeiten haben, freuen wir uns darauf, von Ihnen zu hören. Aufgaben Unterstützung bei der Erstellung von Inhalten für die Website und andere Kommunikationskanäle. Recherche zu aktuellen Trends und Entwicklungen in der landwirtschaftlichen Beratung und Aufbereitung dieser Informationen für verschiedene Zielgruppen. Mitarbeit bei der Entwicklung von Social-Media-Strategien und Erstellen von Beiträgen für soziale Netzwerke. Verfassen und Überarbeiten von Texten für Newsletter, Blog-Beiträge und Pressemitteilungen. Zusammenarbeit mit dem Team zur Verbesserung der Online-Präsenz und Steigerung der Sichtbarkeit des Unternehmens im digitalen Raum. Qualifikation Laufendes Studium in Agrarwissenschaften, Kommunikationswissenschaften oder einem vergleichbaren Studiengang. Erste Erfahrung in der Erstellung von Inhalten und im Umgang mit Content-Management-Systemen. Sehr gute Deutschkenntnisse in Wort und Schrift. Kreativität und ein gutes Gespür für ansprechende und zielgruppenorientierte Inhalte. Selbstständige und zuverlässige Arbeitsweise sowie Interesse an landwirtschaftlichen Themen. Benefits Flexible Arbeitszeiten, die sich gut mit deinem Studium vereinbaren lassen. Möglichkeit zum mobilen Arbeiten. Eigenverantwortliche Projekte mit viel Gestaltungsspielraum. Einblicke in die Unternehmensberatung für landwirtschaftliche Betriebe. Moderne Arbeitsmittel und digitale Tools. Persönliche Einarbeitung und Weiterentwicklung. Perspektive auf eine langfristige Zusammenarbeit. Schließen Sie sich Claudius Wurth Agrarberatung an und gestalten Sie die Zukunft der Landwirtschaft mit. Entwickeln Sie kreative Inhalte, die echten Mehrwert für landwirtschaftliche Betriebe schaffen. Bewerben Sie sich jetzt! Find Jobs in Germany on Arbeitnow",
+    "description": "Als Werkstudent (m/w/d) im Bereich Content Creation bei Claudius Wurth Agrarberatung haben Sie die einzigartige Gelegenheit, Ihr Wissen und Ihre Kreativität in einem spezialisierten Beratungsunternehmen für die Landwirtschaft einzubringen. Unser Unternehmen, das sich auf betriebswirtschaftliche Beratung für landwirtschaftliche Betriebe spezialisiert hat, bietet Ihnen die Chance, an der Erstellung und Optimierung von Inhalten mitzuwirken, die unsere Kunden über Hofübergaben, Gutachten, Neuausrichtungen und Direktvermarktung informieren. Sie werden Teil eines kleinen, dynamischen Teams sein, das innovative Lösungsansätze fördert und den landwirtschaftlichen Sektor durch fundierte Beratung unterstützt. Nutzen Sie diese Gelegenheit, um wertvolle Erfahrungen in der Content-Erstellung zu sammeln und gleichzeitig einen Beitrag zur nachhaltigen Entwicklung landwirtschaftlicher Betriebe zu leisten. Wenn Sie eine Leidenschaft für die Landwirtschaft und hervorragende Kommunikationsfähigkeiten haben, freuen wir uns darauf, von Ihnen zu hören. Aufgaben Unterstützung bei der Erstellung von Inhalten für die Website und andere Kommunikationskanäle. Recherche zu aktuellen Trends und Entwicklungen in der landwirtschaftlichen Beratung und Aufbereitung dieser Informationen für verschiedene Zielgruppen. Mitarbeit bei der Entwicklung von Social-Media-Strategien und Erstellen von Beiträgen für soziale Netzwerke. Verfassen und Überarbeiten von Texten für Newsletter, Blog-Beiträge und Pressemitteilungen. Zusammenarbeit mit dem Team zur Verbesserung der Online-Präsenz und Steigerung der Sichtbarkeit des Unternehmens im digitalen Raum. Qualifikation Laufendes Studium in Agrarwissenschaften, Kommunikationswissenschaften oder einem vergleichbaren Studiengang. Erste Erfahrung in der Erstellung von Inhalten und im Umgang mit Content-Management-Systemen. Sehr gute Deutschkenntnisse in Wort und Schrift. Kreativität und ein gutes Gespür für ansprechende und zielgruppenorientierte Inhalte. Selbstständige und zuverlässige Arbeitsweise sowie Interesse an landwirtschaftlichen Themen. Benefits Flexible Arbeitszeiten, die sich gut mit deinem Studium vereinbaren lassen. Möglichkeit zum mobilen Arbeiten. Eigenverantwortliche Projekte mit viel Gestaltungsspielraum. Einblicke in die Unternehmensberatung für landwirtschaftliche Betriebe. Moderne Arbeitsmittel und digitale Tools. Persönliche Einarbeitung und Weiterentwicklung. Perspektive auf eine langfristige Zusammenarbeit. Schließen Sie sich Claudius Wurth Agrarberatung an und gestalten Sie die Zukunft der Landwirtschaft mit. Entwickeln Sie kreative Inhalte, die echten Mehrwert für landwirtschaftliche Betriebe schaffen. Bewerben Sie sich jetzt! Find more English Speaking Jobs in Germany on Arbeitnow",
     "required_skills": [
       "remote",
       "social media manager"
@@ -1325,7 +1465,7 @@
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Remote (Deutschland) Vollzeit, unbefristet Die Rolle in Kürze Als rechte Hand unseres VP IPP & Finance machst du aus unseren PV- und Batteriespeicherprojekten finanzierbare Investments. Du verantwortest unsere Finanzmodelle, bist Ansprechpartner:in für Banken, Abnehmer und Investoren und testest im Modell, welche Auslegung und Vermarktung ein Projekt am wirtschaftlichsten macht. Dafür bringst du sicheres Financial Modelling und Erfahrung in mindestens einem dieser Bereiche mit: Projektfinanzierung, M&A bzw. Transaktionen, Vermarktung/Offtake oder Wirtschaftlichkeitsbewertung von Energieprojekten. Über Renergo Renergo entwickelt bundesweit große PV-Freiflächen, Windparks und Batteriespeicher (BESS). Als unabhängiger Stromerzeuger und Speicherbetreiber (IPP) bauen wir jetzt ein eigenes Portfolio auf und betreiben unsere Anlagen künftig selbst. Unser dezentrales Team hat rund 20 Mitarbeitende, die Wege sind kurz, und was du erarbeitest, fließt direkt in echte Investitionsentscheidungen ein. Deine Aufgaben Financial Modelling: Du baust, pflegst und prüfst unsere Finanzmodelle, inklusive Szenario- und Sensitivitätsanalysen sowie Covenant-Berechnungen, als Grundlage für Investitionsentscheidungen. Projektoptimierung: Gemeinsam mit Projektentwicklung und Technik bewertest du, wie sich technische Entscheidungen auf Ertrag und Finanzierbarkeit auswirken, z. B. Anlagengröße, Speicherkonfiguration, Netzanschluss oder Layout. So findest du die wirtschaftlich beste Kombination aus Technik und Finanzierungsstruktur. Fremdfinanzierung: Du erstellst Bankunterlagen, holst Term Sheets ein, vergleichst Angebote und begleitest die Verhandlungen bis zum Abschluss. Vermarktung & Offtake: Du holst Abnahmeangebote ein (z. B. PPAs, Tolling- und Vermarktungsverträge für Batteriespeicher), bewertest sie und bildest sie im Modell ab. Eigenkapital & Partner: Du unterstützt die Ansprache von Joint-Venture- und Investmentpartnern und bereitest Präsentationen und Entscheidungsvorlagen vor. Daneben: Mitarbeit bei Kapitalmarktfinanzierungen (z. B. Anleihen) und M&A-Themen. Du behältst Datenräume, Zeitpläne und offene Punkte im Blick. Dein Profil Abgeschlossenes Studium der BWL, VWL, Finance, des Wirtschaftsingenieurwesens, der Energiewirtschaft oder eines vergleichbaren Fachs 1–4 Jahre Berufserfahrung Sicheres Financial Modelling in Excel: Du baust Modelle selbst und verstehst Cashflow-Wasserfälle, DSCR und IRR Erfahrung in mindestens einem dieser Bereiche. Erfahrung in den anderen ist ein Plus: Projektfinanzierung , z. B. bei einer Bank, Förderbank, einem IPP oder in der Finanzierungsberatung M&A oder Transaktionen , z. B. als Analyst:in im Investment Banking oder in der Transaktions- bzw. Strategieberatung Vermarktung und Offtake von Strom oder Speicher, z. B. PPAs, Tolling, Direktvermarktung Wirtschaftlichkeitsbewertung von Energieprojekten, z. B. Variantenvergleiche zu Layout, Technik oder Vermarktung Verhandlungssicheres Deutsch und sehr gutes Englisch Du trittst gegenüber Banken und Partnern souverän auf, arbeitest strukturiert und eigenständig und prüfst Zahlen kritisch Von Vorteil: Erfahrung mit Erneuerbaren Energien oder Infrastruktur sowie mit KI-Tools wie Claude Das erwartet dich Eine Schlüsselrolle beim Aufbau unseres IPP-Geschäfts mit direkter Zusammenarbeit mit dem VP IPP & Finance und der Geschäftsführung Echte Verantwortung von Anfang an, mit Banken, Investoren und Partnern auf Augenhöhe Eine klare Entwicklungsperspektive: Die Rolle besitzt Entwicklungspotenzial in der Renergo Gruppe Großes Lernpotenzial in Projektfinanzierung, Kapitalmarkt, M&A und Energiemärkten Attraktives Gehalt mit leistungsabhängigem Bonus Vollständig remote mit flexiblen Arbeitszeiten Regelmäßige Team-Workshops vor Ort Zuschuss zum Fitnessabo iPhone mit Privatnutzung Monatlicher Zuschuss zu den Kinderbetreuungskosten von bis zu 100 Euro pro Kind Erstattung der Reisekosten bei dienstlichen Terminen Deine ersten Monate Du arbeitest dich in unsere Projekte und Finanzmodelle ein und übernimmst schnell eigene Aufgaben. In den ersten sechs Monaten begleitest du die Finanzierung mehrerer unserer Projekte von der Bankansprache bis zum Vergleich der Angebote. Du unterstützt die Suche nach strategischen Partnern und arbeitest an der Vorbereitung unserer nächsten Kapitalmarktfinanzierung mit. Je nach Erfahrung übernimmst du direkt eigene Finanzierungs-Workstreams. Find Jobs in Germany on Arbeitnow",
+    "description": "Remote (Deutschland) Vollzeit, unbefristet Die Rolle in Kürze Als rechte Hand unseres VP IPP & Finance machst du aus unseren PV- und Batteriespeicherprojekten finanzierbare Investments. Du verantwortest unsere Finanzmodelle, bist Ansprechpartner:in für Banken, Abnehmer und Investoren und testest im Modell, welche Auslegung und Vermarktung ein Projekt am wirtschaftlichsten macht. Dafür bringst du sicheres Financial Modelling und Erfahrung in mindestens einem dieser Bereiche mit: Projektfinanzierung, M&A bzw. Transaktionen, Vermarktung/Offtake oder Wirtschaftlichkeitsbewertung von Energieprojekten. Über Renergo Renergo entwickelt bundesweit große PV-Freiflächen, Windparks und Batteriespeicher (BESS). Als unabhängiger Stromerzeuger und Speicherbetreiber (IPP) bauen wir jetzt ein eigenes Portfolio auf und betreiben unsere Anlagen künftig selbst. Unser dezentrales Team hat rund 20 Mitarbeitende, die Wege sind kurz, und was du erarbeitest, fließt direkt in echte Investitionsentscheidungen ein. Deine Aufgaben Financial Modelling: Du baust, pflegst und prüfst unsere Finanzmodelle, inklusive Szenario- und Sensitivitätsanalysen sowie Covenant-Berechnungen, als Grundlage für Investitionsentscheidungen. Projektoptimierung: Gemeinsam mit Projektentwicklung und Technik bewertest du, wie sich technische Entscheidungen auf Ertrag und Finanzierbarkeit auswirken, z. B. Anlagengröße, Speicherkonfiguration, Netzanschluss oder Layout. So findest du die wirtschaftlich beste Kombination aus Technik und Finanzierungsstruktur. Fremdfinanzierung: Du erstellst Bankunterlagen, holst Term Sheets ein, vergleichst Angebote und begleitest die Verhandlungen bis zum Abschluss. Vermarktung & Offtake: Du holst Abnahmeangebote ein (z. B. PPAs, Tolling- und Vermarktungsverträge für Batteriespeicher), bewertest sie und bildest sie im Modell ab. Eigenkapital & Partner: Du unterstützt die Ansprache von Joint-Venture- und Investmentpartnern und bereitest Präsentationen und Entscheidungsvorlagen vor. Daneben: Mitarbeit bei Kapitalmarktfinanzierungen (z. B. Anleihen) und M&A-Themen. Du behältst Datenräume, Zeitpläne und offene Punkte im Blick. Dein Profil Abgeschlossenes Studium der BWL, VWL, Finance, des Wirtschaftsingenieurwesens, der Energiewirtschaft oder eines vergleichbaren Fachs 1–4 Jahre Berufserfahrung Sicheres Financial Modelling in Excel: Du baust Modelle selbst und verstehst Cashflow-Wasserfälle, DSCR und IRR Erfahrung in mindestens einem dieser Bereiche. Erfahrung in den anderen ist ein Plus: Projektfinanzierung , z. B. bei einer Bank, Förderbank, einem IPP oder in der Finanzierungsberatung M&A oder Transaktionen , z. B. als Analyst:in im Investment Banking oder in der Transaktions- bzw. Strategieberatung Vermarktung und Offtake von Strom oder Speicher, z. B. PPAs, Tolling, Direktvermarktung Wirtschaftlichkeitsbewertung von Energieprojekten, z. B. Variantenvergleiche zu Layout, Technik oder Vermarktung Verhandlungssicheres Deutsch und sehr gutes Englisch Du trittst gegenüber Banken und Partnern souverän auf, arbeitest strukturiert und eigenständig und prüfst Zahlen kritisch Von Vorteil: Erfahrung mit Erneuerbaren Energien oder Infrastruktur sowie mit KI-Tools wie Claude Das erwartet dich Eine Schlüsselrolle beim Aufbau unseres IPP-Geschäfts mit direkter Zusammenarbeit mit dem VP IPP & Finance und der Geschäftsführung Echte Verantwortung von Anfang an, mit Banken, Investoren und Partnern auf Augenhöhe Eine klare Entwicklungsperspektive: Die Rolle besitzt Entwicklungspotenzial in der Renergo Gruppe Großes Lernpotenzial in Projektfinanzierung, Kapitalmarkt, M&A und Energiemärkten Attraktives Gehalt mit leistungsabhängigem Bonus Vollständig remote mit flexiblen Arbeitszeiten Regelmäßige Team-Workshops vor Ort Zuschuss zum Fitnessabo iPhone mit Privatnutzung Monatlicher Zuschuss zu den Kinderbetreuungskosten von bis zu 100 Euro pro Kind Erstattung der Reisekosten bei dienstlichen Terminen Deine ersten Monate Du arbeitest dich in unsere Projekte und Finanzmodelle ein und übernimmst schnell eigene Aufgaben. In den ersten sechs Monaten begleitest du die Finanzierung mehrerer unserer Projekte von der Bankansprache bis zum Vergleich der Angebote. Du unterstützt die Suche nach strategischen Partnern und arbeitest an der Vorbereitung unserer nächsten Kapitalmarktfinanzierung mit. Je nach Erfahrung übernimmst du direkt eigene Finanzierungs-Workstreams. Find more English Speaking Jobs in Germany on Arbeitnow",
     "required_skills": [
       "remote",
       "controlling"
@@ -1333,91 +1473,6 @@
     "requirements": [],
     "source": "Arbeitnow",
     "url": "https://www.arbeitnow.com/jobs/companies/renergo-gmbh/associate-project-finance-ipp-berlin-25583",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-f7d610a3b4f9",
-    "title": "Head of Urology",
-    "company": "Engagedmd",
-    "location": "Remote",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "We’re EngagedMD, a Patient Journey Management solution for specialty care that helps practices improve patient experience, reduce administrative burden, and convert more patients to care, faster. We’re looking for a driven leader with a proven track record of exceeding goals. This is a great opportunity to lead and develop a committed, passionate team while growing a business and strengthening its position within the Urology industry. In this role, you’ll lead the growth of our Urology business, deepen our relationships across the industry, and support the development of our Urology team members. You’ll collaborate closely with Product, Engineering, Video Experience, and other teams to ensure we continue meeting the evolving needs of our clients. This fully remote role reports to our co-founder/co-CEO, and candidates are required to reside in the United States. This role requires legal authorization to work in the United States. EngagedMD is unable to sponsor current H1B visa holders for this role. What You’ll Do Drive revenue growth and own commercial goals in Urology - including, but not limited to, increasing market share, customer retention, product utilization and partnerships Lead a small sales team, including setting the sales and marketing strategy and owning a personal and departmental quota. Set and execute the operating strategy for the revenue-generating teams in the Urology group, including Sales and Marketing. Use your industry expertise to inform client relationship building and maintenance, as well as process creation, improvement, and iteration within the group’s revenue-generating teams Collaborate with key teams at EngagedMD including Marketing, Product, Video Experience and R&amp;D to launch new products and maximize growth within Urology Lead, grow, and coach both individuals on the Urology team to achieve group and individual goals What You’ll Bring 10+ years of experience as a sales, customer success, and /or implementation leader Deep knowledge and network of clinic relationships within the Urology industry Experience owning a sales goal with the ability to motivate a sales team. Proven experience launching and scaling new markets or verticals Proven history of meeting revenue goals and other business objectives Experience building teams with a passion for providing mentorship, coaching, and development of the team - ability to influence across departments An ability to model EngagedMD’s core values and action principles Prior successful experience working remotely with distributed teams A mission-driven orientation to all you do Superior written and verbal communication skills Ability to thrive in a small, fast-paced organization Bachelor’s degree or equivalent career experience It’s Also Nice If You… Have experience working with healthcare SaaS products in particular Have an understanding of basic financial principles and a business background What We Offer Competitive compensation and equity Medical, dental, and vision coverage heavily subsidized by the company Open Paid Time Off Paid family and medical leave Generous paid holidays 401(k) retirement savings plan EngagedMD is an equal opportunity employer. We’re committed to diversity, equity, and inclusion. We believe our company and products are made better by the varied perspectives of our employees, each of whom we seek to empower and support in their individuality. We hire our team members on the basis of merit, qualifications, and the needs of our business in order to best achieve our mission to make life easier for the clinics and patients we serve. About EngagedMD EngagedMD is a Patient Journey Management solution for specialty care that helps practices improve patient experience, reduce administrative burden, and convert more patients to care, faster. We're a mission-driven, collaborative team that values bold thinking, meaningful results, and continuous improvement. We move quickly, work together, and empower our team members to make a real impact. Find Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "market expansion"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/engagedmd/remote-head-of-urology-2267",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-48ff795fc74c",
-    "title": "🔥Senior Sales Executive (m|w|d) Software as a Service",
-    "company": "ANGEHEUERT GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Du willst Sales mit Impact &amp; eine Mission mit Mehrwert ?&nbsp; Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit.&nbsp; Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software &amp; digitaler Bezahllösung.&nbsp;Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior&nbsp;Sales Executive (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden &amp; steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss .&nbsp; Schranken, Tickets &amp; Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲&nbsp; &nbsp; 🌴 DEINE BENEFITS: &nbsp; Flexibles Arbeiten: Hybrides Arbeiten in München oder vollständig remote aus Deutschland&nbsp; Gestaltungsfreiheit: Eigene Vertriebsstrategie, flexible Tagesplanung &amp; Raum für deine Ideen&nbsp; Firmenwagen inklusive Privatnutzung&nbsp; 29 Urlaubstage: Zeit für Reisen, Erholung &amp; alles, was dir wichtig ist&nbsp; EU Workation: Arbeiten, wo andere Urlaub machen&nbsp; Moderner Arbeitsplatz: Hochwertiges Apple Equipment&nbsp; Karriere:&nbsp; Klare Perspektiven &amp; schnelle Entwicklungschancen.&nbsp; Zusatzleistungen: Urban Sports Club, betriebliche Altersvorsorge, Essenszuschuss &amp; Corporate Benefits&nbsp; Sicherer Arbeitsplatz: Etablierte Kundenbasis, stabiles Wachstum &amp; langfristige Perspektive&nbsp; Teamkultur: Regelmäßige Teamevents &amp;&nbsp;Weekly Lunches&nbsp; Nachhaltige Mission: Dein Beitrag für smartere Mobilität &amp; effizient genutzten Parkraum&nbsp; Attraktive Vergütung: Fixgehalt ab 60.000&nbsp;Euro brutto&nbsp; Ungedeckelte Provision bis auf Höhe deines Fixgehalts&nbsp;&amp; darüber hinaus.&nbsp; &nbsp; 🧩 DEINE AUFGABEN: &nbsp; &nbsp; Als Senior Sales Executive gewinnst du neue B2B Kunden &amp; steuerst den Sales Cycle vom Erstkontakt bis zum Abschluss . Zu deiner Zielgruppe zählen z.B. Einzelhandel, Kliniken, Kommunen &amp; Tourismusbetriebe.&nbsp; Das bedeutet konkret:&nbsp; Marktentwicklung: Ausbau der Markenbekanntheit &amp; Skalierung der SaaS Lösung in Deutschland&nbsp; Full Cycle Sales: Begleitung von Geschäftskunden von der ersten Beratung bis Vertragsabschluss&nbsp; Consultative Selling: Aufbau nachhaltiger Kundenbeziehungen &amp; Beratung zu Mobilität, Planung, Verträgen, Ausschreibungen und Partnerschaften&nbsp; Kundenkontakt: Durchführung von Video Calls, Vor Ort Terminen, Präsentationen &amp; Veranstaltungen&nbsp; Außendienst: Rund 50 % deutschlandweite Reisetätigkeit mit selbst planbaren Kundenterminen &amp; gelegentlichen Übernachtungen&nbsp; Mentoring &amp; Teamwork: Unterstützung juniorer Account Executives sowie enge Zusammenarbeit mit Sales, Projektmanagement, CRM &amp; Tech&nbsp; Vertrieb: mind. 5 Jahre Erfahrung im aktiven B2B Vertrieb (starke Midlevel Profile&nbsp;akzeptiert mit weniger Erfahrung)&nbsp; Sprachen: Sehr gute Deutsch-&nbsp;&amp; gute Englischkenntnisse&nbsp; Hunter &amp; Closing: Nachweisbare Erfolge in der aktiven Neukundengewinnung, beim Aufbau neuer Geschäftsfelder &amp; im erfolgreichen Abschluss komplexer Deals&nbsp; Verkaufsstil: Beratende, analytische &amp; souveräne Kommunikation statt klassischem Hard Selling&nbsp; IT Affinität: Begeisterung für digitale Produkte &amp; erklärungsbedürftige Lösungen&nbsp; Reisebereitschaft: Lust auf Kundentermine DE-weit&nbsp;(ca. 50% Reisetätigkeit)&nbsp; Nice to have: Erfahrung mit SaaS,&nbsp;IoT Produkten &amp; Karriereambitionen&nbsp; Digitales, innovatives Produkt. Echte Nachfrage. Gestaltungsspielraum &amp; Verantwortung.&nbsp; Interessiert? Dann schick uns deinen Lebenslauf &amp; erfahre in einem kurzen, unverbindlichen Telefonat mehr zu Gehalt, Arbeitgeber &amp; Team.&nbsp; Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "remote"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-439182",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-020e79f43005",
-    "title": "🔥 SaaS Senior Sales Executive | Firmenwagen, uncapped Bonus, Impact (m|w|d)",
-    "company": "ANGEHEUERT GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Du willst Sales mit Impact &amp; eine Mission mit Mehrwert ?&nbsp; Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit.&nbsp; Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software &amp; digitaler Bezahllösung.&nbsp;Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior&nbsp;Sales Executive (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden &amp; steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss .&nbsp; Schranken, Tickets &amp; Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲&nbsp; &nbsp; 🌴 DEINE BENEFITS: &nbsp; Flexibles Arbeiten: Hybrides Arbeiten in München oder vollständig remote aus Deutschland&nbsp; Gestaltungsfreiheit: Eigene Vertriebsstrategie, flexible Tagesplanung &amp; Raum für deine Ideen&nbsp; Firmenwagen inklusive Privatnutzung&nbsp; 29 Urlaubstage: Zeit für Reisen, Erholung &amp; alles, was dir wichtig ist&nbsp; EU Workation: Arbeiten, wo andere Urlaub machen&nbsp; Moderner Arbeitsplatz: Hochwertiges Apple Equipment&nbsp; Karriere:&nbsp; Klare Perspektiven &amp; schnelle Entwicklungschancen.&nbsp; Zusatzleistungen: Urban Sports Club, betriebliche Altersvorsorge, Essenszuschuss &amp; Corporate Benefits&nbsp; Sicherer Arbeitsplatz: Etablierte Kundenbasis, stabiles Wachstum &amp; langfristige Perspektive&nbsp; Teamkultur: Regelmäßige Teamevents &amp;&nbsp;Weekly Lunches&nbsp; Nachhaltige Mission: Dein Beitrag für smartere Mobilität &amp; effizient genutzten Parkraum&nbsp; Attraktive Vergütung: Fixgehalt ab 60.000&nbsp;Euro brutto&nbsp; Ungedeckelte Provision bis auf Höhe deines Fixgehalts&nbsp;&amp; darüber hinaus.&nbsp; &nbsp; 🧩 DEINE AUFGABEN: &nbsp; &nbsp; Als Senior Sales Executive gewinnst du neue B2B Kunden &amp; steuerst den Sales Cycle vom Erstkontakt bis zum Abschluss . Zu deiner Zielgruppe zählen z.B. Einzelhandel, Kliniken, Kommunen &amp; Tourismusbetriebe.&nbsp; Das bedeutet konkret:&nbsp; Marktentwicklung: Ausbau der Markenbekanntheit &amp; Skalierung der SaaS Lösung in Deutschland&nbsp; Full Cycle Sales: Begleitung von Geschäftskunden von der ersten Beratung bis Vertragsabschluss&nbsp; Consultative Selling: Aufbau nachhaltiger Kundenbeziehungen &amp; Beratung zu Mobilität, Planung, Verträgen, Ausschreibungen und Partnerschaften&nbsp; Kundenkontakt: Durchführung von Video Calls, Vor Ort Terminen, Präsentationen &amp; Veranstaltungen&nbsp; Außendienst: Rund 50 % deutschlandweite Reisetätigkeit mit selbst planbaren Kundenterminen &amp; gelegentlichen Übernachtungen&nbsp; Mentoring &amp; Teamwork: Unterstützung juniorer Account Executives sowie enge Zusammenarbeit mit Sales, Projektmanagement, CRM &amp; Tech&nbsp; Vertrieb: mind. 5 Jahre Erfahrung im aktiven B2B Vertrieb (starke Midlevel Profile&nbsp;akzeptiert mit weniger Erfahrung)&nbsp; Sprachen: Sehr gute Deutsch-&nbsp;&amp; gute Englischkenntnisse&nbsp; Hunter &amp; Closing: Nachweisbare Erfolge in der aktiven Neukundengewinnung, beim Aufbau neuer Geschäftsfelder &amp; im erfolgreichen Abschluss komplexer Deals&nbsp; Verkaufsstil: Beratende, analytische &amp; souveräne Kommunikation statt klassischem Hard Selling&nbsp; IT Affinität: Begeisterung für digitale Produkte &amp; erklärungsbedürftige Lösungen&nbsp; Reisebereitschaft: Lust auf Kundentermine DE-weit&nbsp;(ca. 50% Reisetätigkeit)&nbsp; Nice to have: Erfahrung mit SaaS,&nbsp;IoT Produkten &amp; Karriereambitionen&nbsp; Digitales, innovatives Produkt. Echte Nachfrage. Gestaltungsspielraum &amp; Verantwortung.&nbsp; Interessiert? Dann schick uns deinen Lebenslauf &amp; erfahre in einem kurzen, unverbindlichen Telefonat mehr zu Gehalt, Arbeitgeber &amp; Team.&nbsp; Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "remote"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-saas-senior-sales-executive-firmenwagen-uncapped-bonus-impact-mwd-deutschlandweit-253714",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-eb835d40c449",
-    "title": "📈 Senior Sales Executive (m|w|d) 100 % Remote DE ⚡ SaaS, IoT & PropTech",
-    "company": "ANGEHEUERT GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Du willst Sales mit Impact &amp; eine Mission mit Mehrwert ?&nbsp; Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit.&nbsp; Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software &amp; digitaler Bezahllösung.&nbsp;Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior&nbsp;Sales Executive (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden &amp; steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss .&nbsp; Schranken, Tickets &amp; Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲&nbsp; &nbsp; 🌴 DEINE BENEFITS: &nbsp; Flexibles Arbeiten: Hybrides Arbeiten in München oder vollständig remote aus Deutschland&nbsp; Gestaltungsfreiheit: Eigene Vertriebsstrategie, flexible Tagesplanung &amp; Raum für deine Ideen&nbsp; Firmenwagen inklusive Privatnutzung&nbsp; 29 Urlaubstage: Zeit für Reisen, Erholung &amp; alles, was dir wichtig ist&nbsp; EU Workation: Arbeiten, wo andere Urlaub machen&nbsp; Moderner Arbeitsplatz: Hochwertiges Apple Equipment&nbsp; Karriere:&nbsp; Klare Perspektiven &amp; schnelle Entwicklungschancen.&nbsp; Zusatzleistungen: Urban Sports Club, betriebliche Altersvorsorge, Essenszuschuss &amp; Corporate Benefits&nbsp; Sicherer Arbeitsplatz: Etablierte Kundenbasis, stabiles Wachstum &amp; langfristige Perspektive&nbsp; Teamkultur: Regelmäßige Teamevents &amp;&nbsp;Weekly Lunches&nbsp; Nachhaltige Mission: Dein Beitrag für smartere Mobilität &amp; effizient genutzten Parkraum&nbsp; Attraktive Vergütung: Fixgehalt ab 60.000&nbsp;Euro brutto&nbsp; Ungedeckelte Provision bis auf Höhe deines Fixgehalts&nbsp;&amp; darüber hinaus.&nbsp; &nbsp; 🧩 DEINE AUFGABEN: &nbsp; &nbsp; Als Senior Sales Executive gewinnst du neue B2B Kunden &amp; steuerst den Sales Cycle vom Erstkontakt bis zum Abschluss . Zu deiner Zielgruppe zählen z.B. Einzelhandel, Kliniken, Kommunen &amp; Tourismusbetriebe.&nbsp; Das bedeutet konkret:&nbsp; Marktentwicklung: Ausbau der Markenbekanntheit &amp; Skalierung der SaaS Lösung in Deutschland&nbsp; Full Cycle Sales: Begleitung von Geschäftskunden von der ersten Beratung bis Vertragsabschluss&nbsp; Consultative Selling: Aufbau nachhaltiger Kundenbeziehungen &amp; Beratung zu Mobilität, Planung, Verträgen, Ausschreibungen und Partnerschaften&nbsp; Kundenkontakt: Durchführung von Video Calls, Vor Ort Terminen, Präsentationen &amp; Veranstaltungen&nbsp; Außendienst: Rund 50 % deutschlandweite Reisetätigkeit mit selbst planbaren Kundenterminen &amp; gelegentlichen Übernachtungen&nbsp; Mentoring &amp; Teamwork: Unterstützung juniorer Account Executives sowie enge Zusammenarbeit mit Sales, Projektmanagement, CRM &amp; Tech&nbsp; Vertrieb: mind. 5 Jahre Erfahrung im aktiven B2B Vertrieb (starke Midlevel Profile&nbsp;akzeptiert mit weniger Erfahrung)&nbsp; Sprachen: Sehr gute Deutsch-&nbsp;&amp; gute Englischkenntnisse&nbsp; Hunter &amp; Closing: Nachweisbare Erfolge in der aktiven Neukundengewinnung, beim Aufbau neuer Geschäftsfelder &amp; im erfolgreichen Abschluss komplexer Deals&nbsp; Verkaufsstil: Beratende, analytische &amp; souveräne Kommunikation statt klassischem Hard Selling&nbsp; IT Affinität: Begeisterung für digitale Produkte &amp; erklärungsbedürftige Lösungen&nbsp; Reisebereitschaft: Lust auf Kundentermine DE-weit&nbsp;(ca. 50% Reisetätigkeit)&nbsp; Nice to have: Erfahrung mit SaaS,&nbsp;IoT Produkten &amp; Karriereambitionen&nbsp; Digitales, innovatives Produkt. Echte Nachfrage. Gestaltungsspielraum &amp; Verantwortung.&nbsp; Interessiert? Dann schick uns deinen Lebenslauf &amp; erfahre in einem kurzen, unverbindlichen Telefonat mehr zu Gehalt, Arbeitgeber &amp; Team.&nbsp; Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "remote"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-leipzig-342757",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-aca026c64da4",
-    "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT |  100 % Remote Deutschland",
-    "company": "ANGEHEUERT GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Du willst Sales mit Impact &amp; eine Mission mit Mehrwert ?&nbsp; Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit.&nbsp; Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software &amp; digitaler Bezahllösung.&nbsp;Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH Raum etabliert. Als Senior New Business Manager (m|w|d) identifizierst du Geschäftspotenziale, gewinnst neue Kunden &amp; steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss .&nbsp; Schranken, Tickets &amp; Parkscheiben waren gestern. Bereit für Parken 2.0? 🚗📲&nbsp; &nbsp; 🌴 DEINE BENEFITS: &nbsp; Flexibles Arbeiten: Hybrides Arbeiten in München oder vollständig remote aus Deutschland&nbsp; Gestaltungsfreiheit: Eigene Vertriebsstrategie, flexible Tagesplanung &amp; Raum für deine Ideen&nbsp; Firmenwagen inklusive Privatnutzung&nbsp; 29 Urlaubstage: Zeit für Reisen, Erholung &amp; alles, was dir wichtig ist&nbsp; EU Workation: Arbeiten, wo andere Urlaub machen&nbsp; Moderner Arbeitsplatz: Hochwertiges Apple Equipment&nbsp; Karriere:&nbsp; Klare Perspektiven &amp; schnelle Entwicklungschancen.&nbsp; Zusatzleistungen: Urban Sports Club, betriebliche Altersvorsorge, Essenszuschuss &amp; Corporate Benefits&nbsp; Sicherer Arbeitsplatz: Etablierte Kundenbasis, stabiles Wachstum &amp; langfristige Perspektive&nbsp; Teamkultur: Regelmäßige Teamevents &amp;&nbsp;Weekly Lunches&nbsp; Nachhaltige Mission: Dein Beitrag für smartere Mobilität &amp; effizient genutzten Parkraum&nbsp; Attraktive Vergütung: Fixgehalt ab 60.000&nbsp;Euro brutto&nbsp; Ungedeckelte Provision bis auf Höhe deines Fixgehalts&nbsp;&amp; darüber hinaus.&nbsp; &nbsp; 🧩 DEINE AUFGABEN: &nbsp; &nbsp; Als Senior Sales Executive gewinnst du neue B2B Kunden &amp; steuerst den Sales Cycle vom Erstkontakt bis zum Abschluss . Zu deiner Zielgruppe zählen z.B. Einzelhandel, Kliniken, Kommunen &amp; Tourismusbetriebe.&nbsp; Das bedeutet konkret:&nbsp; Marktentwicklung: Ausbau der Markenbekanntheit &amp; Skalierung der SaaS Lösung in Deutschland&nbsp; Full Cycle Sales: Begleitung von Geschäftskunden von der ersten Beratung bis Vertragsabschluss&nbsp; Consultative Selling: Aufbau nachhaltiger Kundenbeziehungen &amp; Beratung zu Mobilität, Planung, Verträgen, Ausschreibungen und Partnerschaften&nbsp; Kundenkontakt: Durchführung von Video Calls, Vor Ort Terminen, Präsentationen &amp; Veranstaltungen&nbsp; Außendienst: Rund 50 % deutschlandweite Reisetätigkeit mit selbst planbaren Kundenterminen &amp; gelegentlichen Übernachtungen&nbsp; Mentoring &amp; Teamwork: Unterstützung juniorer Account Executives sowie enge Zusammenarbeit mit Sales, Projektmanagement, CRM &amp; Tech&nbsp; Vertrieb: mind. 5 Jahre Erfahrung im aktiven B2B Vertrieb (starke Midlevel Profile&nbsp;akzeptiert mit weniger Erfahrung)&nbsp; Sprachen: Sehr gute Deutsch-&nbsp;&amp; gute Englischkenntnisse&nbsp; Hunter &amp; Closing: Nachweisbare Erfolge in der aktiven Neukundengewinnung, beim Aufbau neuer Geschäftsfelder &amp; im erfolgreichen Abschluss komplexer Deals&nbsp; Verkaufsstil: Beratende, analytische &amp; souveräne Kommunikation statt klassischem Hard Selling&nbsp; IT Affinität: Begeisterung für digitale Produkte &amp; erklärungsbedürftige Lösungen&nbsp; Reisebereitschaft: Lust auf Kundentermine DE-weit&nbsp;(ca. 50% Reisetätigkeit)&nbsp; Nice to have: Erfahrung mit SaaS,&nbsp;IoT Produkten &amp; Karriereambitionen&nbsp; Digitales, innovatives Produkt. Echte Nachfrage. Gestaltungsspielraum &amp; Verantwortung.&nbsp; Interessiert? Dann schick uns deinen Lebenslauf &amp; erfahre in einem kurzen, unverbindlichen Telefonat mehr zu Gehalt, Arbeitgeber &amp; Team.&nbsp; Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "remote"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-dusseldorf-279780",
     "date_posted": null
   }
 ]
