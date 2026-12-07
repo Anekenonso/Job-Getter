@@ -1,5 +1,175 @@
 [
   {
+    "id": "jobicy-10c76abc70f4",
+    "title": "Solutions Architect",
+    "company": "SolarWinds",
+    "location": "Belgium",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "At SolarWinds, we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions. The ideal candidate thrives in an innovative, fast-paced environment and is collaborative, accountable,&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167782-solutions-architect-6",
+    "date_posted": "2026-12-06"
+  },
+  {
+    "id": "jobicy-934690c20803",
+    "title": "Site Reliability Engineer (Forward Deployed)",
+    "company": "Teleport",
+    "location": "UK,  USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Teleport Don't wait for the future of infrastructure. Be part of it. Teleport is the AI Infrastructure Identity Company. We're solving one of the hardest problems in security: giving every human, machine, workload, and AI agent a cryptographically secured identity, improving engineering velocity while maintaining security. We make trusted computing simple. This gives you&hellip;",
+    "required_skills": [
+      "devops & infrastructure"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167781-site-reliability-engineer-forward-deployed",
+    "date_posted": "2026-12-06"
+  },
+  {
+    "id": "jobicy-7c8714b2e2c0",
+    "title": "Senior Account Manager -Federal Government Sales Australia",
+    "company": "SolarWinds",
+    "location": "Australia",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "At SolarWinds, we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions. The ideal candidate thrives in an innovative, fast-paced environment and is collaborative, accountable,&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167780-senior-account-manager-federal-government-sales-australia",
+    "date_posted": "2026-12-06"
+  },
+  {
+    "id": "jobicy-2ed989374b76",
+    "title": "Technical Support Engineer (L1/Frontline Support), APAC",
+    "company": "Databento",
+    "location": "China,  Hong Kong,  Japan,  Malaysia,  Singapore,  South Korea",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "The financial industry is growing at a record pace, but our data providers are still stuck in the past — with cumbersome onboarding processes, complicated APIs, slow infrastructure, and expensive licensing costs. Databento is the market data platform for modern finance. The company provides real-time and historical data across futures, options, and equities through a&hellip;",
+    "required_skills": [
+      "technical support"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167779-technical-support-engineer-l1-frontline-support-apac",
+    "date_posted": "2026-12-06"
+  },
+  {
+    "id": "jobicy-1cd00e0d444e",
+    "title": "Senior Manager, Value Creation (Europe)",
+    "company": "Valdera",
+    "location": "Europe",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Valdera Every physical product you touch starts with raw materials &amp; chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop you’re looking at right now, and even the concrete sidewalk under your feet. That’s a $6T industry. Most of it still runs on spreadsheets, phone&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167778-senior-manager-value-creation-europe",
+    "date_posted": "2026-12-06"
+  },
+  {
+    "id": "jobicy-3607daafaaa3",
+    "title": "Senior Backend Engineer",
+    "company": "Teleport",
+    "location": "UK,  USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Teleport Don't wait for the future of infrastructure. Be part of it. Teleport is the AI Infrastructure Identity Company. We're solving one of the hardest problems in security: giving every human, machine, workload, and AI agent a cryptographically secured identity, improving engineering velocity while maintaining security. We make trusted computing simple. This gives you&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167777-senior-backend-engineer-20",
+    "date_posted": "2026-12-06"
+  },
+  {
+    "id": "jobicy-808519bd92ed",
+    "title": "Federal Government Sales Account Manager -Canberra",
+    "company": "SolarWinds",
+    "location": "Australia",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "At SolarWinds, we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions. The ideal candidate thrives in an innovative, fast-paced environment and is collaborative, accountable,&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167776-federal-government-sales-account-manager-canberra",
+    "date_posted": "2026-12-06"
+  },
+  {
+    "id": "jobicy-6e170c876b61",
+    "title": "Financial Data Sales Associate, APAC",
+    "company": "Databento",
+    "location": "China,  Hong Kong,  Japan,  Malaysia,  Singapore,  South Korea",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "The financial industry is growing at a record pace, but our data providers are still stuck in the past — with cumbersome onboarding processes, complicated APIs, slow infrastructure, and expensive licensing costs. Databento is the market data platform for modern finance. The company provides real-time and historical data across futures, options, and equities through a&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167775-financial-data-sales-associate-apac",
+    "date_posted": "2026-12-06"
+  },
+  {
+    "id": "jobicy-166cd5fe4e7d",
+    "title": "Partner Executive",
+    "company": "Rithum",
+    "location": "UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Rithum™ is the world’s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimise operations across channels, scale product offerings and enhance margins. Today, more than 40,000 companies trust Rithum to grow their&hellip;",
+    "required_skills": [
+      "business development"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167774-partner-executive",
+    "date_posted": "2026-12-06"
+  },
+  {
+    "id": "jobicy-54cc9f5068dc",
+    "title": "Customer Success Manager (Europe)",
+    "company": "Valdera",
+    "location": "Europe",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Valdera Every physical product you touch starts with raw materials &amp; chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop you’re looking at right now, and even the concrete sidewalk under your feet. That’s a $6T industry. Most of it still runs on spreadsheets, phone&hellip;",
+    "required_skills": [
+      "customer support & success"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167773-customer-success-manager-europe-2",
+    "date_posted": "2026-12-06"
+  },
+  {
     "id": "jobicy-60d016e93af6",
     "title": "System Engineer (Compute Node)",
     "company": "Nebius",
@@ -680,176 +850,6 @@
     "date_posted": "2026-12-06"
   },
   {
-    "id": "jobicy-a4f761979e87",
-    "title": "AI/ML Engineer",
-    "company": "Melotech",
-    "location": "Germany,  UK,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than $16M from Drive Capital and Europe’s leading&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167718-ai-ml-engineer",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-259270457329",
-    "title": "Channel Account Manager, MSP - Mexico",
-    "company": "JumpCloud",
-    "location": "Mexico",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About JumpCloud® JumpCloud® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure IT that scales from human users to autonomous AI agents. We help organizations around the&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167717-channel-account-manager-msp-mexico",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-bc5d30d5d84d",
-    "title": "Senior Security Engineer",
-    "company": "SEON",
-    "location": "Hungary,  UK",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "SEON is the command center for fraud prevention and AML compliance, helping thousands of companies worldwide stop fraud, reduce risk and protect revenue. Powered by 900+ real-time, first-party data signals, SEON enriches customer profiles, flags suspicious behavior and streamlines compliance workflows - all from one place. SEON provides richer data, more flexible and transparent analysis,&hellip;",
-    "required_skills": [
-      "cybersecurity"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167716-senior-security-engineer-7",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-e572f420a622",
-    "title": "Product Owner",
-    "company": "Univeris",
-    "location": "Mexico",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Location Requirement: Mexico This position is based in Mexico and is intended for candidates currently residing in Mexico or the surrounding metropolitan area. Please note: This role requires professional fluency in both English and Spanish (written and spoken), as you will regularly collaborate with Spanish-speaking clients and colleagues across Latin America. The Company Univeris, headquartered&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167715-product-owner-5",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-742146fa3f55",
-    "title": "AI Product Engineer",
-    "company": "Finary",
-    "location": "Europe",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "What is Finary?Money is broken: most people’s wealth sits in products they did not choose, with fees they cannot see. We are putting a private banker in everyone’s pocket, with the same quality of advice for a €10K saver and a €10M client. Mounir launched Finary in 2021, and more than 1M people now track&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167714-ai-product-engineer-2",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-aef1ad94bfac",
-    "title": "Forward Deployed Engineer",
-    "company": "Databricks",
-    "location": "Brazil",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "CSQ128R152 About the Team The Forward Deployed Engineering (FDE) team is a highly specialized, customer-facing software engineering team at Databricks. We work with Databricks most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. This team is the right fit for you if you love working side-by-side with customers, collaborating with teammates,&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167713-forward-deployed-engineer-17",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-c463579ce467",
-    "title": "Entrepreneur in Residence (Intern)",
-    "company": "Melotech",
-    "location": "Germany,  UK,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than $16M from Drive Capital and Europe’s leading&hellip;",
-    "required_skills": [
-      "business development"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167712-entrepreneur-in-residence-intern",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-59cddc484944",
-    "title": "AR & Collections Associate - Mexico (Temporary role)",
-    "company": "JumpCloud",
-    "location": "Mexico",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About JumpCloud® JumpCloud® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure IT that scales from human users to autonomous AI agents. We help organizations around the&hellip;",
-    "required_skills": [
-      "finance & accounting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167711-ar-collections-associate-mexico-temporary-role",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-ed2b334b5347",
-    "title": "3D Design & Implementation Specialist, CLO",
-    "company": "CLO Virtual Fashion",
-    "location": "Vietnam",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "CLO Virtual Fashion is the creator of CLO and Marvelous Designer, the top 3D garment design programs used in fashion, film, and game development. With over two decades of research and development in accurate garment simulation, CLO Virtual Fashion's mission is to empower users at every step of the garment journey, from concept to design,&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167710-3d-design-implementation-specialist-clo",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-12bfaef1c45a",
-    "title": "Senior AI & ML Engineer - AML Search Quality",
-    "company": "SEON",
-    "location": "Europe",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "SEON is the command center for fraud prevention and AML compliance, helping thousands of companies worldwide stop fraud, reduce risk and protect revenue. Powered by 900+ real-time, first-party data signals, SEON enriches customer profiles, flags suspicious behavior and streamlines compliance workflows - all from one place. SEON provides richer data, more flexible and transparent analysis,&hellip;",
-    "required_skills": [
-      "data science & analytics"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167709-senior-ai-ml-engineer-aml-search-quality",
-    "date_posted": "2026-12-06"
-  },
-  {
     "id": "remotive-de9333f9dcab",
     "title": "Freelance Writer",
     "company": "IAPWE",
@@ -1299,127 +1299,30 @@
     "date_posted": "2026-11-07"
   },
   {
-    "id": "arbeitnow-37dc0f334a6a",
-    "title": "Marketing- & Kommunikations-Manager:in (d/w/m)",
-    "company": "Project Bay Workation Hotel UG (haftungsbeschränkt)",
-    "location": "Berlin",
+    "id": "arbeitnow-387e99eedc5d",
+    "title": "Werkstudent im Collections (m/w/d)",
+    "company": "Auxmoney Gmbh",
+    "location": "Düsseldorf",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Project Bay ist der erste CoWorking-Living Space mit direktem Meerzugang und neuer Hotspot für Innovation im Norden. Die Themen „Digitalisierung, Künstliche Intelligenz und neue Mobilitätslösungen“ werden hierbei mit regionaler Community, Work-Life-Balance und Natur pur verbunden. Wir bieten unseren Kunden Büro- und CoWorking-Flächen, Break-Out-Optionen sowie Fortbildungen, Freizeitangebote und Übernachtungen direkt am Meer auf Rügen. Des Weiteren verfügen wir über einen Accelerator \"Founders Bay\", um junge Startups mit Fokus auf Nachhaltigkeit zu unterstützen. Ab sofort sind wir auch im Aufbau des ersten MakerSpaces auf der Insel Rügen. Neben digitalen Lösungen ist es notwendig auch einen Ort für Hardware-Lösungen zu schaffen. Mit den Synergien unseres neuen Accelerators für nachhaltige Startups und den Kooperationen zu den Hochschulen, Kammern usw., möchten wir mit dem MakerSpace einen Ort für Handwerk, Selbstständige, Kreative und Startups schaffen. Neben diesen Themen beschäftigen wir uns rundum neue Projekte im Bereich: Expansion mit neuen Spaces, IT Lösungen, CarSharing, Tinyhäuser und noch vieles mehr. Aufgaben Fokusthema: Marketing - Du wirst gemeinsam mit uns den Bereich Marketing für B2B-Kunden sowie B2C-Strategien entwickeln mit Fokus auf Google- & Meta-Ads. Durch gezielte Analysen entwickelst du relevanten Content für unsere Zielgruppe und erstellst und steuerst du Kampagnen für unsere Facebook Ads, Google Ads, Instagram Ads, TikTok Ads sowie unseren eigenen Social-Media-Plattformen Du schreibst eigenständig SEO-optimierte Artikel für unsere Website, um unsere Community auf dem neuesten Stand zu halten Du gestaltest selbst einfache Bilder & Videos für unsere Kampagnen, Website sowie die Social-Media-Kanäle und arbeitest mit unserem Marketingverantwortlichen an der Umsetzung von aufwendigeren Bildern Du erstellst Entscheidungsvorlagen sowie Präsentationen und Grafiken inkl. Analysen. Du erstellst und versendest unseren Newsletter an die Community Du entwickelst und erweiterst unsere Community Du entwickelst unsere Social-Media-Kanäle weiter, indem du Kampagnen konzipierst und koordinierst Du überwachst unsere Social-Media-Kanäle, analysierst KPIs, bereitest (Kampagnen-) Reports auf und entwickelst darauf basierende Handlungsempfehlungen Du entdeckst Trends und Zielgruppen-relevante Themen Du unterstützt bei der Umsetzung von vielen spannenden Marketing-Themen je nach Geschäftslage Du fungierst als Kommunikationsschnittstelle zwischen der Geschäftsleitung und externen Geschäftspartnern sowie Mitarbeitern in deutscher und englischer Sprache. Qualifikation Du hast ein Studium im Bereich Marketing, Kommunikations- oder Medienwissenschaften, Design (oder Vergleichbares) abgeschlossen Erfahrung mit dem Meta-Ad Manager Du hast erste Erfahrungen im Bereich Social Media und Online Marketing gesammelt und kennst die relevanten Plattformen Du hast eine hohe Affinität für Erfolgsanalysen und Optimierungsansätze, denkst strategisch, betriebswirtschaftlich und kreativ Du kannst schnell lernen und mit viel Eigeninitiative agieren, arbeitest gerne in einem dynamischen Umfeld und übernimmst Verantwortung Du sprichst fließend deutsch und englisch und bist sicher im Verfassen von Texten Du bist ein Teamplayer, engagiert, offen und kommunikativ Benefits Du hast die Chance in einem dynamischen Gründerteam zu arbeiten und mit deinen Ideen unsere Marketing-Kampagnen zu bestimmen Flache Hierarchien und kurze Kommunikationswege in einem hoch motivierten und kreativen Team Wir bieten dir abwechslungsreiche und anspruchsvolle Aufgaben mit großer Entfaltungsmöglichkeit Du wirst als vollwertiges Teammitglied aufgenommen und kannst alle deine Ideen/ Vorschläge mit uns besprechen Wir freuen uns auf deine Bewerbung. Find Jobs in Germany on Arbeitnow",
+    "description": "Dein neues Team: Du willst im Studium nicht nur Theorie lernen, sondern echte Praxiserfahrung sammeln? Dann komm in unser Team! Hier übernimmst Du von Anfang an Verantwortung und unterstützt uns in spannenden Aufgaben rund um das Forderungsmanagement, von der Bearbeitung des Posteingangs bis zur Kommunikation mit Kundinnen und Kunden. Du arbeitest eigenständig, bringst Deine Ideen ein und lernst, wie Teamarbeit und Struktur im Unternehmensalltag wirklich funktionieren. Wenn es für beide Seiten passt, stehen Dir bei uns auch nach dem Studium viele Türen offen. Das erwartet Dich: Verantwortung übernehmen: Du unterstützt bei der Bearbeitung des Posteingangs und sorgst für einen reibungslosen Ablauf. Kommunikation mit Kundinnen und Kunden: Du übernimmst einfache E-Mail-Korrespondenz und führst In- und Outbound-Telefonate mit Kreditnehmenden. Datenpflege mit Genauigkeit: Du hilfst bei der Pflege und Aktualisierung von Kundendaten in unseren Systemen. Unterstützung im Tagesgeschäft: Du bearbeitest verschiedene Aufgaben im Bereich Forderungsmanagement und lernst dabei unsere Prozesse Schritt für Schritt kennen. Flexibles Arbeiten: Nach einer erfolgreichen Einarbeitung vor Ort kannst Du einmal pro Woche aus dem Homeoffice arbeiten. Das bringst Du mit: Studium mit Perspektive: Du bist mindestens ein Jahr in einem Studiengang eingeschrieben und bringst Neugier und Lernbereitschaft mit. Nähe zum Standort: Du wohnst in der Nähe von Düsseldorf oder bist bereit, regelmäßig ins Office zu kommen. Kommunikationsstärke: Du verfügst über exzellentes Ausdrucksvermögen und fließende Deutschkenntnisse, sowohl schriftlich als auch mündlich. Eigeninitiative und Engagement: Du arbeitest selbstständig, bist motiviert und übernimmst Verantwortung für Deine Aufgaben. Durchsetzungsvermögen: Du gehst Herausforderungen aktiv an, bleibst lösungsorientiert und überzeugst mit Verhandlungsgeschick. Schnelle Auffassungsgabe: Du kannst Dich zügig in neue Themen und Prozesse einarbeiten und behältst auch bei komplexen Aufgaben den Überblick. Das bringen wir mit: Flexible Arbeitszeiten : Gestalte Deinen Arbeitstag so, dass er optimal zu Deinem Studium passt – wir unterstützen Deine individuellen Bedürfnisse! Möglichkeit zur Arbeit im Homeoffice : Arbeite dort, wo Du Dich am wohlsten fühlst. Ob im Büro oder von zu Hause – Du entscheidest! Flache Hierarchien: Bei uns wird Teamarbeit großgeschrieben! Du hast direkten Kontakt zu Entscheidungsträgern und kannst Deine Ideen einbringen. Vielfältige Gestaltungs- und Entwicklungsmöglichkeiten : Du hast die Chance, Deine eigenen Projekte zu leiten und Deine Fähigkeiten in einem dynamischen Umfeld weiterzuentwickeln. Zahlreiche bereichsübergreifende Events: Knüpfe wertvolle Kontakte und erlebe unser Team bei spannenden Veranstaltungen und Teamevents. Vergünstigte Mitgliedschaft bei Fitness First oder Urban Sports Club : Bleib fit und gesund – wir fördern Dein Wohlbefinden mit attraktiven Fitnessangeboten! Täglich frisches Obst, endlos Kaffee, Tee und Wasser : Genieße eine gesunde Snack- und Getränkebar, die Dir hilft, energisch durch den Tag zu kommen. Rabatte über Corporate Benefits : Profitiere von exklusiven Angeboten und Rabatten auf zahlreiche Produkte und Dienstleistungen – ein zusätzliches Plus für Deinen Geldbeutel! Schließe Dich unserem Team an und bewirb Dich noch heute! Vergiss nicht, uns Dein voraussichtliches Ende des Studiums, Deinen gewünschten Stundenlohn sowie Dein nächstmögliches Startdatum mitzuteilen. Wir freuen uns darauf, Deine Bewerbung zu erhalten! Für uns als Arbeitgeber sind Chancengleichheit und Diversität besonders wichtig. Daher freuen wir uns auf Bewerbungen von Müttern, Vätern, Menschen mit Behinderungen und Menschen aus der LGBTQIA+ Community. Bitte teile uns gerne mit, wenn wir z.B. ein geschlechtsneutrales Pronomen verwenden sollen, Du einen barrierefreien Zugang zu unserem Büro benötigst oder wir mehr Zeit für den Bewerbungsprozess einplanen sollen. Find Jobs in Germany on Arbeitnow",
     "required_skills": [
+      "werkstudent",
+      "student",
+      "nebenjob",
+      "job",
+      "teilzeit",
+      "minijob",
+      "telefonie",
+      "homeoffice",
       "remote",
-      "online marketing"
+      "deutschland",
+      "kundenservice"
     ],
     "requirements": [],
     "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/project-bay-workation-hotel-ug-haftungsbeschrankt/marketing-kommunikations-managerin-berlin-152621",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-b18208274b4d",
-    "title": "Practice Lead Public Sector (m/w/d)",
-    "company": "virtual7 GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Practice Lead Public Sector (m/w/d) verantwortest Du komplexe Beratungsmandate im öffentlichen Sektor von der strategischen Konzeption bis zur erfolgreichen Umsetzung. Dabei verbindest Du Consulting, Delivery und Business Development, entwickelst Kundenbeziehungen nachhaltig weiter und gestaltest zentrale Digitalisierungsvorhaben aktiv mit. Deine Aufgaben Du verantwortest Qualität, Termine, Budget und Ergebnisse anspruchsvoller Beratungs- und Transformationsmandate im öffentlichen Sektor. Du entwickelst fachliche Lösungsansätze und steuerst deren erfolgreiche Umsetzung in komplexen IT- und Digitalisierungsprojekten. Du arbeitest selbst aktiv in Kundenmandaten mit und bringst Deine Beratungsexpertise gezielt ein. Du führst Consultants fachlich, sicherst die Qualität der Ergebnisse und begleitest die Weiterentwicklung der Teams. Du erkennst neue Themen, Folgeaufträge und Geschäftspotenziale aus bestehenden Mandaten heraus. Du präsentierst unser Leistungsportfolio bei Kunden, auf Veranstaltungen und in relevanten Fachgremien. Du steuerst Angebots- und Vergabeprozesse gemeinsam mit dem Bid Management und wirkst bei Bid-/No-Bid-Entscheidungen mit. Du entwickelst Lösungskonzepte, unterstützt Vertragsverhandlungen und begleitest Angebote bis zum erfolgreichen Abschluss. Du verantwortest Forecast, Budgetplanung, Projektwirtschaftlichkeit und Gross Margin Deiner Mandate. Du steuerst Rahmenverträge, Abrufe, Mandatserweiterungen sowie Eskalationen in laufenden Projekten. Du baust strategische Kundenbeziehungen und Partnerschaften nachhaltig aus. DAS IST UNS WICHTIG Mindestens 10 Jahre Berufserfahrung, davon mehrere Jahre in Beratung, Delivery oder Programmsteuerung im öffentlichen Sektor Erfahrung in einer vergleichbaren Rolle, beispielsweise als Director, Principal Consultant, Practice Lead oder Head of Consulting Nachweisbare Verantwortung für Qualität, Budget, Termine und Ergebnisse komplexer Beratungs- oder Transformationsmandate Mehrjährige Erfahrung in der Konzeption und Steuerung komplexer IT- oder Digitalisierungsprojekte Erfahrung in einem Beratungsunternehmen, IT-Dienstleister oder Systemhaus inklusive eigener Beratungstätigkeit Fundierte Kenntnisse aktueller Digitalisierungsthemen wie OZG, Registermodernisierung, NOOTS, Deutschland-Stack, Digitale Souveränität oder Rechenzentrumsmodernisierung Erfahrung mit öffentlichen Vergabeverfahren, Ausschreibungen sowie langen Vertriebs- und Entscheidungszyklen Erfahrung in der fachlichen Führung und Steuerung von Consultants, Projektteams oder externen Dienstleistern Verhandlungssichere Deutschkenntnisse sowie gute Englischkenntnisse Hohe Reisebereitschaft für Kunden- und Projekteinsätze Nice-to-have: Netzwerk in Bundes- und Landesverwaltungen Erfahrung in der Führung größerer Beratungs- oder Delivery-Teams Kenntnisse von Rahmenverträgen, Abrufverfahren und Beschaffungsstrukturen der öffentlichen Hand Erfahrungen im Aufbau neuer Geschäftsfelder oder Strategieberatungsangebote Kenntnisse der Rechenzentrums-, Infrastruktur- oder Cloud-Landschaft der öffentlichen Verwaltung Erfahrung mit agilen und klassischen Projektmanagementmethoden Verantwortung für Umsatz-, Forecast- oder Gross-Margin-Steuerung Veröffentlichungen, Fachvorträge oder aktive Community-Arbeit zu Digitalisierungsthemen im öffentlichen Sektor DEIN NEUER ARBEITSPLATZ Was bei uns zählt? Klar definierte Rollen, echtes Miteinander und ein gemeinsames Ziel. Wir nennen das Responsiveness – transparent, wertschätzend und zielorientiert. Hier bist du am Wandel direkt beteiligt, wenn du möchtest. – Nimm Teil an Projekten, die uns als Unternehmen weiterentwickeln. Flexible Arbeitszeiten und Remote Work? – Sind selbstverständlich. Individuelles Hardware-Budget? – Stell dir deinen Arbeitsplatz so zusammen, wie du dich am wohlsten fühlst. Mental Health? – Dein mentales Wohlbefinden ist uns wichtig. Mit OpenUp unterstützen wir dich und bieten dir jederzeit kostenlosen Zugang zu professioneller psychologischer Unterstützung. Individuelles Weiterbildungsbudget? – Egal ob die nächste Zertifizierung oder ein lang ersehnter Sprachkurs – du entscheidest, worin und wann du dich weiterbildest. Mitarbeiter:innen-PC-Programm? – Lease dir dein nächstes Device zur rein privaten Nutzung einfach über virtual7. JobRad oder Firmenwagen? – Wir helfen dir dabei, so mobil zu sein, wie du es brauchst. Erzähl mir, wer du bist und wann du anfangen kannst. Gerne auch über Julia Tismer Principal Recruiting Specialist +49 151 52330481 Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "core cluster sales",
-      "remote"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-practice-lead-public-sector-karlsruhe-19562",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-96d8c2fe2ab0",
-    "title": "Strategic Account Manager Public Sector (m/w/d)",
-    "company": "virtual7 GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Strategic Account Manager Public Sector (m/w/d) verantwortest Du die strategische Weiterentwicklung unserer Kundenbeziehungen im öffentlichen Sektor. Mit Deinem Netzwerk, Deinem Marktverständnis und Deiner Vertriebsexpertise erschließt Du neue Geschäftspotenziale und treibst die Digitalisierung der öffentlichen Verwaltung aktiv voran. Deine Aufgaben Du baust strategische Beziehungen zu Entscheidungs- und Leitungsebenen im öffentlichen Sektor auf und entwickelst diese nachhaltig weiter. Du verantwortest die Entwicklung und Umsetzung von Account- und Wachstumsstrategien für Deine Kunden. Du identifizierst neue Geschäftspotenziale, Projekte und Ausschreibungen und begleitest diese bis zum erfolgreichen Abschluss. Du steuerst Angebots- und Vergabeprozesse gemeinsam mit internen Fachbereichen und triffst fundierte Bid-/No-Bid-Entscheidungen. Du verhandelst Verträge, entwickelst Angebots- und Preisstrategien und verantwortest die wirtschaftliche Entwicklung Deiner Accounts. Du betreust bestehende Rahmenverträge, steuerst Abrufe und koordinierst Vertragsverlängerungen. Du arbeitest eng mit Delivery-, Projekt- und Partnermanagement zusammen und unterstützt eine erfolgreiche Projektdurchführung. Du verantwortest Pipeline, Forecast, Umsatz und Profitabilität Deiner Accounts und leitest daraus konkrete Maßnahmen ab. Du repräsentierst virtual7 auf Fachveranstaltungen, Messen und Kongressen und baust strategische Partnerschaften aus. Du erkennst frühzeitig Markttrends und Digitalisierungspotenziale und positionierst virtual7 als starken Partner für die digitale Transformation des öffentlichen Sektors. DAS IST UNS WICHTIG Mehr als 10 Jahre Berufserfahrung im Vertrieb, Account Management oder Business Development komplexer IT-Dienstleistungen Belastbares Netzwerk zu Entscheidungs- und Leitungsebenen in Bundesministerien, Bundesbehörden oder vergleichbaren Organisationen des öffentlichen Sektors Nachweisbare Erfolge im Aufbau und der strategischen Weiterentwicklung von Key Accounts Fundierte Erfahrung mit öffentlichen Vergabeverfahren, Ausschreibungen und langfristigen Vertriebszyklen Erfahrung in einem IT-Beratungsunternehmen, Systemhaus oder Technologie-Dienstleister Verständnis aktueller Digitalisierungsthemen im Public Sector, beispielsweise OZG, Registermodernisierung, Deutschland-Stack, Digitale Souveränität oder Rechenzentrumsmodernisierung Erfahrung in der Verantwortung von Pipeline, Forecast, Umsatz und Profitabilität Verhandlungssichere Deutschkenntnisse sowie gute Englischkenntnisse Hohe Eigeninitiative, unternehmerisches Denken und deutschlandweite Reisebereitschaft Nice-to-have: Netzwerk in Bundes- und Landesverwaltungen Erfahrung beim Aufbau neuer Accounts und Geschäftsfelder Kenntnisse von Rahmenverträgen und Beschaffungsinstrumenten der öffentlichen Hand Erfahrung im Management von Partnern, Subunternehmern und komplexen Lieferstrukturen Kenntnisse der Haushalts- und Beschaffungsplanung im öffentlichen Sektor Erfahrung in den Bereichen Rechenzentrum, Cloud, Infrastruktur oder Plattformbetrieb Erfahrung in der fachlichen Führung oder Steuerung interdisziplinärer Teams Gute Marktkenntnisse im Umfeld der Verwaltungsdigitalisierung und öffentlicher IT-Großprojekte DEIN NEUER ARBEITSPLATZ Was bei uns zählt? Klar definierte Rollen, echtes Miteinander und ein gemeinsames Ziel. Wir nennen das Responsiveness – transparent, wertschätzend und zielorientiert. Hier bist du am Wandel direkt beteiligt, wenn du möchtest. – Nimm Teil an Projekten, die uns als Unternehmen weiterentwickeln. Flexible Arbeitszeiten und Remote Work? – Sind selbstverständlich. Individuelles Hardware-Budget? – Stell dir deinen Arbeitsplatz so zusammen, wie du dich am wohlsten fühlst. Mental Health? – Dein mentales Wohlbefinden ist uns wichtig. Mit OpenUp unterstützen wir dich und bieten dir jederzeit kostenlosen Zugang zu professioneller psychologischer Unterstützung. Individuelles Weiterbildungsbudget? – Egal ob die nächste Zertifizierung oder ein lang ersehnter Sprachkurs – du entscheidest, worin und wann du dich weiterbildest. Mitarbeiter:innen-PC-Programm? – Lease dir dein nächstes Device zur rein privaten Nutzung einfach über virtual7. JobRad oder Firmenwagen? – Wir helfen dir dabei, so mobil zu sein, wie du es brauchst. Erzähl mir, wer du bist und wann du anfangen kannst. Gerne auch über Julia Tismer Principal Recruiting Specialist +49 151 52330481 Find Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "core cluster sales",
-      "remote"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-98021",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-56cd516e646d",
-    "title": "Freelance Technical Product Owner – Enterprise AI & AWS Cloud (m/w/d) | Remote",
-    "company": "Time to hire",
-    "location": "Berlin",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Projektumfeld Für ein Kundenprojekt innerhalb suchen wir einen erfahrenen Technical Product Owner zur strategischen und operativen Weiterentwicklung einer zentralen KI-Plattform. Im Mittelpunkt des Vorhabens steht die Bereitstellung einer unternehmensweiten Plattform, die Führungskräften, Fachabteilungen und Mitarbeitenden einen effizienten Zugang zu modernen KI-Technologien ermöglicht. Gesucht wird eine Persönlichkeit, die technisches Verständnis mit ausgeprägter Produktmanagementkompetenz verbindet und die Schnittstelle zwischen Business und technischen Umsetzungsteams bildet. Aufgaben und Verantwortlichkeiten Definition einer nachhaltigen Produktstrategie und Roadmap unter Berücksichtigung geschäftlicher Anforderungen, strategischer Unternehmensziele und konkreter Anwenderbedürfnisse Identifikation und Bewertung neuer Use Cases sowie Steuerung des Anforderungsmanagements über verschiedene Geschäftsbereiche, Anwendungen und Schnittstellen hinweg Priorisierung von Features und Entwicklungsmaßnahmen anhand ihres geschäftlichen Mehrwerts Verantwortung für das Product Backlog einschließlich der Formulierung von User Stories und nachvollziehbaren Abnahmekriterien Koordination der agilen Produktentwicklung sowie Planung von Sprints und Releases Enge Abstimmung mit Management, Business Stakeholdern, UX/UI, Entwicklungsteams sowie den Verantwortlichen für Governance und IT-Betrieb Zielgruppengerechte Kommunikation der Produktstrategie und des Entwicklungsfortschritts Monitoring und transparente Darstellung von Nutzungsentwicklung, Business Value und potenziellen Risiken Fachliches Anforderungsprofil Fundierte Berufserfahrung im Product Management oder in der Rolle eines Technical Product Owners Praktische Erfahrung mit KI-Plattformen aus produktstrategischer und funktionaler Perspektive Verständnis moderner KI-Architekturen und Plattformkomponenten, insbesondere RAG, Retrieval, KI-Agenten, Integrationen, Guardrails und Governance Erfahrung in der produktorientierten Entwicklung von Plattformen und Anwendungen, vorzugsweise im KI- oder Datenumfeld Fähigkeit, Produktideen und Anforderungen beispielsweise anhand von Mockups verständlich zu visualisieren Ausgeprägtes Verständnis für Nutzerbedürfnisse, Produktakzeptanz und messbaren geschäftlichen Nutzen Eigenständige, ergebnisorientierte Arbeitsweise sowie Entscheidungsfähigkeit bei komplexen und noch nicht vollständig definierten Anforderungen Erfahrung mit komplexen Enterprise-Strukturen oder regulatorisch geprägten Branchen Kenntnisse im Bereich Solution Architecture sind von Vorteil Eine eigenständige technische Implementierung der KI-Plattformkomponenten ist nicht Bestandteil der Rolle. Technologische Anforderungen Zwingend erforderliche Kenntnisse: Amazon Bedrock Amazon SageMaker Python Wünschenswerte Zusatzkenntnisse: AWS Cloud Services, insbesondere Lambda, S3 und ECS TypeScript Microsoft 365 im Enterprise-Umfeld Sprachkenntnisse Deutsch: verhandlungssicher Englisch: verhandlungssicher Rahmenbedingungen Einsatzmodell: Remote / Homeoffice Beauftragungsart: Externe Projektunterstützung Start: ab Januar/Februar 2037 Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "remote",
-      "product management"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/time-to-hire/freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-dd119abea084",
-    "title": "Senior Strategic Finance Manager",
-    "company": "Duck Duck Go",
-    "location": "Remote",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use our browser on Mac , Windows , iOS , and Android , our search engine , and the DuckDuckGo subscription . We also offer private, useful, and optional AI, including Duck.ai , which lets you chat privately with ChatGPT, Claude, and other AIs, all in one place. Our culture of trust, inclusivity, and empowered project management underpins everything we do, where each team member takes full ownership of their projects, from scoping and execution to postmortem. If you're seeking end-to-end ownership of your work, you've come to the right place! Your Team and Role We're looking for a Senior Manager Strategic Finance to help lead DuckDuckGo's FP&amp;A processes and strategic finance initiatives. You'll partner with cross-functional leadership on key decisions and evaluate the scale and profitability of new products, M&amp;A and other strategic investments. You'll build financial models for scenarios such as product expansion, search monetization, marketing ROI, and potential acquisitions. You'll review and summarize financial results and play a key role in quarterly forecasts (P&amp;L, Balance Sheet, Cash Flow) and annual and long-term planning. You'll also own recurring deliverables, including forecast variance, user metrics, P&amp;L and headcount analyses. You'll help scale the team's processes, using AI tools like Claude and BI tools like Tableau and Grafana to make workflows more efficient. We're a collaborative, transparent, self-motivated team. If our core values (build trust, question assumptions, and validate direction) resonate with you, you'll fit right in! About You 8+ years in strategic finance (FP&amp;A, corporate development, investment banking, or consulting). Advanced Excel and financial modeling, including three-statement forecasts. Track record of owning complex, ambiguous analysis end to end and tying it to clear metrics. Experience building working relationships with business partners and collaborating toward company objectives. An instinct for automating recurring analysis, including with AI tools. Clear, concise writing for senior leadership in a remote, async environment. Dashboard experience: Tableau, Grafana, and Sage Intacct are a plus. Sales finance, GTM, corporate finance, or M&amp;A a plus. U.S. GAAP accounting and reporting knowledge. North America based. Ad-based/subscription, technology, or public company experience a plus. Compensation Compensation is transparent across the organization, and all team members within the same professional level and global region receive the same compensation, plus stock options: United States: $190,500 to $214,767 USD Canada: CA$253,500 to $284,417 CAD Eligibility for company-sponsored health benefits is limited to team members based in the United States. This program does not extend to team members located in other countries, such as Canada or the UK. Our Team Member Support Guide explains how we prioritize your wellbeing including paid parental leave, office setup, and co-working allowances. Hiring Process Hiring works best when it's a two-way street. Learn how we help you get to know DuckDuckGo, envision your future role here, and find out more about how we hire . Diversity, Equity and Inclusion DuckDuckGo provides equal work opportunities to all team members and applicants , and it prohibits discrimination and harassment of any type on the basis of race, color, ethnicity, caste, religion, age, sex (including pregnancy), national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by our policies or federal, state, or local laws. We want to ensure that our hiring process is accessible. If you need reasonable accommodation for any part of the application process because of a medical condition or disability, please send an email to Please note that: You’ll be required to attend meetings on camera via video conferencing Expect to travel at least two times a year: once for our all-hands meetup and again for a team retreat (each around 4-5 days). While extenuating circumstances may impact attendance, everyone is strongly encouraged to attend. While we offer a flexible work arrangement with no core hours, expect an average full-time commitment of 40 hours per week. A successful candidate must pass a background check as a condition of joining the team. By applying for this role, you confirm that all information submitted is accurate and complete. You further acknowledge that providing false or fraudulent information during the application process is cause for denial of an offer, revocation of any existing offer, or other adverse action, up to and including termination after the start of your commencement of work. Disclosure Statement: Use of AI in Hiring Process As part of our commitment to enhancing our recruitment process, we utilize artificial intelligence (AI) technology to assist in reviewing and summarizing job applications and test projects, including those tools integrated into our recruitment vendor platforms. We use AI to flag potentially fraudulent applications, analyze and summarize applicants’ experience, interviews, and project performance, and help streamline our selection process. Key Principles: Data Privacy: All information provided in your application will be handled in accordance with our Recruiting Privacy Policy . We ensure that your personal information is protected and used solely for recruitment purposes. Human Oversight and Accountability: The AI technology is designed to support our hiring team by providing insights and summaries of applications and evaluations of test projects against scoring rubrics. All final evaluations and hiring decisions, however, will be made by our hiring team, who will consider the AI's input alongside other factors. Transparency: We believe in transparency regarding our hiring practices. If you have any questions about how AI is used in our recruitment process, please feel free to reach out to us. By submitting your application, you acknowledge and consent to the use of AI technology in our review process. If you would like to request an alternative selection process, please contact us at Compensation: $190,500 – $214,767 • Offers Equity • Multiple Ranges United States • Annual Compensation $190,500 – $214,767 • Offers Equity Canada • Annual Compensation CA$253,500 – CA$284,417 • Offers Equity Find Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "finance"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-strategic-finance-manager-25778",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-1c08eeed9c26",
-    "title": "Arabic speaking Project Manager, Production",
-    "company": "LILT (Production)",
-    "location": "Remote",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "RESPONSIBILITIES : Orchestrate complex workflows including translation, QA, DTP, multimedia, and linguistic sign-off for LILT’s largest enterprise customers. Engage directly with customers to clarify project requirements, ensure all assets are received, and provide accurate status updates and confirm delivery in line with pre-defined SLAs Coordinate seamlessly with internal engineering and linguistic teams to resolve bottlenecks fast. Own internal and external communication within pre-defined SLAs Identify risks, potential issues, plan to and mitigate them, and escalate to the Program Leader as appropriate Define and delegate admin work to PCs Control budgets effectively Effectively balance and manage priorities across a variety of task types and customers Establishes deadlines /ensures deadlines are feasible and completes tasks by said deadlines Mitigates risk and escalates issues or problems in an effective manner, along with proposed solutions Asks pertinent questions to ensure full comprehension of the task in hand Strictly follows Production SOPs and best practices. Ensure projects are managed and delivered in line with Production KPIs (Margin, Quality, On Time Delivery) Meticulous attention to detail and the ability to juggle multiple high-priority deadlines. Implement new features, efficiencies and initiatives in line with Department and Company goals. DUTIES : Manage the end to end project management workflow (including Translation, QA, DTP, Linguistic Sign Off, E-Learning, Multimedia) Ensure all projects are delivered on time as per customer SLA Manage quality at the project level, ensuring linguists adhere to Customer linguistic assets and QA rules Responds quickly and efficiently to internal and external stakeholders Ensure all system admin, including data entry, is accurate Process invoicing and payments Perform file analysis Monitor linguistic assets (TM, Style Guides, reference material) Demonstrates a deep understanding of all production workflows and processes related to Enterprise accounts Utilize systems and tools released by Production Train supporting resources on key production processes and methodology Develop and maintain process documentation related to their Customer Consistently follow correct protocols for tasks and accounts. Escalate quality complaints and feedback received from Customer stakeholders Raise Customer Support tickets as required Perform Linguist Sourcing in our existing vendor database and enters sourcing requests when new vendors are needed Completes ongoing risk assessment and mitigation for all production areas. Manage linguist communication for all projects PREFERRED EDUCATION : Bachelor’s or Master’s degree in Languages, Translation, Linguistics REQUIRED EXPERIENCE : 2-5+ years of professional experience in managing large-scale complex production for Technology customers Arabic speaker Proven customer-facing experience Excellent internal communication skills, including fast responsiveness and quick resolution Solid organizational skills including meticulous attention to detail and multitasking skills Able to meet deadlines and work under pressure AI is changing how the world communicates — and LILT is leading that transformation. LILT's mission is to make the world's information available to everyone, no matter the language they speak. Join our global community who thrive on innovation and excellence. Our collective knowledge, uniqueness, and skills deliver multilingual AI and human-verified services to Enterprises, Governments, and AI Developers around the world. Earn money. Have fun. Advance human knowledge. Work on diverse projects from anywhere, any time you want. Get paid quickly and fairly, and build your professional network in a supportive community—all through a streamlined application process tailored to your expertise. Information collected and processed as part of your application process, including any job applications you choose to submit, is subject to LILT's Privacy Policy at https://lilt.com/legal/privacy . At LILT, we are committed to a fair, inclusive, and transparent hiring process. As part of our recruitment efforts, we may use artificial intelligence (AI) and automated tools to assist in the evaluation of applications, including résumé screening, assessment scoring, and interview analysis. These tools are designed to support human decision-making and help us identify qualified candidates efficiently and objectively. All final hiring decisions are made by people. If you have any concerns, require accommodations, or would like to opt-out of the use of AI in our hiring process, please let us know at ----- style=\"min-height:1.5em\"> LILT is an equal opportunity employer. We extend equal opportunity to all individuals without regard to an individual’s race, religion, color, national origin, ancestry, sex, sexual orientation, gender identity, age, physical or mental disability, medical condition, genetic characteristics, veteran or marital status, pregnancy, or any other classification protected by applicable local, state or federal laws. We are committed to the principles of fair employment and the elimination of all discriminatory practices. Compensation: $15 – $18 per hour • Hourly $15 – $18 per hour Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "production"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-arabic-speaking-project-manager-production-378481",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-7bc94e118717",
-    "title": "SEO Manager (m/f/d)",
-    "company": "We Love X GmbH",
-    "location": "Berlin",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Über die Rolle Wir suchen einen SEO Manager, der unser Affiliate-Portfolio operativ vorantreibt und gezielt weiterentwickelt. Du arbeitest direkt mit einigen der größten Publishern der Welt zusammen, und deine Arbeit wird sich schnell in den Zahlen zeigen. Dein Aufgabenbereich umfasst zwei zentrale Bereiche: Du steigerst den Umsatz bestehender Affiliate-Websites und unterstützt gleichzeitig dabei, neue Websites von der ersten Idee bis zum Go-live aufzubauen. Von Keyword-Clustering und Content-Strukturen über die Koordination verschiedener Stakeholder bis hin zur Umsetzung bist du eng in den gesamten Prozess eingebunden. Jedes Google-Update, jeder neue Markt und jedes Gespräch mit einem Publisher bietet dir die Möglichkeit, direkt Einfluss zu nehmen. Bei WLX ist SEO keine reine Support-Funktion, sondern ein entscheidender Wachstumstreiber. Wir haben die Ressourcen, das Management-Backing und das praktische SEO-Know-how, um Dinge wirklich umzusetzen. Und anders als in einer Agentur gehören die Projekte, an denen du arbeitest, uns: eigene Websites und Projekte, die wir in enger Zusammenarbeit mit den größten Publishern der Welt betreiben. Das bedeutet echte Verantwortung, messbaren Impact und keine Kundenbriefings. Das wirst Du tun Umsatzwachstum auf bestehenden Affiliate-Websites vorantreiben: Du entwickelst und implementierst langfristige SEO-Strategien und übernimmst die Verantwortung für On-Page- und Off-Page-Maßnahmen, die einen messbaren Unterschied machen. Rankings auf wichtigen Money Pages verbessern und sichern: Du führst Content-Audits durch, arbeitest mit Intent Mapping und optimierst CTR sowie die Sichtbarkeit in SERP Features auf unseren wertvollsten Seiten. Backlink-Kampagnen steuern: Du entwickelst und setzt Linkbuilding-Strategien für mehrere Affiliate-Websites um und arbeitest dabei mit Agenturen, Foren und Outreach-Partnern zusammen, um die Domain Authority nachhaltig zu stärken. Neue Affiliate-Websites live bringen: Du verantwortest Keyword-Clustering, Topic Mapping und Content-Strukturen auf Basis von Markt- und Wettbewerbsanalysen und koordinierst die relevanten Stakeholder, um neue Websites von Grund auf aufzubauen und live zu bringen. Schnell auf Veränderungen reagieren: Du analysierst die Auswirkungen von Google-Algorithmus-Updates, findest heraus, was passiert ist und warum, und entwickelst einen klaren Plan zur Wiederherstellung des Traffics, ohne dich in der ganzen SEO-Geräuschkulisse zu verlieren. Das bringst Du mit Umfangreiche SEO-Erfahrung mit ausgeprägter Hands-on-Expertise in den Bereichen On-Page und Off-Page SEO sowie nachweisbaren Erfolgen beim Aufbau von organischem Wachstum in größerem Umfang. Fließende Deutsch- und Englischkenntnisse und die Sicherheit, mit Stakeholdern in beiden Sprachen zu arbeiten. Ausgeprägtes analytisches Denken und starke Priorisierungsfähigkeiten. Du weißt, welche Maßnahmen wirklich etwas bewegen, und kannst deine Entscheidungen mit Daten untermauern. Eine proaktive und eigenständige Arbeitsweise. Du übernimmst Verantwortung für deinen Bereich und wartest nicht darauf, dass dir jemand sagt, was als Nächstes zu tun ist. Du fühlst dich in einem dynamischen, flachen und unternehmerisch geprägten Startup-Umfeld wohl. Erfahrung im iGaming- oder Affiliate-Marketing-Umfeld ist ein Plus. Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "remote",
-      "online marketing"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/we-love-x-gmbh/seo-manager-berlin-171244",
+    "url": "https://www.arbeitnow.com/jobs/companies/auxmoney-gmbh/remote-werkstudent-im-collections-dusseldorf-411999",
     "date_posted": null
   }
 ]
