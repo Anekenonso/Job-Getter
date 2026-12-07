@@ -1,853 +1,871 @@
 [
   {
-    "id": "jobicy-10c76abc70f4",
-    "title": "Solutions Architect",
-    "company": "SolarWinds",
-    "location": "Belgium",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At SolarWinds, we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions. The ideal candidate thrives in an innovative, fast-paced environment and is collaborative, accountable,&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167782-solutions-architect-6",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-934690c20803",
-    "title": "Site Reliability Engineer (Forward Deployed)",
-    "company": "Teleport",
-    "location": "UK,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Teleport Don't wait for the future of infrastructure. Be part of it. Teleport is the AI Infrastructure Identity Company. We're solving one of the hardest problems in security: giving every human, machine, workload, and AI agent a cryptographically secured identity, improving engineering velocity while maintaining security. We make trusted computing simple. This gives you&hellip;",
-    "required_skills": [
-      "devops & infrastructure"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167781-site-reliability-engineer-forward-deployed",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-7c8714b2e2c0",
-    "title": "Senior Account Manager -Federal Government Sales Australia",
-    "company": "SolarWinds",
-    "location": "Australia",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At SolarWinds, we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions. The ideal candidate thrives in an innovative, fast-paced environment and is collaborative, accountable,&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167780-senior-account-manager-federal-government-sales-australia",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-2ed989374b76",
-    "title": "Technical Support Engineer (L1/Frontline Support), APAC",
-    "company": "Databento",
-    "location": "China,  Hong Kong,  Japan,  Malaysia,  Singapore,  South Korea",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "The financial industry is growing at a record pace, but our data providers are still stuck in the past — with cumbersome onboarding processes, complicated APIs, slow infrastructure, and expensive licensing costs. Databento is the market data platform for modern finance. The company provides real-time and historical data across futures, options, and equities through a&hellip;",
-    "required_skills": [
-      "technical support"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167779-technical-support-engineer-l1-frontline-support-apac",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-1cd00e0d444e",
-    "title": "Senior Manager, Value Creation (Europe)",
-    "company": "Valdera",
-    "location": "Europe",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Valdera Every physical product you touch starts with raw materials &amp; chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop you’re looking at right now, and even the concrete sidewalk under your feet. That’s a $6T industry. Most of it still runs on spreadsheets, phone&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167778-senior-manager-value-creation-europe",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-3607daafaaa3",
-    "title": "Senior Backend Engineer",
-    "company": "Teleport",
-    "location": "UK,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Teleport Don't wait for the future of infrastructure. Be part of it. Teleport is the AI Infrastructure Identity Company. We're solving one of the hardest problems in security: giving every human, machine, workload, and AI agent a cryptographically secured identity, improving engineering velocity while maintaining security. We make trusted computing simple. This gives you&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167777-senior-backend-engineer-20",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-808519bd92ed",
-    "title": "Federal Government Sales Account Manager -Canberra",
-    "company": "SolarWinds",
-    "location": "Australia",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At SolarWinds, we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions. The ideal candidate thrives in an innovative, fast-paced environment and is collaborative, accountable,&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167776-federal-government-sales-account-manager-canberra",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-6e170c876b61",
-    "title": "Financial Data Sales Associate, APAC",
-    "company": "Databento",
-    "location": "China,  Hong Kong,  Japan,  Malaysia,  Singapore,  South Korea",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "The financial industry is growing at a record pace, but our data providers are still stuck in the past — with cumbersome onboarding processes, complicated APIs, slow infrastructure, and expensive licensing costs. Databento is the market data platform for modern finance. The company provides real-time and historical data across futures, options, and equities through a&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167775-financial-data-sales-associate-apac",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-166cd5fe4e7d",
-    "title": "Partner Executive",
-    "company": "Rithum",
-    "location": "UK",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Rithum™ is the world’s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimise operations across channels, scale product offerings and enhance margins. Today, more than 40,000 companies trust Rithum to grow their&hellip;",
-    "required_skills": [
-      "business development"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167774-partner-executive",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-54cc9f5068dc",
-    "title": "Customer Success Manager (Europe)",
-    "company": "Valdera",
-    "location": "Europe",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Valdera Every physical product you touch starts with raw materials &amp; chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop you’re looking at right now, and even the concrete sidewalk under your feet. That’s a $6T industry. Most of it still runs on spreadsheets, phone&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167773-customer-success-manager-europe-2",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-60d016e93af6",
-    "title": "System Engineer (Compute Node)",
-    "company": "Nebius",
-    "location": "Europe",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167767-system-engineer-compute-node-2",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-56dd5023fa35",
-    "title": "Acumatica Solutions Consultant",
-    "company": "Pine Services Group",
-    "location": "Australia",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "One of Pine’s portfolio companies, Stratus Consulting Group, specialises in implementing and supporting MYOB Acumatica and Microsoft Business Central for growing businesses across Australia. Their Acumatica practice is expanding, and they’re looking for a Solution Consultant to be the technical and solution engine behind their sales team. Working alongside Enterprise Solution Specialists on new business&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167766-acumatica-solutions-consultant",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-2d6259885562",
-    "title": "Forward Deployed Engineer",
-    "company": "FieldAI",
-    "location": "Japan,  South Korea",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About the Job As a Forward Deployed Engineer at Field AI, you’ll be at the forefront of bringing our autonomous systems to life in the real world, owning deployment, integration, and ongoing performance in the field. This role is equal parts engineering and problem-solving. You’ll work hands-on with both customers and our internal teams to&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167765-forward-deployed-engineer-18",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-e8ac01a07d92",
-    "title": "Senior Product Marketing Manager",
-    "company": "Appfire",
-    "location": "Spain",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Appfire, we believe that great work happens when people get to choose how they work. After 20 years of creating software that empowers teams to break silos and collaborate seamlessly, we've learned that one size does not fit all. We’re a team of 700+ employees, working remotely across 28 countries. Our flagship products include:&hellip;",
-    "required_skills": [
-      "marketing & sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167763-senior-product-marketing-manager-10",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-2616d094792f",
-    "title": "Business Development Executive (Southland)",
-    "company": "Halter",
-    "location": "New Zealand",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no&hellip;",
-    "required_skills": [
-      "business development"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167762-business-development-executive-southland",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-4eb138f3645b",
-    "title": "Senior Customer Success Manager with German",
-    "company": "Appfire",
-    "location": "Poland",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Appfire, we believe that great work happens when people get to choose how they work. After 20 years of creating software that empowers teams to break silos and collaborate seamlessly, we've learned that one size does not fit all. We’re a team of 700+ employees, working remotely across 28 countries. Our flagship products include:&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167761-senior-customer-success-manager-with-german",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-51dfd28ec6a6",
-    "title": "Account Manager (Western Victoria)",
-    "company": "Halter",
-    "location": "Australia",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167760-account-manager-western-victoria",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-08104e2d25eb",
-    "title": "Deal Desk Analyst",
-    "company": "Appfire",
-    "location": "Spain",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Appfire, we believe that great work happens when people get to choose how they work. After 20 years of creating software that empowers teams to break silos and collaborate seamlessly, we've learned that one size does not fit all. We’re a team of 700+ employees, working remotely across 28 countries. Our flagship products include:&hellip;",
-    "required_skills": [
-      "finance & accounting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167759-deal-desk-analyst-7",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-0a3e06ef1ae0",
-    "title": "Territory Manager (Naracoorte, beef)",
-    "company": "Halter",
-    "location": "Australia",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167758-territory-manager-naracoorte-beef",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-05515968bc9b",
-    "title": "Project Manager",
-    "company": "Alimentiv",
-    "location": "Argentina,  Brazil,  Mexico",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD compounds in development.We operate as a private, profit-with-purpose company,&hellip;",
-    "required_skills": [
-      "project & program management"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167757-project-manager-9",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-5fdd5cd80b65",
-    "title": "Senior Mobile Software Engineer - Android & iOS",
-    "company": "Cresta",
-    "location": "Canada,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167756-senior-mobile-software-engineer-android-ios",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-fb56f5506848",
-    "title": "Senior Director, Analytical Sciences",
-    "company": "Mineralys Therapeutics",
+    "id": "jobicy-846dc6bed19c",
+    "title": "Senior Associate General Counsel, Commercial",
+    "company": "Kaseya",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candidate, lorundrostat, is a proprietary, orally administered, highly selective aldosterone synthase inhibitor. Mineralys is headquartered in Radnor, Pennsylvania.&hellip;",
-    "required_skills": [
-      "healthcare & medical"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167754-senior-director-analytical-sciences",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-a72f47eff108",
-    "title": "Speech-Language Pathologist (100% Remote)",
-    "company": "Expressable",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "100% remote | W2 employment | $40 - $58/hour | Flexible Scheduling (It is required to hold a state license in any of our key markets (or be open to obtaining that license.) Welcome to Expressable! We’re an SLP-founded company on a mission to expand access to family-led online speech therapy. We believe in empowering&hellip;",
-    "required_skills": [
-      "healthcare & medical"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167753-speech-language-pathologist-100-remote",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-cc606126e0a8",
-    "title": "Senior Machine Learning Engineer",
-    "company": "Cresta",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
-    "required_skills": [
-      "data science & analytics"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167751-senior-machine-learning-engineer-4",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-a113eef33a50",
-    "title": "Regional Sales Director - Upstate NY",
-    "company": "Mineralys Therapeutics",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candidate, lorundrostat, is a proprietary, orally administered, highly selective aldosterone synthase inhibitor. Mineralys is headquartered in Radnor, Pennsylvania.&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167749-regional-sales-director-upstate-ny",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-0627deb0e3ea",
-    "title": "Sales Development Representative - Virginia",
-    "company": "Expressable",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Sales Development Representative - VirginiaStatus: Full-Time Exempt | Direct Hire Pay: $70,000-$85,000 annually (plus bonus/commissions) Location: Remote, based in Virginia, with regular territory travel We're a fast-growing, fully remote organization on a mission to make a real difference — and we know our people make that possible. As we scale, we're adding a high-ownership, high-impact&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167748-sales-development-representative-virginia",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-e056ae6f3058",
-    "title": "Senior Infrastructure Engineer/SRE",
-    "company": "Cresta",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
-    "required_skills": [
-      "devops & infrastructure"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167746-senior-infrastructure-engineer-sre",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-1ebf51207f0d",
-    "title": "Director, Patient Marketing",
-    "company": "Mineralys Therapeutics",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candidate, lorundrostat, is a proprietary, orally administered, highly selective aldosterone synthase inhibitor. Mineralys is headquartered in Radnor, Pennsylvania.&hellip;",
-    "required_skills": [
-      "marketing & sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167744-director-patient-marketing",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-0358f24b1a85",
-    "title": "Director of Paid Media",
-    "company": "Expressable",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Director of Paid Media Status: Full-Time Exempt | Direct Hire Base Salary starting at $175,000 Location: remote We're a fast-growing, fully remote organization on a mission to make a real difference — and we know our people make that possible. As we scale, we're adding a high-ownership, high-impact role to our team. We're seeking a&hellip;",
-    "required_skills": [
-      "marketing & sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167743-director-of-paid-media",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-cfd2c18acffa",
-    "title": "Senior Full Stack Engineer - Conversation Intelligence",
-    "company": "Cresta",
-    "location": "Canada,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167740-senior-full-stack-engineer-conversation-intelligence",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-b727d4867f4a",
-    "title": "Data Analyst II",
-    "company": "Motive",
-    "location": "APAC",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combined with industry leading AI, the Motive platform&hellip;",
-    "required_skills": [
-      "data science & analytics"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167731-data-analyst-ii",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-265fe997d7c0",
-    "title": "AML & Financial Crime Manager",
-    "company": "Trading 212",
-    "location": "Portugal",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Our mission is to enable everyone to build wealth We reinvent how trading and investing work by creating exceptional products people love. Fostering a culture of excellence and high velocity is the key to our success. Тoday, we serve over 7 million clients, with more than €38 billion in assets under management — a testament&hellip;",
+    "description": "About Kaseya Kaseya is the leading provider of AI-powered IT management and cybersecurity software, serving Managed Service Providers (MSPs) and internal IT organizations worldwide. Our comprehensive platform helps organizations efficiently manage, secure, and automate their IT environments, driving operational efficiency and long-term business success. Backed by Insight Partners, a leading global software investor, Kaseya has&hellip;",
     "required_skills": [
       "legal & compliance"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167738-aml-financial-crime-manager",
-    "date_posted": "2026-12-06"
+    "url": "https://jobicy.com/jobs/167962-senior-associate-general-counsel-commercial",
+    "date_posted": "2026-12-07"
   },
   {
-    "id": "jobicy-979ef717c289",
-    "title": "Head of Demand Generation & ABM",
-    "company": "Inato",
+    "id": "jobicy-e1c7f03c465e",
+    "title": "Field Flex Agent - 1099 Independent Contractor",
+    "company": "Mainstay Labs Inc.",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Who We Are Inato is a Tech for Good company striving to bring clinical research to each and every patient, regardless of who they are or where they live. To do this, we’ve built an AI-powered platform that changes how pharmaceutical companies and doctors around the world collaborate to bring medical breakthroughs to patients. Leading&hellip;",
-    "required_skills": [
-      "marketing & sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167737-head-of-demand-generation-abm",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-32e0d0473562",
-    "title": "Marketing Engineer (AI Agents)",
-    "company": "Cresta",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167736-marketing-engineer-ai-agents",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-94535e692212",
-    "title": "Enterprise Account Executive, Networks",
-    "company": "Motive",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combined with industry leading AI, the Motive platform&hellip;",
+    "description": "About Mainstay Mainstay is the leading market intelligence platform purpose built for buying, managing, and selling homes in the single family rental industry. As an AI native company, we turn complex data into clarity that helps the industry move forward with confidence. Founded within Opendoor, Mainstay launched as an independent company in 2024 and recently&hellip;",
     "required_skills": [
       "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167735-enterprise-account-executive-networks",
-    "date_posted": "2026-12-06"
+    "url": "https://jobicy.com/jobs/167961-field-flex-agent-1099-independent-contractor",
+    "date_posted": "2026-12-07"
   },
   {
-    "id": "jobicy-9b29b229375d",
-    "title": "Senior Product Manager",
-    "company": "Trading 212",
-    "location": "Bulgaria,  Germany,  Ireland,  Poland,  Portugal,  Spain,  UK",
+    "id": "jobicy-0566d6e3333d",
+    "title": "Cloud Database Administrator",
+    "company": "Quest Analytics",
+    "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Our mission is to enable everyone to build wealth We reinvent how trading and investing work by creating exceptional products people love. Fostering a culture of excellence and high velocity is the key to our success. Тoday, we serve over 6 million clients, with more than €38 billion in assets under management — a testament&hellip;",
+    "description": "For more than 20 years, Quest Analytics has been healthcare’s trusted enterprise-level provider network management solution, helping payers, regulators, and health systems create compliant and compelling provider networks that improve access to quality healthcare for more than 300 million Americans. As a Cloud Database Administrator on our DevOps team, you will own the performance, security,&hellip;",
+    "required_skills": [
+      "devops & infrastructure"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167960-cloud-database-administrator",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-ed6d4dc915b0",
+    "title": "Strategic Account Executive (Chicago/MidWest)",
+    "company": "Deepgram",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram in production, including Twilio, Cloudflare, Sierra, Decagon, Vapi, Cresta,&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167959-strategic-account-executive-chicago-midwest",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-576ed38730ef",
+    "title": "Director of Revenue Operations",
+    "company": "Smartling",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Overview Smartling is an AI-native translation platform that's redefining how the world's biggest brands go global, ranked #3 on Fast Company's Most Innovative Companies list. We're growing rapidly at scale and are backed by Vitruvian Partners, a global technology-focused investment firm. While most companies are still figuring out how to use AI, we've spent years&hellip;",
     "required_skills": [
       "product & operations"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167734-senior-product-manager-22",
-    "date_posted": "2026-12-06"
+    "url": "https://jobicy.com/jobs/167958-director-of-revenue-operations",
+    "date_posted": "2026-12-07"
   },
   {
-    "id": "jobicy-f841d54e97ea",
-    "title": "Sales Director - Site Partnerships",
-    "company": "Inato",
+    "id": "jobicy-4d8f5a486ca6",
+    "title": "Senior Sales Development Representative - US (4 Day Week + Remote)",
+    "company": "Laminar Projects",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Who We Are Inato is a Tech for Good company striving to bring clinical research to each and every patient, regardless of who they are or where they live. To do this, we’ve built an AI-powered platform that changes how pharmaceutical companies and doctors around the world collaborate to bring medical breakthroughs to patients. Leading&hellip;",
+    "description": "Still get a buzz from a cold call? Good. So do we. Our SDRs call commercial, project and operations leaders at some of the UK's biggest construction firms. They're busy, they're blunt, and they've heard every software pitch going (some of them twice before lunch). Earn their two minutes, find a genuine problem on a&hellip;",
     "required_skills": [
       "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167733-sales-director-site-partnerships",
-    "date_posted": "2026-12-06"
+    "url": "https://jobicy.com/jobs/167957-senior-sales-development-representative-us-4-day-week-remote",
+    "date_posted": "2026-12-07"
   },
   {
-    "id": "jobicy-7fc79b8d87e5",
-    "title": "Applied Data Scientist",
-    "company": "Cresta",
+    "id": "jobicy-02b5924a66a2",
+    "title": "Revenue Operations Manager",
+    "company": "Influ2",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
+    "description": "Influ2 brings ABM to the contact level. With Influ2, you can act on contact-level intent, reach specific buyers with ads, orchestrate journeys across channels, and make the revenue impact clear. 200+ enterprises and mid-market companies worldwide, including industry leaders such as Snowflake, AppsFlyer, and Capgemini, love our technology. We hope you will love it too.&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167956-revenue-operations-manager-3",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-525e406f8416",
+    "title": "Intermediate Graphic Designer",
+    "company": "Kaseya",
+    "location": "Canada",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Kaseya Kaseya is the leading provider of AI-powered IT management and cybersecurity software, serving Managed Service Providers (MSPs) and internal IT organizations worldwide. Our comprehensive platform helps organizations efficiently manage, secure, and automate their IT environments, driving operational efficiency and long-term business success. Backed by Insight Partners, a leading global software investor, Kaseya has&hellip;",
+    "required_skills": [
+      "creative & design"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167955-intermediate-graphic-designer-2",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-63e5ad7d504b",
+    "title": "Enterprise Account Director, New Business (API/CPaaS)-Tech/Digital Native/Gaming",
+    "company": "Vonage",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Join Vonage and help us innovate cloud communications for businesses worldwide! Vonage Communications APIs: As an emerging leader in the $10B+ communications API market, we empower global brands to connect better with their customers, employees, and partners through transformative communications experiences. For example, Vonage API solutions empower organizations to build their custom omnichannel communications structure.&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167954-enterprise-account-director-new-business-api-cpaas-tech-digital-native-gaming",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-a6893f96c384",
+    "title": "Senior Sales Engineer",
+    "company": "Forma.ai",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Forma.ai: Forma.ai is a Series B startup that's revolutionizing how sales compensation is designed, managed and optimized. We handle billions in annual managed commissions for market leaders like Edmentum, Stryker, and Autodesk. Our growth has been fuelled by our passion for fundamentally changing and shaping how companies use sales intelligence to drive business strategy.&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167953-senior-sales-engineer-12",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-d5e1e8efb036",
+    "title": "Trust Global Partnership Manager, UK",
+    "company": "Concentric",
+    "location": "UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Are you interested in joining an organization with a global reach? In a world of shifting threats, Concentric is your trusted ally. Powered by elite professionals from military, government, and intelligence backgrounds. If you are passionate about intelligence, risk analysis, threat management, executive protection, security operations, or business resiliency, Concentric may be the organization you’ve&hellip;",
+    "required_skills": [
+      "business development"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167949-trust-global-partnership-manager-uk",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-5adccfba4179",
+    "title": "Enterprise Account Executive - Iberia",
+    "company": "Pigment",
+    "location": "Spain",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Join Pigment: The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167948-enterprise-account-executive-iberia-3",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-e8eee5bb395b",
+    "title": "Mid-Level Open-Source Intelligence (OSINT) Analyst, Dublin EMEA",
+    "company": "Concentric",
+    "location": "Ireland",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Are you interested in joining an organization with a global reach? In a world of shifting threats, Concentric is your trusted ally. Powered by elite professionals from military, government, and intelligence backgrounds. If you are passionate about intelligence, risk analysis, threat management, executive protection, security operations, or business resiliency, Concentric may be the organization you’ve&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167946-mid-level-open-source-intelligence-osint-analyst-dublin-emea",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-562bf59c850a",
+    "title": "Enterprise Account Executive - Benelux",
+    "company": "Pigment",
+    "location": "Netherlands",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Join Pigment: The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167945-enterprise-account-executive-benelux-3",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-6e84ccdba069",
+    "title": "Intelligence and Threat Assessment Manager, EMEA",
+    "company": "Concentric",
+    "location": "Ireland,  UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Are you interested in joining an organization with a global reach? In a world of shifting threats, Concentric is your trusted ally. Powered by elite professionals from military, government, and intelligence backgrounds. If you are passionate about intelligence, risk analysis, threat management, executive protection, security operations, or business resiliency, Concentric may be the organization you’ve&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167943-intelligence-and-threat-assessment-manager-emea",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-ee4dbf33d7b5",
+    "title": "Engineering Manager - Frontend (UK)",
+    "company": "Pigment",
+    "location": "UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Join Pigment: The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167942-engineering-manager-frontend-uk",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-89598bade223",
+    "title": "Freelance Campaign Manager, Fashion & Retail, Mexico based",
+    "company": "Kyra",
+    "location": "Mexico",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&amp;M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube. Location: Mexico, fully remote ⏳ Duration: Freelance, potentially up to 3&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167940-freelance-campaign-manager-fashion-retail-mexico-based",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-b0dd81d2199a",
+    "title": "Community Field Strategist",
+    "company": "Huntress",
+    "location": "Australia",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167939-community-field-strategist-2",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-887d7a29c1c3",
+    "title": "Senior AI/ML Engineer",
+    "company": "Orion Innovation",
+    "location": "Serbia",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, and maturity. We work with a wide range of clients across many industries including financial services, professional services, telecommunications and&hellip;",
     "required_skills": [
       "data science & analytics"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167732-applied-data-scientist",
-    "date_posted": "2026-12-06"
+    "url": "https://jobicy.com/jobs/167938-senior-ai-ml-engineer-2",
+    "date_posted": "2026-12-07"
   },
   {
-    "id": "jobicy-15634ff7c959",
-    "title": "Senior Quality Assurance Engineer",
-    "company": "Trading 212",
-    "location": "Poland,  Romania,  Spain",
+    "id": "jobicy-30e996a4e2b6",
+    "title": "Behavioral Threat Assessment Manager, EMEA (Dublin) Remote",
+    "company": "Concentric",
+    "location": "Ireland",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "OUR MISSION IS TO ENABLE EVERYONE TO BUILD WEALTH We reinvent how trading and investing work by creating exceptional products people love. Fostering a culture of excellence and high velocity is the key to our success. Today, we serve over 7 million clients, with more than €60 billion in assets under management - a testament&hellip;",
+    "description": "Are you interested in joining an organization with a global reach? In a world of shifting threats, Concentric is your trusted ally. Powered by elite professionals from military, government, and intelligence backgrounds. If you are passionate about intelligence, risk analysis, threat management, executive protection, security operations, or business resiliency, Concentric may be the organization you’ve&hellip;",
     "required_skills": [
-      "qa & testing"
+      "cybersecurity"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167730-senior-quality-assurance-engineer",
-    "date_posted": "2026-12-06"
+    "url": "https://jobicy.com/jobs/167937-behavioral-threat-assessment-manager-emea-dublin-remote",
+    "date_posted": "2026-12-07"
   },
   {
-    "id": "jobicy-51296a8bb72c",
-    "title": "Content Developer",
-    "company": "CentralReach",
+    "id": "jobicy-953fd4fb49f5",
+    "title": "Machine Learning Engineer 4",
+    "company": "Twilio",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "CentralReach is a leading provider of autism and IDD care software for Applied Behavior Analysis (ABA), multidisciplinary therapy, and special education. Trusted by more than 200,000 users, we enable therapy providers, educators, and employers to scale the way they deliver ABA and related therapies with innovative technology, market-leading industry expertise, and world-class customer satisfaction. The&hellip;",
+    "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
+    "required_skills": [
+      "data science & analytics"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167936-machine-learning-engineer-4-2",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-edc7e443a561",
+    "title": "Senior Engineering Manager, DC Buying",
+    "company": "Afresh",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Afresh, the AI platform for grocery, began by tackling the most complex problem in the industry: fresh, and has evolved into the core AI platform for grocers. By leveraging proprietary AI designed for high-volatility environments, we empower partners like Albertsons, Meijer, and Wakefern to drive smarter decisions across their entire enterprise. Following record-breaking 70% revenue&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167935-senior-engineering-manager-dc-buying",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-3f095cf8a510",
+    "title": "Machine Learning Engineer 2",
+    "company": "Twilio",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167933-machine-learning-engineer-2-2",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-b6afccba5559",
+    "title": "Software Engineer (AWS / Python)",
+    "company": "Evio Pharmacy Solutions",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Evio Overview Evio is a highly unique pharmacy solutions company that was founded by and works closely with health plans to implement transformative (to cost, quality, access and experience) initiatives primarily focused on specialty and other high-cost medication solutions. In 2020, a group of five amazing Blue Cross Blue Shield health plans that in total&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167931-software-engineer-aws-python",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-2ede752bf156",
+    "title": "Digital Sales Representative - Expansion",
+    "company": "Twilio",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167930-digital-sales-representative-expansion",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-cb6a215fb551",
+    "title": "Enterprise Account Executive",
+    "company": "Afresh",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Afresh, the AI platform for grocery, began by tackling the most complex problem in the industry: fresh, and has evolved into the core AI platform for grocers. By leveraging proprietary AI designed for high-volatility environments, we empower partners like Albertsons, Meijer, and Wakefern to drive smarter decisions across their entire enterprise. Following record-breaking 70% revenue&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167929-enterprise-account-executive-48",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-11d55d65f566",
+    "title": "Product Operations Analyst - Digital Health",
+    "company": "Evio Pharmacy Solutions",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Evio Overview Evio is a highly unique pharmacy solutions company that was founded by and works closely with health plans to implement transformative (to cost, quality, access and experience) initiatives primarily focused on specialty and other high-cost medication solutions. In 2020, a group of five amazing Blue Cross Blue Shield health plans that in total&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167928-product-operations-analyst-digital-health",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-703933a4cc1f",
+    "title": "Developer Software Engineer, P2",
+    "company": "Twilio",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
+    "required_skills": [
+      "technical support"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167925-developer-software-engineer-p2",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-4bf33a15d8ff",
+    "title": "Commercial Director",
+    "company": "KoBold Metals Zambia",
+    "location": "Canada,  Europe,  USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Commercial Director About the company: In the coming decades, demand for critical minerals such as copper, lithium, and cobalt will continue to grow. These minerals are needed to build electric infrastructure, vehicles, data centers, and electronics. However, the mining industry is making 10x fewer discoveries per dollar spent on exploration compared to 30 years ago&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167922-commercial-director",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-1e2e90b9d08d",
+    "title": "Developer Evangelist",
+    "company": "Twilio",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167921-developer-evangelist",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-3e75acc8c7f5",
+    "title": "Senior Systems Engineer",
+    "company": "Cologix, Inc.",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Our Company: Headquartered in Denver, Colorado, Cologix is a leading North America network-neutral interconnection and hyperscale edge data center company. Our platform gives customers access to 45+ digital edge and Scalelogix℠ hyperscale edge data centers in 13 markets across the United States and Canada along with a carrier-dense ecosystem of 710+ networks, 360+ cloud&hellip;",
+    "required_skills": [
+      "devops & infrastructure"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167919-senior-systems-engineer-4",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-076ca9e4c720",
+    "title": "Summer 2027: Marketing Intern",
+    "company": "Amplify",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Amplify Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K–12 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculum, assessment, and supplemental learning into one coherent high-quality instructional system. A pioneer in education&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167918-summer-2027-marketing-intern",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-c89cba821ca7",
+    "title": "Strategic Account Director",
+    "company": "Enterpret",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Role overview At Enterpret, we’re building the future of Customer Intelligence: helping companies understand their customers by turning feedback, conversations, and qualitative data into decisions. Product, marketing, support, and research teams use Enterpret to answer questions they used to guess at. We’re hiring a Strategic Account Director to own our largest and most complex opportunities.&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167916-strategic-account-director-2",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-2b8b40f2d470",
+    "title": "Senior Associate, Revenue Strategy & Growth",
+    "company": "Clipboard",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This enables hundreds of thousands of people to achieve financial stability for themselves and their families while providing essential care to millions of people across&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167915-senior-associate-revenue-strategy-growth",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-048f2b236815",
+    "title": "Senior Commissioning Engineer",
+    "company": "Cologix, Inc.",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Our Company: Headquartered in Denver, Colorado, Cologix is a leading North America network-neutral interconnection and hyperscale edge data center company. Our platform gives customers access to 45+ digital edge and Scalelogix℠ hyperscale edge data centers in 13 markets across the United States and Canada along with a carrier-dense ecosystem of 710+ networks, 360+ cloud&hellip;",
+    "required_skills": [
+      "devops & infrastructure"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167914-senior-commissioning-engineer",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-94d19e3d334d",
+    "title": "Summer 2027: IT Services Intern",
+    "company": "Amplify",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Amplify Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K–12 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculum, assessment, and supplemental learning into one coherent high-quality instructional system. A pioneer in education&hellip;",
+    "required_skills": [
+      "technical support"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167913-summer-2027-it-services-intern",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-4ceac73df782",
+    "title": "Account Executive, DACH, Commercial (Existing Business)",
+    "company": "Stripe",
+    "location": "Germany",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Account Executive, DACH, Commercial (Existing Business) About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167912-account-executive-dach-commercial-existing-business-3",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-a7d458d87c74",
+    "title": "Senior Product Marketing Manager, Growth",
+    "company": "Enterpret",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "The role We're hiring a Senior Product Marketing Manager to own two things: shipping new features to the market, and building our PLG activation flow. A launch is only worth something if customers actually adopt what we ship, and this person is responsible for making sure they do. About Enterpret Enterpret is the customer context&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167911-senior-product-marketing-manager-growth",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-6a0ff4cda616",
+    "title": "Account Director",
+    "company": "AudioEye",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About the Team At AudioEye, we believe access to digital content is a fundamental right, not a privilege. Our mission is clear: eliminate every barrier to digital accessibility so that everyone, regardless of ability, can experience the web without limitations. We are a team of passionate problem-solvers who are driven by purpose and impact. Every&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167910-account-director-6",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-25dca6063c5f",
+    "title": "Senior Security Engineer - Blue Team",
+    "company": "Loadsmart",
+    "location": "Brazil",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future of freight by helping shippers, brokers, warehouses and carriers to move more&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167909-senior-security-engineer-blue-team",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-aa5aaf3b87dd",
+    "title": "Digital Video Producer (Casual Worker)",
+    "company": "Newsweek",
+    "location": "UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York City, Newsweek also publishes international editions in EMEA and Asia.&hellip;",
+    "required_skills": [
+      "creative & design"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167907-digital-video-producer-casual-worker",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-95992d2ab473",
+    "title": "Threat Intelligence Analyst, Asset Tracer",
+    "company": "TRM Labs",
+    "location": "UK,  USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. About&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167906-threat-intelligence-analyst-asset-tracer",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-0a47ea301a9c",
+    "title": "Medical Information Specialist III -",
+    "company": "Inizio Medical",
+    "location": "Philippines",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Join Inizio during an exciting period of growth as we expand our global Medical Information and Contact Centre teams. We are building high-performing teams across APAC and South Africa to support leading global healthcare organizations. If you're looking for the opportunity to grow your career, work remotely, collaborate with talented colleagues around the world, and&hellip;",
+    "required_skills": [
+      "healthcare & medical"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167905-medical-information-specialist-iii",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-912feb553619",
+    "title": "Relationship Manager - London",
+    "company": "Allica Bank",
+    "location": "UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Allica Bank Allica is the UK’s fastest growing company - and the fastest-growing financial technology (Fintech) firm ever. Our purpose is to help established SMEs, one of the last major underserved opportunities in Fintech. Established SMEs are the backbone of local communities - representing over a third of our economy - yet have been&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167904-relationship-manager-london",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-49466ac99da2",
+    "title": "Scheduling Representative",
+    "company": "Loadsmart",
+    "location": "Philippines",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future of freight by helping shippers, brokers, warehouses and carriers to move more&hellip;",
+    "required_skills": [
+      "admin & virtual assistance"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167903-scheduling-representative",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-df3fdf46753f",
+    "title": "Digital Content Editor (Casual)",
+    "company": "Newsweek",
+    "location": "UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York City, Newsweek also publishes international editions in EMEA and Asia.&hellip;",
+    "required_skills": [
+      "content & editorial"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167901-digital-content-editor-casual",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-3bb22340a712",
+    "title": "Threat Intelligence Analyst, Money Laundering Networks",
+    "company": "TRM Labs",
+    "location": "UK,  USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. About&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/167900-threat-intelligence-analyst-money-laundering-networks",
+    "date_posted": "2026-12-07"
+  },
+  {
+    "id": "jobicy-18370107ef7c",
+    "title": "Manager, Product Training and Quality -",
+    "company": "Inizio Medical",
+    "location": "Philippines",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Join Inizio during an exciting period of growth as we expand our global Medical Information and Contact Centre teams. We are building high-performing teams across APAC and South Africa to support leading global healthcare organizations. If you're looking for the opportunity to grow your career, work remotely, collaborate with talented colleagues around the world, and&hellip;",
     "required_skills": [
       "education & e-learning"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167729-content-developer",
-    "date_posted": "2026-12-06"
+    "url": "https://jobicy.com/jobs/167899-manager-product-training-and-quality",
+    "date_posted": "2026-12-07"
   },
   {
-    "id": "jobicy-d748164e15c8",
-    "title": "Founding Head of Brand",
-    "company": "Melotech",
-    "location": "Germany,  UK,  USA",
+    "id": "jobicy-2263d028f270",
+    "title": "Senior Business Development Manager",
+    "company": "Allica Bank",
+    "location": "UK",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than $16M from Drive Capital and Europe’s leading&hellip;",
-    "required_skills": [
-      "marketing & sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167728-founding-head-of-brand",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-36d8a7af5757",
-    "title": "Customer Support Engineer, Tier 1 (Windows) - Brazil",
-    "company": "JumpCloud",
-    "location": "Brazil",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About JumpCloud® JumpCloud® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure IT that scales from human users to autonomous AI agents. We help organizations around the&hellip;",
-    "required_skills": [
-      "technical support"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167727-customer-support-engineer-tier-1-windows-brazil",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-c40642ea0688",
-    "title": "Legal Engineer (Transactional or In-house)",
-    "company": "Harvey",
-    "location": "Germany",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generational company at a true inflection point. We have strong&hellip;",
-    "required_skills": [
-      "legal & compliance"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167726-legal-engineer-transactional-or-in-house",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-5501497a87d2",
-    "title": "Payment Partnerships Manager / Associate Director",
-    "company": "BTSE",
-    "location": "Singapore",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "DGTL is a specialized service provider dedicated to delivering a full spectrum of front-office and back-office support solutions, each of which are tailored to the unique needs of global financial technology firms. DGTL is engaged by BTSE Group to offer several key positions, enabling the delivery of cutting-edge technology and tailored solutions that meet the&hellip;",
+    "description": "About Allica Bank Allica is the UK’s fastest growing company - and the fastest-growing financial technology (Fintech) firm ever. Our purpose is to help established SMEs, one of the last major underserved opportunities in Fintech. Established SMEs are the backbone of local communities - representing over a third of our economy - yet have been&hellip;",
     "required_skills": [
       "business development"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167725-payment-partnerships-manager-associate-director",
-    "date_posted": "2026-12-06"
+    "url": "https://jobicy.com/jobs/167898-senior-business-development-manager",
+    "date_posted": "2026-12-07"
   },
   {
-    "id": "jobicy-77d28352ba93",
-    "title": "Growth Manager",
-    "company": "Melotech",
-    "location": "Germany,  UK,  USA",
+    "id": "jobicy-95f265e8b1ef",
+    "title": "Financial Operations: Senior Collections Specialist",
+    "company": "Loadsmart",
+    "location": "Brazil",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than $16M from Drive Capital and Europe’s leading&hellip;",
+    "description": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future of freight by helping shippers, brokers, warehouses and carriers to move more&hellip;",
     "required_skills": [
-      "marketing & sales"
+      "finance & accounting"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167724-growth-manager-2",
-    "date_posted": "2026-12-06"
+    "url": "https://jobicy.com/jobs/167897-financial-operations-senior-collections-specialist",
+    "date_posted": "2026-12-07"
   },
   {
-    "id": "jobicy-15223853a70d",
-    "title": "Customer Support Engineer, Tier 1 (MacOS and MDM) - Mexico",
-    "company": "JumpCloud",
-    "location": "Mexico",
+    "id": "remotive-374cc2555a1d",
+    "title": "US Remote Patient Care Advocate (Customer Service)",
+    "company": "VXI Global Solutions",
+    "location": "USA",
     "remote": true,
     "location_restriction": null,
-    "salary": null,
-    "description": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About JumpCloud® JumpCloud® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure IT that scales from human users to autonomous AI agents. We help organizations around the&hellip;",
+    "salary": "$25k - $35k",
+    "description": "Job Title: Patient Care Advocate Job Location: Remote About Us: We are a dedicated team focused on improving access to affordable prescription medications for patients. By partnering with insurance companies, healthcare providers, and pharmacies, we work to reduce the financial burden of medications, ensuring that patients can access the treatments they need without excessive costs. Role Overview: As a key member of our team, you will help patients navigate our Prescription Payment Plan. This involves working closely with patients, insurance providers, healthcare professionals, and pharmacies to ensure seamless enrollment, eligibility verification, cost-sharing, and prescription fulfillment. What You’ll Do: Patient Enrollment &amp; Eligibility : Assist patients with enrolling in the program, ensuring all necessary personal and insurance information is provided and verifying eligibility. Prescription Coverage : Help patients confirm that their prescribed medications are covered under the program, and manage the approval process for eligible medications. Cost-Sharing &amp; Payment : Reduce patients' out-of-pocket costs by applying the program benefits. Manage copayments, coinsurance, and assist with additional copay assistance when applicable. Prescription Fulfillment : Coordinate with participating pharmacies to ensure the correct application of benefits during prescription filling, ensuring patients pay the reduced amount. Refills &amp; Continued Use : Support patients by ensuring they continue receiving medications at reduced costs, monitoring adherence to medication regimens, and ensuring continued eligibility. Program Renewal &amp; Updates : Guide patients through annual renewals and inform them about any updates to the program or medication formulary. What We’re Looking For: High school diploma or GED required Experience in healthcare, insurance or customer service required (experience with prescription assistance programs is a plus) Strong attention to detail and ability to navigate complex processes Excellent communication skills for working with patients, healthcare providers, and pharmacies A genuine passion for helping others and making a positive impact on their healthcare access The ability to work efficiently and collaboratively within a team environment Success Factors for Working from Home Private Workspace: A dedicated, quiet workspace with a door that closes, free from ambient noise. Ergonomics : A comfortable desk and chair setup that allows for the proper installation of necessary equipment. Reliable Internet Connection : Stable, high-speed internet with a minimum bandwidth of 10 Mbps downstream and 5 Mbps upstream. Quiet, Distraction-Free Workspace : A dedicated, quiet area where you can focus on delivering excellent customer service without interruptions. Tech-Savvy : Comfort with technology and ability to learn new systems quickly. Self-motivation &amp; Independence : Ability to stay productive and manage your time effectively in a remote environment. Communication Skills : Strong verbal and written communication skills, especially in a virtual setting. Adaptability : Ability to adapt to changing technologies and procedures while working remotely. Compensation &amp; Perks Hourly Pay : $16.50 per hour Company-Provided Equipment: All necessary equipment will be provided. Comprehensive Benefits : Full health insurance package including medical, dental, and vision coverage. Cell Phone Benefits : $25/month per line for unlimited phone, text, and data (restrictions may apply). Generous Referral Program : Earn $50 per paycheck for every person you refer—and your referral earns it too! No limits on payouts. Comprehensive Training : Paid training to ensure you are fully prepared for success. Career Growth : Opportunities for career advancement and professional development within a leading healthcare provider. Work-from-Home Convenience : Save time, and money, and reduce your environmental footprint. Inclusive Culture : We are an Equal Opportunity Employer, including individuals with disabilities and veterans. What Success Looks Like: Reduced out-of-pocket costs for patients through effective cost-sharing and copay assistance Timely and accurate processing of prescription claims and approvals High patient satisfaction with the program’s support and streamlined experience Compliance with program requirements and monitoring of patient eligibility for ongoing assistance Why Join Us? Be part of a team that makes a real difference in patients' lives by reducing the cost of necessary medications Opportunity for professional growth in the healthcare and insurance sectors Competitive compensation and benefits package A collaborative, supportive, and innovative work culture Ready to Make an Impact? Join us in making prescription medications more affordable and accessible for those who need them most. If you're ready to help make a difference, we'd love to hear from you! If you like wild growth and working with happy, enthusiastic over-achievers, you'll enjoy your career with us!",
     "required_skills": [
-      "technical support"
+      "healthcare",
+      "insurance"
     ],
     "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167723-customer-support-engineer-tier-1-macos-and-mdm-mexico",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-78f63b9286ef",
-    "title": "Mid-Market Customer Success Manager (LATAM - Spanish Speaking)",
-    "company": "Harvey",
-    "location": "Mexico",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generational company at a true inflection point. We have strong&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167722-mid-market-customer-success-manager-latam-spanish-speaking",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-2213d3c377a1",
-    "title": "Product Engineer",
-    "company": "Melotech",
-    "location": "Germany,  UK,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than $16M from Drive Capital and Europe’s leading&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167721-product-engineer-4",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-a060fd8232b5",
-    "title": "Chief of Staff, Office of the CTO - Mexico",
-    "company": "JumpCloud",
-    "location": "Mexico",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About JumpCloud® JumpCloud® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure IT that scales from human users to autonomous AI agents. We help organizations around the&hellip;",
-    "required_skills": [
-      "project & program management"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167720-chief-of-staff-office-of-the-cto-mexico",
-    "date_posted": "2026-12-06"
-  },
-  {
-    "id": "jobicy-6a4b0ac02df8",
-    "title": "Legal Engineer",
-    "company": "Harvey",
-    "location": "Sweden",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generational company at a true inflection point. We have strong&hellip;",
-    "required_skills": [
-      "legal & compliance"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/167719-legal-engineer-3",
-    "date_posted": "2026-12-06"
+    "source": "Remotive",
+    "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
+    "date_posted": "2026-12-05"
   },
   {
     "id": "remotive-de9333f9dcab",
@@ -1271,58 +1289,165 @@
     "date_posted": "2026-11-08"
   },
   {
-    "id": "remotive-cd6645945eea",
-    "title": "Tier III Service Desk Engineer",
-    "company": "Unio Digital",
-    "location": "Worldwide",
+    "id": "arbeitnow-691fa6db83fe",
+    "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
+    "company": "Kevin Kehr",
+    "location": "Homeoffice",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 Service Desk Technician with exceptional problem-solving skills. You will serve as the escalation point within the team, resolving complex technical issues while also leading client onboarding and project initiatives. You are expected to be involved in direct end-user support when required. If you have a passion for ensuring top-quality user support and thrive in a collaborative environment, this role is for you. Duties · Lead and support our helpdesk environment for managed service clients · Coordinate and manage client projects, acting as a bridge between the technical team and the client to ensure project success · Provide above and beyond support to our clients and respond to queries for technical assistance in person, via phone, or electronically as required · Provide training and support to clients during the onboarding process to ensure they understand how to effectively use their new IT systems and services. · Develop project plans for client onboarding and standardization projects, outlining tasks, resources required, and estimated timelines · Install, configure, diagnose, test and resolve technical hardware and software issues · Maintain and update written client and process documentation to ensure effective knowledge management · Provide mentorship and guidance to Tier I and Tier II service desk technicians, fostering a collaborative and knowledgeable team environment · Contribute to the development and improvement of IT service management processes and practices · Evaluate and anticipate IT trends and recommend strategies and implement improvement initiatives Our Technology Stack · Helpdesk / Ticketing – HaloPSA · Documentation – Hudu · RMM – Intune / Immybot · Networking – Meraki · Email/Calendar/Voice/AD – Microsoft 365 · Security Cameras – Rhombus / Avigilon · Door Access – Avigilon Qualification · 6+ years of experience providing IT services and end-user support · Prior experience at a managed service provider is critical to understand the fast-paced nature of the industry · Client-oriented approach with a passion for delivering high-quality customer service · Proven experience leading IT projects · A self-starter who is eager to expand their qualifications · Background in providing direct end-user support · High level of attention to detail · Excellent verbal and written communication skills · IT-related degree and/or certifications (Cisco, A+, Network+, Microsoft, or equivalent) · Advanced technical knowledge, including experience with Azure AD, Active Directory, Intune, or other RMM agents Our Core Values Dream Big, Then Make it Real We flex our imagination and challenge ourselves to a higher standard. Do, rather than talk and tell. Client Driven Results Clients trust us to find solutions that deliver exceptional results. When they succeed, we succeed. Own Your Progress We continuously improve through rapid innovation and embracing our mistakes. Own it means a relentless pursuit of the solution. We Do It Right…even when no one’s watching. Period.",
+    "description": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching und einem klaren Weg in ein Trainee-Programm. Diese Rolle ist unternehmerisch geprägt und bietet dir die Möglichkeit, dich aktiv einzubringen, Verantwortung zu übernehmen und dich fachlich wie persönlich weiterzuentwickeln. Leistung und Eigeninitiative spielen dabei eine zentrale Rolle, gleichzeitig wirst du durch strukturiertes Onboarding, Coaching und ein erfahrenes Team unterstützt. Sehr gute Deutschkenntnisse (C1+) sind erforderlich, da die Ausbildung, die Kommunikation im Team sowie die Perspektive Richtung IHK vollständig auf Deutsch stattfinden. Dein Aufgabenbereich Startphase (erste Wochen): Terminaufbau: Du vereinbarst Kundentermine (Telefon, Netzwerk, Leads) und baust eine saubere Pipeline auf. Prozesslernen: Du lernst Gesprächsleitfäden, Bedarfsermittlung, Nachbereitung und Dokumentationsstandards. Performance-Optimierung: Du arbeitest mit KPIs, bekommst Feedback und verbesserst systematisch deine Ergebnisse. Im weiteren Verlauf: Analyse &amp; Vorbereitung: Du unterstützt bei der Analyse von Kundensituationen und bereitest Beratungsunterlagen strukturiert vor. Kundenkontakt: Du begleitest Gespräche (je nach Stand), übernimmst Follow-ups und sorgst für klare nächste Schritte. Dokumentation &amp; Organisation: Du hältst Prozesse sauber, dokumentierst konsequent und stellst Verlässlichkeit sicher. Teamarbeit: Du arbeitest eng mit einem leistungsstarken Team und übernimmst Verantwortung für deine Aufgabenpakete. Das bieten wir dir Strukturierter Einstieg : Trainingsplan, Leitfäden, klare Standards Mentoring &amp; Coaching : regelmäßiges Feedback, klare Ziele Leistungsorientierte Vergütung (Erfolgslogik – du wirst für Output belohnt) Skalierbare Perspektive : Option auf Übernahme ins Trainee-Programm Remote möglich – eigenverantwortlich statt “nach Uhr” Team mit Performance-Kultur : klare Kommunikation, klare Ergebnisse Nichts für dich, wenn… du einen typischen Werkstudentenjob mit “ein paar Stunden nebenbei” suchst du Telefon/Terminaufbau vermeiden willst dein Deutsch unter C1 liegt du lieber Sicherheit als Entwicklung priorisierst Muss Immatrikuliert (Uni/FH) Deutsch mindestens C1 (mündlich &amp; schriftlich) Kommunikationsstärke, Verbindlichkeit, Zuverlässigkeit Eigeninitiative und strukturierte Arbeitsweise Lust auf Leistung und messbare Ergebnisse Wunsch Erste Erfahrung in Vertrieb, Service, Beratung, Sport-/Leistungskultur Find more English Speaking Jobs in Germany on Arbeitnow",
     "required_skills": [
-      "azure",
-      "cisco",
-      "security",
-      "video",
-      "documentation",
-      "hardware",
-      "helpdesk",
-      "onboarding",
-      "msp",
-      "ticketing",
-      "microsoft 365",
-      "it systems"
-    ],
-    "requirements": [],
-    "source": "Remotive",
-    "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-    "date_posted": "2026-11-07"
-  },
-  {
-    "id": "arbeitnow-387e99eedc5d",
-    "title": "Werkstudent im Collections (m/w/d)",
-    "company": "Auxmoney Gmbh",
-    "location": "Düsseldorf",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Dein neues Team: Du willst im Studium nicht nur Theorie lernen, sondern echte Praxiserfahrung sammeln? Dann komm in unser Team! Hier übernimmst Du von Anfang an Verantwortung und unterstützt uns in spannenden Aufgaben rund um das Forderungsmanagement, von der Bearbeitung des Posteingangs bis zur Kommunikation mit Kundinnen und Kunden. Du arbeitest eigenständig, bringst Deine Ideen ein und lernst, wie Teamarbeit und Struktur im Unternehmensalltag wirklich funktionieren. Wenn es für beide Seiten passt, stehen Dir bei uns auch nach dem Studium viele Türen offen. Das erwartet Dich: Verantwortung übernehmen: Du unterstützt bei der Bearbeitung des Posteingangs und sorgst für einen reibungslosen Ablauf. Kommunikation mit Kundinnen und Kunden: Du übernimmst einfache E-Mail-Korrespondenz und führst In- und Outbound-Telefonate mit Kreditnehmenden. Datenpflege mit Genauigkeit: Du hilfst bei der Pflege und Aktualisierung von Kundendaten in unseren Systemen. Unterstützung im Tagesgeschäft: Du bearbeitest verschiedene Aufgaben im Bereich Forderungsmanagement und lernst dabei unsere Prozesse Schritt für Schritt kennen. Flexibles Arbeiten: Nach einer erfolgreichen Einarbeitung vor Ort kannst Du einmal pro Woche aus dem Homeoffice arbeiten. Das bringst Du mit: Studium mit Perspektive: Du bist mindestens ein Jahr in einem Studiengang eingeschrieben und bringst Neugier und Lernbereitschaft mit. Nähe zum Standort: Du wohnst in der Nähe von Düsseldorf oder bist bereit, regelmäßig ins Office zu kommen. Kommunikationsstärke: Du verfügst über exzellentes Ausdrucksvermögen und fließende Deutschkenntnisse, sowohl schriftlich als auch mündlich. Eigeninitiative und Engagement: Du arbeitest selbstständig, bist motiviert und übernimmst Verantwortung für Deine Aufgaben. Durchsetzungsvermögen: Du gehst Herausforderungen aktiv an, bleibst lösungsorientiert und überzeugst mit Verhandlungsgeschick. Schnelle Auffassungsgabe: Du kannst Dich zügig in neue Themen und Prozesse einarbeiten und behältst auch bei komplexen Aufgaben den Überblick. Das bringen wir mit: Flexible Arbeitszeiten : Gestalte Deinen Arbeitstag so, dass er optimal zu Deinem Studium passt – wir unterstützen Deine individuellen Bedürfnisse! Möglichkeit zur Arbeit im Homeoffice : Arbeite dort, wo Du Dich am wohlsten fühlst. Ob im Büro oder von zu Hause – Du entscheidest! Flache Hierarchien: Bei uns wird Teamarbeit großgeschrieben! Du hast direkten Kontakt zu Entscheidungsträgern und kannst Deine Ideen einbringen. Vielfältige Gestaltungs- und Entwicklungsmöglichkeiten : Du hast die Chance, Deine eigenen Projekte zu leiten und Deine Fähigkeiten in einem dynamischen Umfeld weiterzuentwickeln. Zahlreiche bereichsübergreifende Events: Knüpfe wertvolle Kontakte und erlebe unser Team bei spannenden Veranstaltungen und Teamevents. Vergünstigte Mitgliedschaft bei Fitness First oder Urban Sports Club : Bleib fit und gesund – wir fördern Dein Wohlbefinden mit attraktiven Fitnessangeboten! Täglich frisches Obst, endlos Kaffee, Tee und Wasser : Genieße eine gesunde Snack- und Getränkebar, die Dir hilft, energisch durch den Tag zu kommen. Rabatte über Corporate Benefits : Profitiere von exklusiven Angeboten und Rabatten auf zahlreiche Produkte und Dienstleistungen – ein zusätzliches Plus für Deinen Geldbeutel! Schließe Dich unserem Team an und bewirb Dich noch heute! Vergiss nicht, uns Dein voraussichtliches Ende des Studiums, Deinen gewünschten Stundenlohn sowie Dein nächstmögliches Startdatum mitzuteilen. Wir freuen uns darauf, Deine Bewerbung zu erhalten! Für uns als Arbeitgeber sind Chancengleichheit und Diversität besonders wichtig. Daher freuen wir uns auf Bewerbungen von Müttern, Vätern, Menschen mit Behinderungen und Menschen aus der LGBTQIA+ Community. Bitte teile uns gerne mit, wenn wir z.B. ein geschlechtsneutrales Pronomen verwenden sollen, Du einen barrierefreien Zugang zu unserem Büro benötigst oder wir mehr Zeit für den Bewerbungsprozess einplanen sollen. Find Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "werkstudent",
-      "student",
-      "nebenjob",
-      "job",
-      "teilzeit",
-      "minijob",
-      "telefonie",
-      "homeoffice",
-      "remote",
-      "deutschland",
-      "kundenservice"
+      "remote"
     ],
     "requirements": [],
     "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/auxmoney-gmbh/remote-werkstudent-im-collections-dusseldorf-411999",
+    "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-139678",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-24adc5fc35cf",
+    "title": "Senior Platform Engineer (m/w/d)",
+    "company": "Recare Deutschland GmbH",
+    "location": "Remote job",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "As one of the leading German HealthTech companies, we are reshaping discharge management – technology-driven, patient-centered, and free from bureaucracy. In addition to our market-leading SaaS platform, we develop AI solutions that radically simplify processes in hospitals and for aftercare providers, relieve healthcare professionals, and refocus attention on patients. Today, we already connect two-thirds of all German hospitals with over 650 rehabilitation clinics and 25,000 nursing and homecare providers. With currently around 100 employees, we continue to grow – and we are looking for people with character who want to help us improve the healthcare system and solve administrative complexity across care journeys in Europe. Our AI portfolio spans model development through to production inference at scale, in a highly regulated healthcare context. This role exists to make sure that infrastructure runs reliably, scales predictably, and gets AI engineers' work safely into production. We're looking for a very strong, hands-on platform engineer with deep DevOps experience who wants to become excellent at running AI in production. We hire for strong DevOps and infrastructure fundamentals. You'll build the AI-specific skills on the job, quickly, working on real production systems from your first week. The role is internal-facing: your users are our AI team, not customers. What to expect This is what you can expect from us as a Senior Platform Engineer: Purposeful work – your work keeps our AI portfolio reliable and performant for hospitals and aftercare providers who depend on it daily. Company culture – we believe in flat hierarchies that promote high performance and strong team dynamics. We foster an environment characterized by mutual respect, loyalty, and recognition. Together, we strive for our goals – and expect the same from you. Flexibility – want to pick up your child from daycare? Like to exercise during lunch? We'll support you. We are a remote-friendly company offering flexible working hours. Workations are also possible by arrangement. Edenred card – which you can use according to your needs. Extra vacation day – so you can celebrate your birthday with your loved ones, you'll have the day off. This is how you will make an impact as a Senior Platform Engineer: Keep our AI portfolio running reliably and performing well, with proper monitoring and observability. Plan capacity, support scaling initiatives, and keep our systems stable as the company grows. Continuously deliver SageMaker models, following AWS best practice, as you grow into the AI platform work. Help AI engineers take their workloads into production end to end: from code, to container build, to rollout with the right deployment strategy. Keep LLM traffic flowing as usage grows, including routing between providers. How we build We run a modern cloud-native stack to build, ship, and operate AI workloads reliably in a regulated healthcare environment. Cloud: AWS (The European Sovereign Cloud partition) Runtime: Kubernetes (EKS) and Postgres Inference: Bedrock, SageMaker, ClearML Observability: Datadog, LangFuse, OpenTelemetry CI/CD: GitHub Enterprise Cloud with Actions Plus various auxiliary tools for security, compliance and operations: DockerHub, Google as IdP, SonarCloud, VPNs, QuickSight, CDN, Snowflake, ETLs, etc. Here's how we picture you as our Senior Platform Engineer What you need on day one: strong, hands-on DevOps skills Deep, hands-on AWS in production: IAM, VPC networking, DNS, private connectivity, KMS, S3, SQS, RDS, ECR. You build and fix these yourself, not just review them. Kubernetes (EKS) you have owned: cluster upgrades, autoscaling (HPA, KEDA), kustomize, rollout strategies, and hands-on debugging in production. Infrastructure as code: Terraform or CloudFormation, written and maintained by you. CI/CD: pipelines you've built and run (GitHub Actions or similar), including container builds and safe deployments. Strong fundamentals: Linux, networking and security, understood from first principles. Real coding ability in Python: automation and services that are correct and maintainable. You know the AWS SDK (boto3) well. Observability and incident response: metrics, logs and traces (Datadog, OpenTelemetry, CloudWatch). When things get stressful, you stay cool-headed and work through issues step by step to the root cause. Clear communication: you can explain infrastructure trade-offs to engineers outside your field, and you prefer clear, concise written documentation and asynchronous communication. Ownership: you own technical decisions and collaborate directly with other teams. Where you'll grow: the AI platform You don't need all of this on day one. You do need the drive to become excellent at it within your first months, with the team behind you. Hands-on exposure already (ML services, GPU workloads, LLM APIs) is a big plus. Running AI workloads in production: model serving on SageMaker, GPU inference on EKS, and high-volume LLM API traffic. LLM capacity and routing: throughput limits, reserved capacity and routing between providers (e.g. Bedrock and Azure OpenAI). AI observability: tracing and monitoring LLM applications with LangFuse. Partnering with AI engineers: becoming the go-to infrastructure person for the AI team, pairing on their PRs, unblocking deployments and explaining trade-offs. Bonus points Healthcare or regulated-domain experience (e.g. ISO 27001, C5). Custom inference containers (HuggingFace or open-source models), Nvidia Triton/vLLM or similar. MLflow, Kubeflow, ClearML, DVC, Vertex AI. Self-hosting/home lab. Slack and GitHub automations (bots, workflows, apps, etc.). This will help you decide if you want to join us – our values are: Strong opinions, weakly held. We adapt, negotiate trade-offs, and reconsider decisions when necessary. We don't stick to one implementation – we re-evaluate and adjust as needed (including throwing away the old one). Pragmatic choice of tools and avoidance of one-size-fits-all thinking. Bringing professionalism and empathy to how you work with others – and a pragmatic, hype-free approach to AI. Strong belief in solid technical fundamentals and preference for understanding and first principles over memorization. Language proficiency (at least English, but the more, the better). Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "engineering",
+      "remote"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-platform-engineer-berlin-253135",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-f14acef73549",
+    "title": "Werkstudent Content Creation (m/w/d)",
+    "company": "YZ Media",
+    "location": "Frankfurt am Main",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Wir richten unsere Marke Studentenstoff - bekannt aus Instagram - strategisch neu aus. Hierzu suchen wir Content Creator, welche langfristig mit uns zusammenarbeiten wollen und im Bestfall langfristig Management-Positionen übernehmen. Aufgaben Als Content Creator hast du die folgenden Aufgaben: Konzeption und Entwicklung von (Video-)Content auf Social Media Das Planen und Überwachen von Aktivitäten auf unseren Online Präsenzen Analyse von Best Practices auf Social Media Monitoring und Analyse von Kennzahlen Community Management Ideenentwicklung und -konzeption Editieren von Clips & Storys für Social Media Qualifikation Erste Erfahrungen in der Content Creation: Im Bestfall standest du selbst schon vor der Kamera und bist in der Lage Video-Content spannend wiederzugeben. Ausgeprägte Affinität für Social Media: Du bist nicht nur ein „kreativer Mensch“, wie viel gerne in Ihre Bewerbungen schreiben, sondern du setzt deine Worte auch in Taten um. Du verstehst, was die jungen Generationen umtreibt und entwickelst hierzu Konzepte. Erste Erfahrungen in Umgang mit Videoschnittprogrammen wie CapCut/PremierePro oder DaVinciResolve: Du solltest in der Lage sein Videos zu schneiden, mit Untertiteln zu versehen und die Basics der Videobearbeitung zu beherrschen. Selbstständiges Denken & Eigenverantwortung: An digitalen Tools wird dir nichts fehlen. Du erhältst unsere Unterstützung bei der Einarbeitung in die Programme, wir zeigen dir Shortcuts, Hacks & Tricks. Dennoch solltest du in der Lage sein Dinge & Probleme eigenständig lösen zu können und dich auch mal auf eigene Faust über ein Hindernis hinwegzusetzen. Schnell aufzugeben hat noch nie jemanden weit gebracht. Out of The Box denken: Du hast kein Problem damit auch mal ungewöhnliche Ideen und Konzepte zu entwickeln und traust dich auch diese zu äußern. Sorgfältiges Arbeiten: Unsere Inhalte werden innerhalb von wenigen Stunden von Hunderttausenden gesehen. Folglich ist es wichtig, alles nochmal zu überprüfen. Benefits Überdurchschnittliches Gehalt Enge Zusammenarbeit mit unserem Management-Team, welches über jahrelange Erfahrung im Medienbereich verfügt. Einblicke in spannende Projekte für eine Bandbreite interessanter und verschiedenster Kunden im Kontext digitaler Werbung Kampagnen-Entwicklung für attraktive Brands (Kunden aus der Vergangenheit: Tinder, Warsteiner, Deutsche Flugsicherung, DAK) Strategische & professionelle Apps und Tools für die tägliche Arbeit Flexible Arbeitszeiten Remote-Arbeit möglich. Genauso aber auch in Frankfurt aus dem Büro. Eine Menge Erfahrung, Know-How und eine geile Zeit Wir richten Studentenstoff strategisch komplett neu aus. Dadurch werden sich bei guter Arbeit Möglichkeiten ergeben ebenfalls in das Management zu rücken. BEWERBUNGEN BITTE MIT KONKRETEM ARBEITSNACHWEISEN IN FORM VON LINKS/PORTFOLIO ODER ÄHNLICHEM Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "social media manager"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/yz-media/werkstudent-content-creation-frankfurt-am-main-358580",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-5aa39dfd0afa",
+    "title": "Gründer:in im Inkubator für Klima und Gemeinwohl",
+    "company": "WE venture",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Einleitung Du suchst gerade ein Praktikum, hast aber eigentlich eine eigene Idee im Kopf, die gegen die Klimakrise oder ein gesellschaftliches Problem hilft? Dann teste sie, bevor du sie wieder vergisst. WE venture ist das kostenlose Gründungsprogramm von WE aid, einem gemeinnützigen Fiscal Host aus Berlin. Acht Monate lang prüfst du mit uns und einer Gruppe anderer Gründer:innen, ob deine Idee am Markt trägt. Was du in den 8 Monaten machst Du schärfst dein Problem und deine Zielgruppe, indem du mit den Menschen sprichst, für die du es löst. Du entwickelst dein Geschäftsmodell und deine Wirkungslogik: Was verändert sich durch dich, und wie trägt sich das finanziell? Du testest dein Angebot am echten Markt, mit ersten Nutzer:innen oder Kund:innen. Du lernst, wie Gründungen im Gemeinwohl finanziert werden, zum Beispiel über Förderung, Stiftungen oder eigene Einnahmen. Am Ende weißt du, ob und wie du gründest, und kannst es belegen. Dein Profil Du hast eine eigene Idee für ein Vorhaben mit gesellschaftlichem oder ökologischem Nutzen, gern mit Klimabezug. Du kannst ab dem 22. Februar 2027 acht Monate lang etwa 8 Stunden pro Woche investieren. Du gehst gern raus und redest mit Menschen, auch wenn noch nicht alles fertig ist. Du studierst, hast gerade deinen Abschluss gemacht oder stehst an einem ganz anderen Punkt: Alles davon passt. Das brauchst du nicht: einen Businessplan Gründungserfahrung einen bestimmten Studiengang oder Abschluss Was du bekommst Eine Geschichte, die du in jedem Bewerbungsgespräch erzählen kannst, egal ob du am Ende gründest oder nicht Erfahrung, für die du im Angestelltenverhältnis oft viele Jahre brauchst: Verantwortung für das Ganze, Entscheidungen ohne Vorlage, direkter Kontakt zu Kund:innen Ein Netzwerk aus Gründer:innen, Förderer:innen und Impact-Organisationen Kostenlose Teilnahme an einem achtmonatigen Gründungsprogramm, finanziert vom Bundesministerium für Wirtschaft und Energie und der Europäischen Union über den Europäischen Sozialfonds Plus Eine Kohorte von 15 bis 20 Gründer:innen, mit denen du dich austauschst So geht es weiter Gut zu wissen: Die Teilnahme ist unbezahlt und kostenlos, du wirst nicht angestellt. Das Programm läuft online, mit drei Präsenztagen in Berlin. So läuft es: Klick auf „Bewerben“ und schreib uns in zwei, drei Sätzen, was deine Idee ist. Klicke einfach auf den Bewerben-Button auf dieser Seite, um deine Idee einzureichen. Die Programmbewerbung läuft bis zum 31.01.2027. Brauchst du Unterstützung bei der Bewerbung, zum Beispiel wegen einer Beeinträchtigung, schreib uns über die Nachrichtenfunktion. WE venture wird im Programm „Nachhaltig wirken“ vom Bundesministerium für Wirtschaft und Energie und der Europäischen Union über den Europäischen Sozialfonds Plus gefördert. Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "directors",
+      "chief executives"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/we-venture/grunderin-im-inkubator-fur-klima-und-gemeinwohl-berlin-296089",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-8b8ec152ac3b",
+    "title": "Freelancer als Kundenberater (m/w/d) EU & NON EU gesucht - 100 % Remote",
+    "company": "hey contact heroes GmbH",
+    "location": "Hamburg",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Du möchtest von überall auf der Welt arbeiten und dabei flexibel bleiben? - Dann bist du bei uns genau richtig! Wir suchen talentierte und motivierte Freelancer, die außerhalb der EU leben und arbeiten möchten! Wir gehören zu den führenden Anbietern für innovative Kundenservice-Lösungen über alle Kanäle. Egal ob Inbound, Outbound oder Backoffice, wir bieten unseren Auftraggebern professionelle und individuelle Lösungen, rund um die Uhr , an 365 Tagen im Jahr. Als Unternehmen legen wir großen Wert auf eine positive und kooperative Zusammenarbeit mit unseren Partnern/Freelancern. Wir glauben fest daran, dass zufriedene Partner (Freelancer) die Basis für unseren Erfolg sind. Deshalb bieten wir unseren Freelancern nicht nur spannende Projekte und flexible Arbeitszeiten, sondern auch eine faire Bezahlung und die Möglichkeit, sich kontinuierlich weiterzuentwickeln. Und wir wachsen weiter, deshalb suchen wir Unterstützung. Du wohnst innerhalb oder außerhalb der EU und hast bereits Erfahrung als Freelancer im Kundenservice? Dann bist Du bei uns richtig! Aufgaben Deine Aufgabe: Annahme und möglichst fallabschließende Bearbeitung eingehender Anrufe, Professionelle und serviceorientierte Kommunikation mit den Kunden, Erfassung und Dokumentation der Kundenanliegen im CRM-System, Sicherstellung einer hohen Servicequalität und Kundenzufriedenheit. Qualifikation Dein Profil: Du verfügst über Erfahrungen im Kundenservice, Du beherrscht Deutsch auf dem Niveau C1/C2 (nachweisbar), Du bist in der Lage als Freelancer Rechnungen zu stellen, Du arbeitest selbständig und bist zuverlässig, Du hast einen zuverlässigen Internetzugang und eigene Hardware, Du wohnst innerhalb oder außerhalb der EU (nicht Deutschland) Benefits Unser Angebot: Flexibles Arbeiten von überall auf der Welt, Spannende Projekte in einem dynamischen Arbeitsumfeld, Faire Vergütung und pünktliche Bezahlung, Kontinuierliche Weiterentwicklungsmöglichkeiten, Unterstützung und Betreuung durch unser erfahrenes Team. Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "customer service"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/freelancer-als-kundenberater-eu-non-eu-gesucht-100-remote-hamburg-491312",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-94d63f4c4a2d",
+    "title": "Founding Engineer @ AI Legal Tech (m/f/d)",
+    "company": "Polara",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About us We’re a team of serial entrepreneurs who have built and scaled companies before and we’re starting again. Our next venture tackles a problem every founder knows: protecting your brand is slow, expensive and confusing. We combine smart technology with real trademark expertise to make it simple. As the company is currently in stealth, we'll share more information during our first call. We’re at the very beginning, and that’s exactly why we’re looking for you: someone who wants to build a AI-product from day one, side by side with founders who’ve done it before. What you’ll do As our right hand, you’ll work on whatever matters most right now. In the first months, that includes: Development: You lead the development of our AI Brand Engine and platform, from the first line of code to production. Roadmap: You own the roadmap for our global features and decide with us what gets built next. Architecture: You choose the tech stack and set up the infrastructure, data pipelines and engineering standards that will carry us through scale. AI & Search: You build the models and pipelines behind trademark search, similarity checks and monitoring, using LLMs, embeddings and official registry data. Integrations: You connect our platform to trademark offices and registries worldwide (e.g. EUIPO, WIPO, USPTO) and automate filings end to end. Customers & Team: You talk to customers and trademark experts to turn real problems into product, and you help hire and lead our first engineers. What you bring 3+ years of hands-on software engineering experience, ideally in a startup or scale-up where you shipped products end to end Strong full-stack skills: you're comfortable building backend services, APIs and a clean, modern frontend (e.g. TypeScript, Python, React or similar) Practical experience building with LLMs and AI: prompting, retrieval (RAG), embeddings, evaluations and getting AI features reliably into production Solid grounding in cloud infrastructure, databases and data pipelines, and the judgment to keep things simple until they need to scale A strong bias for action: you ship fast, iterate with real users and don't wait for perfect specs Ownership mindset and structured thinking: you can switch between architecture decisions and fixing a bug in the same hour Excellent communication skills in English, and you enjoy talking to customers and translating their problems into product The ambition to build and lead an engineering team, and maybe found a company yourself one day What we offer Direct partnership from serial founders: you’ll be in every important conversation Real ownership from day one, with responsibility that grows as fast as you do Meaningful equity package A clear path to a leadership role as the company grows Flexible working and a small team with short decision paths Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "software development"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/polara/founding-engineer-at-ai-legal-tech-berlin-327121",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-87b39df5c0f0",
+    "title": "AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
+    "company": "Millibar Technologies",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Millibar Technologies Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities. What you'll do Support the founder & team with research, preparing documents and organizing projects Set up and improve AI workflows and automations for daily operations (CRM, docs, content, research) Keep our workspace in order: Notion knowledge base, task tracking, etc Research and test new AI tools and report what's worth using Help with partnerships and event preparation Who we're looking for Based in Berlin, or able to join us on-site regularly Curious about AI and already working with AI workflows or automation platforms Organized and reliable, and you follow through on what you start Good communication skills in English (German is an advantage) First-hand diving experience is required Plus Diving certifications from any training agency are highly valued; no specific agency or certification level is required. What we offer Guidance: regular one-to-one time with the founder, briefings and feedback on your work Tools: access to the AI and productivity tools we use every day Practical experience applying AI to real business challenges A view across the whole startup: product, marketing, partnerships, funding An opportunity to grow with us. As Millibar develops, we hope to create positions for people who've shown what they can do Flexible hours, a hybrid setup, and an internship certificate and reference Format Voluntary internship ( freiwilliges Praktikum ) of up to 3 months. Unpaid. If your studies require a mandatory internship (Pflichtpraktikum), you're welcome to apply too. Millibar is an equal opportunity employer. We welcome applications from everyone, regardless of gender, age, origin, religion, disability, sexual orientation or background. Diving should be open to everyone, and so should our team. Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "data scientist"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-062a39377fa4",
+    "title": "Werkstudent Online Events & Support - remote (m/w/d)",
+    "company": "meetyoo conferencing GmbH",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Teilzeit / Werkstudent (Remote & Berlin-Mitte) Die meetyoo conferencing GmbH ist professioneller Anbieter für Webcasts, virtuelle Events und Telefonkonferenzen. Über 3.000 Kunden aller Größenordnungen und Branchen setzen auf unsere Lösungen. Vom Berliner Office bis auf die globalen Bildschirme unserer Kunden: Zur Unterstützung unseres Operations-Teams suchen wir ab sofort einen technikaffinen und kommunikationsstarken Werkstudenten (m/w/d). Aufgaben Als Teil unseres Customer Success Teams bist du der Regisseur im Hintergrund und das freundliche Gesicht für unsere Kunden. Du verbindest technisches Verständnis mit Service-Mentalität. Webcast & Event Operations: Du sorgst für den reibungslosen technischen Ablauf der Webcasts und Streams. Du richtest Plattformen ein, strukturierst Audio-Events und erstellst Accounts für Kunden. Speaker Enablement & Training: Du führst Kick-Off-Calls und technische Trainings mit Speakern durch. Du nimmst ihnen die Nervosität, erklärst unser Tool und stellst sicher, dass Bild und Ton perfekt sitzen. Live-Support & Regie: Während der Live-Session überwachst du den Webcast, steuerst die Regie und hilfst kompetent und ruhig bei technischen Herausforderungen (z. B. Einwahlprobleme der Speaker). Customer Service: Du bist verantwortlich für die Beantwortung von Servicefragen rund um das Thema Webcast per E-Mail und Telefon. Gemeinsam mit dem Projektmanager berätst du den Kunden zur optimalen Umsetzung. Content Finishing: Nach dem Event betreust du die Nachbereitung. Du beschneidest Live-Beiträge (einfacher Schnitt), setzt diese \"On-Demand\" und optimierst so den Service für die Zuschauer. Projekt-Support: Du unterstützt das Event-Team bei größeren Projekten, Webcast-Serien und technischen Anforderungen und trägst aktiv zur Kundenzufriedenheit bei. Qualifikation Wir suchen keine reinen Informatiker, aber digital affine Personen, die Technik verstehen und Menschen mögen. Status: Du bist immatrikulierter Student (m/w/d) und hast noch mindestens 12 Monate Zeit für uns. Digital Mindset: Du hast keine Angst vor neuer Software. Begriffe wie Streaming, Bandbreite, Browser-Settings oder Cloud-Tools sind für dich kein Neuland. Kommunikationstalent: Du bist ein kompetenter und freundlicher Ansprechpartner. Du kannst komplexe technische Dinge einfach erklären – auf fließendem Deutsch und gutem Englisch. Service-Orientierung: Auch wenn es live mal stressig wird, bleibst du ruhig und lösungsorientiert. Du hast Spaß daran, Kunden und Speakern zu helfen. Sorgfalt: Du arbeitest strukturiert, besonders beim Anlegen von User-Accounts und Event-Daten. Standort: Dein Lebensmittelpunkt ist Berlin oder Umgebung (für unsere Hybrid-Kultur). Benefits WIR BIETEN Impact: Du kochst keinen Kaffee, sondern steuerst digitale Events für namhafte globale Kunden. Du übernimmst echte Verantwortung im operativen Geschäft. Team: Ein internationales Team, Duz-Kultur vom Praktikanten bis zum CEO und ein Umfeld, in dem Fragen immer willkommen sind. Echte AI-First-Kultur: Auch als Werkstudent bekommst du Zugang zu Top-Tier-KI-Tools. Wir ermutigen dich, diese zu nutzen, um deine Arbeit effizienter zu gestalten und Neues zu lernen. Ausstattung: Wir stellen dir hochwertige Hardware (Laptop, Headset etc.) zur Verfügung, damit du professionell arbeiten kannst. Flexibilität & Studium: Deine Uni geht vor. Wir bieten flexible Arbeitszeiten, die sich mit deinem Vorlesungsplan vereinbaren lassen. Remote-Culture \"with Purpose\": Wir leben Digital First. Du musst nicht \"aus Pflicht\" allein im Büro sitzen. Wir arbeiten viel remote, schätzen aber den persönlichen Austausch: Für Onboardings, Team-Meetings oder gemeinsame Events treffen wir uns gerne in unserem Office in Berlin-Mitte (oder Mannheim). Ein Anschreiben brauchen wir nicht. Schreib uns bitte nur kurz dein mögliches Startdatum dazu. Fertig. MEETYOO steht für Vielfalt und Inklusion: Wir freuen uns über Bewerber jeglicher Herkunft, Religion, Nationalität, Hautfarbe, sexueller Identität oder Behinderung. Was für uns zählt, sind Deine fachliche Eignung und Deine Persönlichkeit. Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "customer service"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/meetyoo-conferencing-gmbh/werkstudent-online-events-support-remote-berlin-104100",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-726a0af42f7f",
+    "title": "Social Media Intern (f/m/d) - voluntary internship, up to 3 months",
+    "company": "Millibar Technologies",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Millibar Technologies Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities. What you will do You will shape and execute our social media presence across multiple platforms, engaging with diving communities and industry professionals. Prepare and adapt social posts, captions and simple visual assets for Instagram, LinkedIn and Facebook Create and edit short videos and reels, including subtitles and platform-specific formats Help plan the content calendar and schedule approved posts Support campaigns and project launches, keeping our voice consistent across channels Monitor engagement metrics and respond to community interactions Coordinate with team members to align social campaigns with company product launches Who we're looking for Based in Berlin, or able to join us on-site regularly Interest in social media, communication and digital content, with examples of personal, academic or professional work Basic ability to create visual content and edit short videos, plus willingness to learn Clear written communication, organisation and reliable follow-through Clear English (German is a plus) Plus First-hand diving experience Diving certifications from any educational or training agency are highly valued; no specific agency or certification level is required. What we offer Guidance: regular one-to-one time with the founder, clear briefings and feedback on your work Tools: access to the content, design and AI tools we use every day Real portfolio pieces: campaigns, videos and launches you can show A dynamic early-stage startup working on impact topics and a vertical business in the diving industry A chance to grow with us. This is a voluntary internship, but as Millibar grows, we'd like to turn internships into positions for people who've shown what they can do Flexible hours, a hybrid setup, and an internship certificate and reference Format Voluntary internship ( freiwilliges Praktikum ) of up to 3 months. Unpaid. If your studies require a mandatory internship (Pflichtpraktikum), you're welcome to apply too. Millibar is an equal opportunity employer. We welcome applications from everyone, regardless of gender, age, origin, religion, disability, sexual orientation or background. Diving should be open to everyone, and so should our team. Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "social media manager"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/social-media-intern-voluntary-internship-up-to-3-months-berlin-268790",
     "date_posted": null
   }
 ]
