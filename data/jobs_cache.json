@@ -1,179 +1,740 @@
 [
   {
-    "id": "jobicy-493ab92a961b",
-    "title": "Mechanical II",
-    "company": "CannonDesign",
+    "id": "jobicy-b54baa49167c",
+    "title": "Senior Software Engineer, Cloud Infrastructure / SRE",
+    "company": "Oscar",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. Candidates must be located in or near a CannonDesign office. ABOUT THE ROLE You will be a member of our multi-disciplinary team and will work under the direction of a licensed engineer. Projects may&hellip;",
+    "description": "Hi, we're Oscar. We're hiring a Senior Software Engineer, Cloud Infrastructure / SRE to join our Engineering team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would&hellip;",
     "required_skills": [
-      "software engineering"
+      "devops & infrastructure"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172161-mechanical-ii",
+    "url": "https://jobicy.com/jobs/172228-senior-software-engineer-cloud-infrastructure-sre",
     "date_posted": "2026-12-27"
   },
   {
-    "id": "jobicy-482e05099bda",
-    "title": "Director of Innovation, New Ventures",
-    "company": "Bobbie",
+    "id": "jobicy-f96942c26797",
+    "title": "Customer Success Architect",
+    "company": "GitLab",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "About Bobbie Bobbie makes European-style organic infant formula manufactured end-to-end in the U.S., because we believe every parent deserves to feed their baby with confidence, without judgment and without compromise. No mystery ingredients. No shortcuts. Just clean, thoughtfully made formula that parents can trust. But Bobbie has never been just a formula company. When the&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172160-director-of-innovation-new-ventures-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-c05176c4edb5",
-    "title": "Risk Program Manager",
-    "company": "Boulevard",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who is Boulevard? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most. Before launching in 2016, our founders spent months interviewing salon managers and working behind front desks to understand their pain points so we&hellip;",
-    "required_skills": [
-      "legal & compliance"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172159-risk-program-manager",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-448d363d60f2",
-    "title": "Digital Product Design Lead",
-    "company": "Bobbie",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Bobbie Bobbie makes European-style organic infant formula manufactured end-to-end in the U.S., because we believe every parent deserves to feed their baby with confidence, without judgment and without compromise. No mystery ingredients. No shortcuts. Just clean, thoughtfully made formula that parents can trust. But Bobbie has never been just a formula company. When the&hellip;",
-    "required_skills": [
-      "web, ui & ux design"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172157-digital-product-design-lead-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-e4850de28feb",
-    "title": "Personal Lines Account Manager",
-    "company": "IMA Financial Group",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "What We Have to Offer: The Richards Group an IMA Company is looking for a highly motivated Account Manager to join our Personal Lines team. If you have strong interpersonal skills, a passion for building relationships, and a commitment to exceptional service, we’d love to hear from you! This position offers flexibility with the option&hellip;",
+    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
     "required_skills": [
       "customer support & success"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172156-personal-lines-account-manager-2",
+    "url": "https://jobicy.com/jobs/172226-customer-success-architect-4",
     "date_posted": "2026-12-27"
   },
   {
-    "id": "jobicy-28c63f441504",
-    "title": "Firm-wide Science and Tech Market Leader",
-    "company": "CannonDesign",
+    "id": "jobicy-22bdc51fa065",
+    "title": "Business Operations Lead",
+    "company": "ŌURA",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. This position may be filled anywhere in the United States with a preference to be filled in our Chicago, DC, Los Angeles or our St. Louis office. ABOUT THE ROLE Your role is focused&hellip;",
-    "required_skills": [
-      "business development"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172154-firm-wide-science-and-tech-market-leader",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-2755059602d4",
-    "title": "Account Manager",
-    "company": "Orennia",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Location: Texas, New York, California, Chicago or US RemotePosition Type: Full time, salariedReports to: Chief Commercial Officer About Orennia Orennia provides an all-in-one platform for accurate data, predictive analytics and actionable insights across the energy transition. We drive faster capital allocation decisions and help our clients maximize returns across the solar, wind, storage, power, RNG,&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172153-account-manager-30",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-08cd060214c1",
-    "title": "National Real Estate Practice Leader",
-    "company": "IMA Financial Group",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "The National Real Estate Practice Leader is responsible for advancing IMA’s national presence, growth, and expertise across the real estate industry. This leader brings deep knowledge of real estate risks, sophisticated carrier and market relationships, and a strategic mindset oriented around complex property portfolios, development activity, and evolving economic and regulatory conditions. The leader serves&hellip;",
+    "description": "Our mission at ŌURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights&hellip;",
     "required_skills": [
       "product & operations"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172151-national-real-estate-practice-leader-2",
+    "url": "https://jobicy.com/jobs/172225-business-operations-lead",
     "date_posted": "2026-12-27"
   },
   {
-    "id": "jobicy-c561bcfdef6c",
-    "title": "AI Engineer, Customer Experience",
-    "company": "Boulevard",
+    "id": "jobicy-a67b3fe71734",
+    "title": "Senior Product Manager, Member Coverage & Support",
+    "company": "Oscar",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Who is Boulevard? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most. Before launching in 2016, our founders spent months interviewing salon managers and working behind front desks to understand their pain points so we&hellip;",
+    "description": "Hi, we're Oscar. We're hiring a Senior Product Manager to join our Product. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves&hellip;",
     "required_skills": [
-      "software engineering"
+      "product & operations"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172150-ai-engineer-customer-experience",
+    "url": "https://jobicy.com/jobs/172224-senior-product-manager-member-coverage-support",
     "date_posted": "2026-12-27"
   },
   {
-    "id": "jobicy-a7b5db538d7f",
-    "title": "Account Executive - US, Remote",
-    "company": "Eleos Health",
+    "id": "jobicy-634544d30f2a",
+    "title": "Senior Vice President of Marketing",
+    "company": "Cobalt",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Who is Eleos Health? The people who deliver care in our communities and homes do some of the most important work in healthcare. But too often, theyʼre asked to spend their time navigating paperwork, administrative burden, and problems they only discover after something has already gone wrong. Eleos exists to change that. Weʼre building the&hellip;",
+    "description": "Our Story Setting the standard in Continuous Offensive Security Testing Cobalt was founded on a simple premise: traditional pentesting was broken. We pioneered pentesting as a service (PTaaS) to bring speed and transparency to a slow, siloed industry. Today, as the attack surface continues to expand across cloud infrastructure, APIs, and AI-powered applications, we’re defining&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172223-senior-vice-president-of-marketing",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-f61f2edabb7c",
+    "title": "Candidate Experience Specialist, Contractor (AMER)",
+    "company": "GitLab",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
+    "required_skills": [
+      "hr & recruiting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172222-candidate-experience-specialist-contractor-amer",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-3f1fbb45490a",
+    "title": "Business Manager, Product Pricing & Forecasting",
+    "company": "ŌURA",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Our mission at ŌURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights&hellip;",
+    "required_skills": [
+      "finance & accounting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172221-business-manager-product-pricing-forecasting",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-6637a12f0e50",
+    "title": "Senior Product Designer, Design Systems",
+    "company": "Oscar",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Hi, we're Oscar. We're hiring a Senior Product Designer to join our Product Design team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves&hellip;",
+    "required_skills": [
+      "web, ui & ux design"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172220-senior-product-designer-design-systems-2",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-cc020ba52c08",
+    "title": "Sr. Marketing Manager, Events",
+    "company": "Nex",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Nex is on a mission to help families rediscover the joy of movement. Created by parents for parents, Nex combines technology and play to deliver fun, social, and interactive experiences powered by natural body motion, encouraging kids and adults to move more, play more, and have fun together. Nex Playground, the company’s award-winning active play&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172219-sr-marketing-manager-events",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-4335005ec8d3",
+    "title": "Senior Accountant",
+    "company": "Eight Sleep",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Join the Sleep Fitness Movement At Eight Sleep, we’re on a mission to fuel human potential through optimal sleep. As the world’s first sleep fitness company, we’re redefining what it means to be well-rested and building the most advanced hardware, software, and AI technology to make it possible. Our products power peak mental, physical, and&hellip;",
+    "required_skills": [
+      "finance & accounting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172217-senior-accountant-17",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-2dcf9007ecf9",
+    "title": "Technical Recruiter - Specialized Eng",
+    "company": "Plaid",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people rely on to live a healthier financial life.&hellip;",
+    "required_skills": [
+      "hr & recruiting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172216-technical-recruiter-specialized-eng",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-2942d5c0425d",
+    "title": "Head of Sales Enablement",
+    "company": "brightwheel",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Our Mission and Opportunity Early education is one of the most important determinants of childhood outcomes, a critical support for working families, and a $175B market that remains underserved by modern technology. Brightwheel is the largest, fastest growing, and most loved platform in early ed, trusted by millions of educators and families every day. We&hellip;",
     "required_skills": [
       "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172149-account-executive-us-remote-2",
+    "url": "https://jobicy.com/jobs/172215-head-of-sales-enablement",
     "date_posted": "2026-12-27"
   },
   {
-    "id": "jobicy-65378d590ade",
-    "title": "Technical Director UK&I",
+    "id": "jobicy-7d33bde9ce35",
+    "title": "Founding Engineer",
+    "company": "3Y Health",
+    "location": "Canada",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About 3Y Health 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations team runs the back office for the clinics we partner with, including billing, insurance and compliance.&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172214-founding-engineer-3",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-b5885cda4dba",
+    "title": "HRIS Technical Administrator",
+    "company": "CAI",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Why this role Most HRIS roles keep the lights on. This one helps build the company. CAI, a technology consulting firm, grows through acquisitions, completing one or more every year and sometimes several at once. Each deal brings new colleagues, new countries and new HR systems. You will lead the HRIS side of every integration,&hellip;",
+    "required_skills": [
+      "hr & recruiting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172213-hris-technical-administrator",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-66487f2b69f2",
+    "title": "Sr. Contracts Manager - Renewable Energy",
+    "company": "SB Energy",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Do you want to work with high-caliber professionals in a dynamic and growing company? Are you entrepreneurial, hard-working, and collegial? Join us at SB Energy, a leading infrastructure company backed by SoftBank Group and Ares Infrastructure, pairing cutting-edge innovation with best-in-class execution. Our mission is to deliver reliable and secure data center and power infrastructure&hellip;",
+    "required_skills": [
+      "legal & compliance"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172212-sr-contracts-manager-renewable-energy-2",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-a59e2ddc8fad",
+    "title": "GTM Recruiter",
+    "company": "Plaid",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people rely on to live a healthier financial life.&hellip;",
+    "required_skills": [
+      "hr & recruiting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172211-gtm-recruiter-4",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-5ea6c5cc39d5",
+    "title": "Senior Manager/Director, Utility Relations",
+    "company": "Voltera Power",
+    "location": "Canada",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Our collective future depends on carbon-free transportation. To forge that future, Voltera develops, owns, and operates the infrastructure that enables companies to succeed at scale with zero-emission vehicles. We’re looking for innovative, people-first team members who understand that culture is critical in our effort to positively impact the world’s transition to a carbon-free transportation future.&hellip;",
+    "required_skills": [
+      "business development"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172210-senior-manager-director-utility-relations",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-726113ec274a",
+    "title": "Senior Manager, Finance & Strategy - Expansion",
+    "company": "brightwheel",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Our Mission and Opportunity Early education is one of the most important determinants of childhood outcomes, a critical support for working families, and a $175B market that remains underserved by modern technology. Brightwheel is the largest, fastest growing, and most loved platform in early ed, trusted by millions of educators and families every day. We&hellip;",
+    "required_skills": [
+      "finance & accounting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172209-senior-manager-finance-strategy-expansion",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-d6643e01c572",
+    "title": "Full Stack Engineer",
+    "company": "3Y Health",
+    "location": "Canada",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About 3Y Health 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations team runs the back office for the clinics we partner with, including billing, insurance and compliance.&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172207-full-stack-engineer-16",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-b53f9f5bd4d7",
+    "title": "Director of Client Engagement - Building Commissioning",
+    "company": "CAI",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "CAI Overview: Are You Ready? CAI is a professional services company established in 1996 that has grown year over year to nearly 800 people worldwide. For Mission Critical and regulated industries that need to deliver critical solutions in high-stakes environments, we provide accelerated operational readiness and unparalleled performance at the highest standard through our rigorous&hellip;",
+    "required_skills": [
+      "business development"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172205-director-of-client-engagement-building-commissioning",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-51f261042f91",
+    "title": "Account Executive, Commercial - NYC",
+    "company": "Zscaler",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172197-account-executive-commercial-nyc",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-fb0275fa652c",
+    "title": "General Manager, Communication, Media, Entertainment and Technology",
+    "company": "Toptal",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe, Toptal is the world’s largest fully remote workforce. We take the best elements of virtual teams and combine them&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172196-general-manager-communication-media-entertainment-and-technology-2",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-9c3cfd0e3827",
+    "title": "Senior Azure Platform / DevOps Engineer",
+    "company": "Makai Labs",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Senior Azure Platform / DevOps Engineer About Makai Makai uses best-in-class AI and data to solve real-world operational and strategic challenges at scale. We help businesses with enterprise automation, human-machine teaming, product design and development, and market intelligence. Until now, people have had to learn and adapt to software. Makai creates solutions that adapt to&hellip;",
+    "required_skills": [
+      "devops & infrastructure"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172195-senior-azure-platform-devops-engineer-2",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-76d81bb64a78",
+    "title": "Capacity Deployment Lead - Data Center Operations",
+    "company": "Anthropic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the&hellip;",
+    "required_skills": [
+      "project & program management"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172194-capacity-deployment-lead-data-center-operations",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-c740ad6a2208",
+    "title": "Account Executive, Commercial - Heartland",
+    "company": "Zscaler",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172193-account-executive-commercial-heartland",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-e3479bc3301e",
+    "title": "Enterprise Sales Executive, Healthcare and Life Sciences",
+    "company": "Toptal",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe, Toptal is the world’s largest fully remote workforce. We take the best elements of virtual teams and combine them&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172192-enterprise-sales-executive-healthcare-and-life-sciences",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-1c3189d82600",
+    "title": "Customer Solutions Director",
+    "company": "Cloudbeds",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172191-customer-solutions-director",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-c65d67434c7f",
+    "title": "AI Engineer",
+    "company": "Makai Labs",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "AI Engineer Who we are Makai Labs builds software that automates entire companies. We work across a diversified portfolio, which means our systems touch a wide range of domains, processes, and operational constraints. Our engineering team is small, senior, and high-output. We move fast, hold high standards, and trust each other to take ownership without&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172190-ai-engineer-10",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-2e6e85439491",
+    "title": "Autonomous Systems Security Engineer",
+    "company": "Anthropic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172189-autonomous-systems-security-engineer",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-9c6e8609200e",
+    "title": "Account Executive, Commercial - Chicago",
+    "company": "Zscaler",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172188-account-executive-commercial-chicago",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-270740d9813e",
+    "title": "Enterprise Sales Executive, Consumer Products and Services",
+    "company": "Toptal",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe, Toptal is the world’s largest fully remote workforce. We take the best elements of virtual teams and combine them&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172185-enterprise-sales-executive-consumer-products-and-services-2",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-47938ba5907d",
+    "title": "Sr Manager, Enterprise Data Platform & Governance",
+    "company": "Kestra Medical Technologies, Inc.",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "The Kestra team has over 400 years of experience in the external and internal cardiac medical device markets. The company was founded in 2014 by industry leaders inspired by the opportunity to unite modern wearable technologies with proven device therapies. Kestra’s solutions combine high quality and technical performance with a wearable design that provides the&hellip;",
+    "required_skills": [
+      "data science & analytics"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172183-sr-manager-enterprise-data-platform-governance-2",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-20e21139b608",
+    "title": "Account Executive - Northern California",
+    "company": "Dutchie",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Dutchie Founded in 2017, Dutchie is an all-in-one technology platform powering the cannabis industry with Point of Sale, E-commerce, Payments, and Loyalty &amp; Marketing. Through our technology, we’re helping cannabis businesses start, operate, and grow with confidence. With software that simplifies their operations, our customers can focus on what matters most—bringing the benefits of&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172182-account-executive-northern-california",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-32da7f4abdde",
+    "title": "Enterprise Sales Executive, Banking, Financial Services and Insurance",
+    "company": "Toptal",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe, Toptal is the world’s largest fully remote workforce. We take the best elements of virtual teams and combine them&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172181-enterprise-sales-executive-banking-financial-services-and-insurance-2",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-01e63bfeca5f",
+    "title": "Business Development Manager, Field Service",
+    "company": "Geotab",
+    "location": "Canada",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is advancing security, connecting commercial vehicles to&hellip;",
+    "required_skills": [
+      "business development"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172180-business-development-manager-field-service",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-b011f7874d48",
+    "title": "Sales Area Vice President (Northeast)",
+    "company": "Kestra Medical Technologies, Inc.",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "The Kestra team has over 400 years of experience in the external and internal cardiac medical device markets. The company was founded in 2014 by industry leaders inspired by the opportunity to unite modern wearable technologies with proven device therapies. Kestra’s solutions combine high quality and technical performance with a wearable design that provides the&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172178-sales-area-vice-president-northeast",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-30527ffeef84",
+    "title": "Account Executive, Illinois",
+    "company": "Dutchie",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Dutchie Founded in 2017, Dutchie is an all-in-one technology platform powering the cannabis industry with Point of Sale, E-commerce, Payments, and Loyalty &amp; Marketing. Through our technology, we’re helping cannabis businesses start, operate, and grow with confidence. With software that simplifies their operations, our customers can focus on what matters most—bringing the benefits of&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172177-account-executive-illinois-2",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-0030a70fe28c",
+    "title": "Enterprise Sales Development Representative",
+    "company": "Toptal",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe, Toptal is the world’s largest fully remote workforce. We take the best elements of virtual teams and combine them&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172176-enterprise-sales-development-representative-4",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-2f9ee0036d60",
+    "title": "Account Manager (Northland)",
+    "company": "Halter",
+    "location": "New Zealand",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no&hellip;",
+    "required_skills": [
+      "customer support & success"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172173-account-manager-northland-2",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-2dd51f080ce9",
+    "title": "Senior Hypervisor Engineer",
+    "company": "Nebius",
+    "location": "Europe",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172172-senior-hypervisor-engineer-3",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-df54869d0821",
+    "title": "Field Operations Team Lead",
+    "company": "Halter",
+    "location": "Australia",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172171-field-operations-team-lead-2",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-7dbfdbffdcb1",
+    "title": "Technical Sales Specialist (Electrical Market)",
     "company": "Ajax Systems",
-    "location": "Ireland,  UK",
+    "location": "France",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax product portfolio includes 280 devices for intrusion&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172170-technical-sales-specialist-electrical-market-3",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-cf66be76e9dd",
+    "title": "Technical Pre-Sales Engineer (Athens)",
+    "company": "Ajax Systems",
+    "location": "Greece",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax product portfolio includes 280 devices for intrusion&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172169-technical-pre-sales-engineer-athens",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-cd68c3739cb1",
+    "title": "Technical Manager (North)",
+    "company": "Ajax Systems",
+    "location": "UK",
     "remote": true,
     "location_restriction": null,
     "salary": null,
@@ -183,670 +744,109 @@
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172148-technical-director-uk-i",
+    "url": "https://jobicy.com/jobs/172168-technical-manager-north-2",
     "date_posted": "2026-12-27"
   },
   {
-    "id": "jobicy-84db5f13942f",
-    "title": "Senior Automation & Process Specialist (pooling)",
-    "company": "Thumbtack",
-    "location": "Philippines",
+    "id": "jobicy-c33a9dbca697",
+    "title": "Business Travel Consultant - Hebrew - Portugal",
+    "company": "TripActions",
+    "location": "Portugal",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urgent repairs, seasonal maintenance&hellip;",
+    "description": "Join Navan in Powering In-Person Connections with Relentless Innovation At Navan, our mission is to make travel seamless and empowering, so travelers can focus on being there, not getting there. Our Travel Experience team is at the heart of this mission! As a key member of our fast-growing Travel Experience team, you'll support our users’&hellip;",
+    "required_skills": [
+      "customer support & success"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172167-business-travel-consultant-hebrew-portugal-2",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-56186bc4c6a5",
+    "title": "Business Travel Consultant - English - Remote Portugal",
+    "company": "TripActions",
+    "location": "Portugal",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Join Navan in Powering In-Person Connections with Relentless Innovation At Navan, our mission is to make travel seamless and empowering, so travelers can focus on being there, not getting there. Our Travel Experience team is at the heart of this mission! As a key member of our fast-growing Travel Experience team, you'll support our users’&hellip;",
+    "required_skills": [
+      "customer support & success"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/172166-business-travel-consultant-english-remote-portugal-2",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "id": "jobicy-3d2c59d8383c",
+    "title": "Senior Insurance Product Manager, UK Market",
+    "company": "Lemonade",
+    "location": "UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "We're looking for a Senior Insurance Product Manager to help scale Lemonade's Home insurance in the UK. You'll own the product strategy and performance end to end, and rethink what a home policy should look like while keeping profitability, risk, and regulation front and center. You'll sit in Insurance Product and work closely with Actuarial,&hellip;",
     "required_skills": [
       "product & operations"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172146-senior-automation-process-specialist-pooling",
+    "url": "https://jobicy.com/jobs/172165-senior-insurance-product-manager-uk-market-4",
     "date_posted": "2026-12-27"
   },
   {
-    "id": "jobicy-e97bad580704",
-    "title": "Analyst - FRENCH speaking",
-    "company": "Cision",
+    "id": "jobicy-def6bfe211c2",
+    "title": "Complaints Specialist, UK",
+    "company": "Lemonade",
     "location": "UK",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "At Cision, we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all while making meaningful contributions to the brands we&hellip;",
+    "description": "We're looking for a Complaints Specialist to help us get every UK Buildings and Contents complaint right, and to make sure customers can see why. You'll sit in our UK Home complaints team, review claims decisions with fresh eyes, and fix what's behind the problems you find. Your work shapes how fair and transparent insurance&hellip;",
     "required_skills": [
-      "data science & analytics"
+      "legal & compliance"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172145-analyst-french-speaking-2",
+    "url": "https://jobicy.com/jobs/172164-complaints-specialist-uk-4",
     "date_posted": "2026-12-27"
   },
   {
-    "id": "jobicy-bd5209363a08",
-    "title": "Strategic Sales Director, EMEA",
-    "company": "Cresta",
-    "location": "UK",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172144-strategic-sales-director-emea-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-d60fe84fd884",
-    "title": "Strategic Account Executive, Iberia",
-    "company": "Cresta",
-    "location": "Spain",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172143-strategic-account-executive-iberia-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-f05a210eb010",
-    "title": "EMEA Marketing Manager",
-    "company": "Cresta",
-    "location": "Spain,  UK",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
-    "required_skills": [
-      "marketing & sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172142-emea-marketing-manager-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-46752d79a275",
-    "title": "HR Operations Executive",
-    "company": "BJAK",
-    "location": "Singapore",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-    "required_skills": [
-      "hr & recruiting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172141-hr-operations-executive",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-a6593c354762",
-    "title": "People Operations Coordinator",
-    "company": "BJAK",
-    "location": "China",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-    "required_skills": [
-      "hr & recruiting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172140-people-operations-coordinator-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-4f04c24d96b3",
-    "title": "People Operations Associate - Regional",
-    "company": "BJAK",
-    "location": "China",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-    "required_skills": [
-      "hr & recruiting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172139-people-operations-associate-regional",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-99366b06e5e7",
-    "title": "People Operations Specialist - Regional",
-    "company": "BJAK",
-    "location": "Hong Kong",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-    "required_skills": [
-      "hr & recruiting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172138-people-operations-specialist-regional",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-a3947431eacb",
-    "title": "Customer Success Manager",
-    "company": "Thinkific",
-    "location": "Canada",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who we are ⬇️ Thinkific (TSX:THNC) is an award-winning learning commerce platform built for scale. By bringing together community, courses, and content with commerce, we power transformative learning experiences and give businesses everything they need to grow their revenue — all from one AI-powered platform. So far, our customers have generated over $3.7 billion in&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172136-customer-success-manager-77",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-d31d547264e0",
-    "title": "Member of Technical Staff - Security Eng.",
-    "company": "Prime Intellect",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Own Your Intelligence Prime Intellect is building the open superintelligence stack: the infrastructure frontier AI labs build internally, made available to every ambitious AI team. We believe every company should own the entire process of building and improving its models. Teams working in scientific discovery, chip design, finance, and other specialized domains know their problems&hellip;",
-    "required_skills": [
-      "cybersecurity"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172135-member-of-technical-staff-security-eng",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-4f30baee7e80",
-    "title": "Account Director",
-    "company": "Orennia",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Location: Texas, New York, California, Chicago or US RemotePosition Type: Full time, salariedReports to: Chief Commercial Officer About Orennia Orennia provides an all-in-one platform for accurate data, predictive analytics and actionable insights across the energy transition. We drive faster capital allocation decisions and help our clients maximize returns across the solar, wind, storage, power, RNG,&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172134-account-director-5",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-7f1ff77222ca",
-    "title": "Solutions Engineer",
-    "company": "Neo4j",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Neo4j: Neo4j is the graph intelligence platform that transforms data into knowledge to power the next generation of intelligent applications and AI systems. It includes enterprise-ready knowledge graphs for accurate, explainable, and governed AI; the most comprehensive, trusted, and easy-to-deploy graph capabilities across any environment and data source; and an unmatched ecosystem trusted by&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172133-solutions-engineer-10",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-7941dd2de884",
-    "title": "Sr. Site Reliability Engineer",
-    "company": "Serve Robotics",
-    "location": "Canada,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Serve Robotics, we’re reimagining how things move in cities. Our personable sidewalk robot is our vision for the future. It’s designed to take deliveries away from congested streets, make deliveries available to more people, and benefit local businesses. The Serve fleet has been delighting merchants, customers, and pedestrians along the way in Los Angeles,&hellip;",
-    "required_skills": [
-      "devops & infrastructure"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172131-sr-site-reliability-engineer-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-651b7de14143",
-    "title": "Lead Engineer (US)",
-    "company": "BJAK",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172130-lead-engineer-us",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-145c9df751a8",
-    "title": "Freelance Motion Designer",
-    "company": "HUSH",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Role: Freelance Motion Designer Level: Mid-level Supervisor: Art Director/Design Director Who we are: We are a team of Proactive, Respectful, Communicative, Candid and Curious leaders seeking new team members who share our values. We are world-class experience designers, technologists, strategic thinkers and creators assembled to develop global design projects for adventurous, industry-changing Fortune 500 companies.&hellip;",
-    "required_skills": [
-      "creative & design"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172129-freelance-motion-designer",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-d48f9fde87e2",
-    "title": "Account Executive",
-    "company": "Thinkific",
-    "location": "Canada",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who we are ⬇️ Thinkific (TSX:THNC) is an award-winning learning commerce platform built for scale. By bringing together community, courses, and content with commerce, we power transformative learning experiences and give businesses everything they need to grow their revenue — all from one AI-powered platform. So far, our customers have generated over $3.7 billion in&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172128-account-executive-51",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-13afaf9a601f",
-    "title": "Strategic Partnerships",
-    "company": "Abby Care",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Abby Care: Powering the future of care at home for all of America. Abby Care is building the leading AI-native platform for family-led care. America is facing a growing care crisis. Millions more people need care at home than ever. Over 50 million family caregivers support loved ones without the tools, training, or recognition&hellip;",
-    "required_skills": [
-      "business development"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172127-strategic-partnerships-3",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-f0831c251f85",
-    "title": "Research Engineer - RL Infrastructure",
-    "company": "Prime Intellect",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Own Your Intelligence Prime Intellect is building the open superintelligence stack: the infrastructure frontier AI labs build internally, made available to every ambitious AI team. We believe every company should own the entire process of building and improving its models. Teams working in scientific discovery, chip design, finance, and other specialized domains know their problems&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172126-research-engineer-rl-infrastructure",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-685b0d8cffe4",
-    "title": "Senior Technical Account Manager (EMEA)",
-    "company": "ClickUp",
-    "location": "Ireland,  UK",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172125-senior-technical-account-manager-emea-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-51e89a9d6800",
-    "title": "Strategic Account Executive Netherlands",
-    "company": "GitLab",
-    "location": "Netherlands",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172124-strategic-account-executive-netherlands-3",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-68c25e119097",
-    "title": "Senior Solutions Architect (Singapore)",
-    "company": "GitLab",
-    "location": "Singapore",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172123-senior-solutions-architect-singapore-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-1f8fd460cf57",
-    "title": "Senior Solutions Architect",
-    "company": "GitLab",
-    "location": "South Korea",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172122-senior-solutions-architect-6",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-20f15c590f10",
-    "title": "Senior Professional Services Engineer, Japan",
-    "company": "GitLab",
-    "location": "Japan",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
-    "required_skills": [
-      "devops & infrastructure"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172121-senior-professional-services-engineer-japan-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-2a100806967f",
-    "title": "Major Account Executive, UK Public Sector",
-    "company": "GitLab",
-    "location": "UK",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172120-major-account-executive-uk-public-sector-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-8a07daf65e20",
-    "title": "Major Account Executive",
-    "company": "GitLab",
-    "location": "Germany",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172119-major-account-executive-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-e352fc066dbf",
-    "title": "Lead Customer Advocacy Manager, APJ",
-    "company": "GitLab",
-    "location": "Australia,  Singapore",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
-    "required_skills": [
-      "marketing & sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172118-lead-customer-advocacy-manager-apj-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-eeace4ba52af",
-    "title": "Strategic Account Executive (DACH)",
-    "company": "Datadog",
-    "location": "Austria,  Germany,  Poland",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Our Strategic Account Executives target and close new business with Datadog’s largest, most strategic customers and prospects. In this role you’ll be focused on uncovering the pain points organizations face as they operate in or migrate to a cloud environment at scale as well as delivering the appropriate Datadog solution. At Datadog, we place value&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172117-strategic-account-executive-dach-3",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-b771a05a9161",
-    "title": "Field CTO",
-    "company": "GitLab",
-    "location": "Australia,  Singapore",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172116-field-cto-3",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-2b7ed0cdcd74",
-    "title": "Head of Finance",
-    "company": "BJAK",
-    "location": "Hong Kong",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-    "required_skills": [
-      "finance & accounting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172115-head-of-finance-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-88422c7a51c0",
-    "title": "Incident Escalations Manager",
-    "company": "Ping Identity",
-    "location": "UK",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They&hellip;",
-    "required_skills": [
-      "cybersecurity"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172114-incident-escalations-manager-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-2ada827d1cf2",
-    "title": "Senior Technical Program Manager",
-    "company": "Armada",
-    "location": "Norway",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Armada Armada is the Sovereign AI Infrastructure company. AI is the fastest-moving technology in human history, yet it still runs on a centralized infrastructure model built for a different era: a few massive campuses that take years to build and are rented from providers, networks and jurisdictions you don't control. The Armada Sovereign AI&hellip;",
-    "required_skills": [
-      "project & program management"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172113-senior-technical-program-manager-3",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-19a37e610e2d",
-    "title": "Business Unit Head, Vietnam",
-    "company": "BJAK",
-    "location": "Vietnam",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172112-business-unit-head-vietnam",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-275dc40cd5eb",
-    "title": "Director, Sales Engineering (Southern Europe)",
-    "company": "Ping Identity",
-    "location": "France",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172111-director-sales-engineering-southern-europe-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-fc9254d06b2e",
-    "title": "Community Field Strategist- UK",
-    "company": "Huntress",
-    "location": "UK",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber&hellip;",
-    "required_skills": [
-      "business development"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172110-community-field-strategist-uk-3",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-3d70c65bcc71",
-    "title": "Security Engineer, Offensive Security",
-    "company": "Dropbox",
-    "location": "Mexico",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Role Description As an Offensive Security Engineer within Dropbox Security, you will investigate how attackers could compromise our products and infrastructure, including AI-enabled applications and agentic systems. You will help identify meaningful attack paths and improve the controls intended to prevent, detect or contain them. This is a hands-on offensive security and threat research role&hellip;",
-    "required_skills": [
-      "cybersecurity"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172109-security-engineer-offensive-security-3",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-f97d7f8f70e6",
-    "title": "Account Manager (Remote - Mexico)",
-    "company": "Housecall Pro",
-    "location": "Mexico",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Why Housecall Pro? Help us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America’s 100 million homes. We’re all about the Pro, and dedicate our days to helping them streamline operations, scale their businesses,&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172108-account-manager-remote-mexico-2",
-    "date_posted": "2026-12-27"
-  },
-  {
-    "id": "jobicy-b2de9d957402",
-    "title": "Community Field Strategist - Ireland",
-    "company": "Huntress",
+    "id": "jobicy-15e0f048d9f5",
+    "title": "Staff Software Engineer - Revenue Intelligence",
+    "company": "Cloudbeds",
     "location": "Europe",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber&hellip;",
+    "description": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we&hellip;",
     "required_skills": [
-      "business development"
+      "software engineering"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172107-community-field-strategist-ireland-3",
+    "url": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2",
     "date_posted": "2026-12-27"
   },
   {
-    "id": "jobicy-ff88b71ecd90",
-    "title": "Accounting Manager",
-    "company": "Customer.io",
-    "location": "LATAM,  Canada,  USA",
+    "id": "jobicy-e2e369fd54e3",
+    "title": "Accounting Specialist - Thailand",
+    "company": "Cloudbeds",
+    "location": "Thailand",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "About Customer.io Over 9,000 companies — from scrappy startups to global brands — use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that people actually want to receive. We help teams send smarter, more relevant messages using real-time behavioral data. About the role Hi,&hellip;",
+    "description": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we&hellip;",
     "required_skills": [
       "finance & accounting"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/172106-accounting-manager-3",
+    "url": "https://jobicy.com/jobs/172162-accounting-specialist-thailand",
     "date_posted": "2026-12-27"
   },
   {
@@ -1183,6 +1183,146 @@
     "date_posted": "2026-11-29"
   },
   {
+    "id": "arbeitnow-118e85880e2d",
+    "title": "Senior Value Engineer - Public Sector",
+    "company": "celonis",
+    "location": "Remote",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI&#39;s operational blind spots into operational clarity. World&#39;s leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there&#39;s a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Help us build effective government in the age of AI.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;An effective government protects people, ensures security and delivers reliable public services. AI opens up new ways to fulfill this mission. Turning these opportunities into meaningful change together with public institutions is our mission at Celonis.&lt;/p&gt; &lt;p&gt;We are continuing to expand our Public Sector team for Germany, Austria and Switzerland. Our ambition is to fundamentally reshape how public authorities work, support decision-making and fulfill their public mandate. To achieve this, we combine Celonis’ experience in improving complex operations with Process Intelligence, the Celonis Context Model and modern AI technologies.&lt;/p&gt; &lt;p&gt;For the police, this means fulfilling their core mission: protecting people, ensuring security and maintaining their ability to respond effectively in complex situations. Together with our customers, we want to shape how information, people and AI work together in the future to support this mission effectively.&lt;/p&gt; &lt;p&gt;As a Senior Value Engineer, you play a central role in this effort. You combine strategic understanding, technological expertise and the ability to inspire people to explore new possibilities. You help shape the solutions we develop, how we demonstrate their value and how they contribute to a growing solution portfolio for the public sector.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Native-level German proficiency is required for this role. Candidates must be able to lead customer workshops, conduct executive presentations, and manage stakeholder interactions in German.&lt;/strong&gt;&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;Your role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Together with Sales, you take responsibility for the journey from the customer’s initial idea to demonstrated value. You act as a domain expert and technical advisor to our customers, connecting their objectives with the capabilities of the Celonis platform.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;The work you’ll do:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Discovery &amp;amp; Advanced AI Solutioning:&lt;/strong&gt; Act as the foremost Celonis product and domain positioning expert. Seamlessly translate deep domain expertise and complex customer requirements into flawless enterprise architecture. You will lead technical discovery to architect, prototype, and build bespoke, state-of-the-art AI solutions targeting nuanced operational pain points.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;AI Solution Development:&lt;/strong&gt; Lead the end-to-end execution of high-stakes Proof-of-Value (PoV) projects. Architect and deliver highly secure, scalable LLM/agent systems with advanced RAG, tools, and strict guardrails; integrating flawlessly with rigid enterprise data, identity, and compliance frameworks.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Value Selling &amp;amp; Realization:&lt;/strong&gt; Act as a trusted advisor, maintaining active involvement with strategic accounts to ensure programmatic value realization until agreed-upon value, massive adoption thresholds, and operational transformations are achieved.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Domain &amp;amp; Industry Specialization:&lt;/strong&gt; Leverage deep domain expertise combined with cross-system, AI-driven solutioning to architect industry-specific E2E solutions. You will codify this work into reusable methodology and globally scalable assets to accelerate time-to-value and mentor junior peers.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;The qualifications you need:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Executive-Facing Presales (5+ years):&lt;/strong&gt; Demonstrated experience independently owning the technical close and driving compelling AI transformation narratives. Requires a proven background in accountable PoV execution, complex ROI/TCO modeling, and showcasing the &quot;Art of the Possible&quot; by pitching visionary solutions to hidden problems—with a clear track record of driving projects all the way through to achieved value.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Domain &amp;amp; Industry Expertise:&lt;/strong&gt; Comprehensive knowledge of core operational workflows and industry landscapes (e.g., supply chain, finance). You can speak the language of C-suite executives and seamlessly connect complex, systemic bottlenecks to strategic AI solutions.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Software/Data Engineering:&lt;/strong&gt; Python proficiency, modular API design, creating reusable libraries, advanced SQL, and scalable data integration using ML/AI frameworks (PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face).&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Strong presentation skills&lt;/strong&gt; to both internal and external stakeholders (including executives), whether whiteboarding sessions or formal readouts and demos.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Degree:&lt;/strong&gt; Masters Degree in computer science, engineering, mathematics or related fields, or equivalent work experience preferred.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Native-level German language skills, with the ability to confidently engage German-speaking customers, facilitate workshops, and present to executive stakeholders.&lt;/strong&gt;&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;Experience in the public sector, particularly with police forces or security agencies, is a plus. Familiarity with the Celonis platform, Process Mining or the introduction of AI in larger organizations is also valuable.&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;What makes this role special&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;You will help shape an area where technological innovation is directly linked to societal responsibility. You will work on the core missions of public institutions while helping to define how Celonis supports these institutions in the future.&lt;/p&gt; &lt;p&gt;The experience you gain from individual customer projects will inform solutions and capabilities that we aim to make available to many more institutions. You will have the opportunity to contribute your own ideas, build areas of expertise and actively shape the development of our team.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;If you understand technology, communicate persuasively and want to help shape the future of public institutions, we look forward to meeting you.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;br&gt;&lt;br&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;What Celonis can offer you:&lt;/strong&gt;&lt;/p&gt; &lt;ul class=&quot;p-rich_text_list p-rich_text_list__bullet p-rich_text_list--nested&quot; data-stringify-type=&quot;unordered-list&quot; data-list-tree=&quot;true&quot; data-indent=&quot;0&quot; data-border=&quot;0&quot;&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Pioneer Innovation:&lt;/span&gt; Work with the global leader in Process Mining and the Process Intelligence Graph to shape the future of AI-driven business operations.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Ownership from Day 1:&lt;/span&gt; Every full-time &quot;Celonaut&quot; is an owner, receiving Restricted Stock Units (RSUs) and merit-based refresh grants.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Unrivaled Family Support:&lt;/span&gt; Benefit from our inclusive parental leave policy—24 weeks of fully paid leave for primary carers and 12 weeks for supporting carers, available from your first day of employment.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Work-Life Integration:&lt;/span&gt; Enjoy Unlimited PTO (in applicable regions) and generous PTO globally, as well as a flexible hybrid work model that balances remote focus with vibrant office collaboration.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Continuous Growth:&lt;/span&gt; Elevate your skills through our 70-20-10 learning framework, mentorship programs, and access to a dedicated learning platform.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Holistic Well-being:&lt;/span&gt; Prioritize your health with subsidized Wellhub memberships, mental health counseling, and dedicated &quot;Wellness Weeks&quot; that prioritize work/life balance.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Drive Sustainability:&lt;/span&gt; Participate in annual Impact Days, where you receive paid time off to volunteer for community and environmental causes with your local office, or virtually.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Global Inclusion &amp;amp; Belonging:&lt;/span&gt; Find community through our Inclusion Think Tank and participate in our annual Inclusion Days, ensuring every voice is heard and valued.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Value-Driven Impact:&lt;/span&gt; Join a mission-led organization where our core values—Live for Customer Value, The Best Team Wins, We Own It, and Earth Is Our Future—drive every decision.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;About Us:&lt;/strong&gt;&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;1264&quot;&gt;Celonis is the trusted platform to industrialize Enterprise AI, empowering organizations to analyze, design, and operate AI-driven processes. The Celonis Platform is powered by the Celonis Context Model, which combines process data, business knowledge, and intelligence to create a living digital twin of the enterprise that AI can understand — turning AI’s operational blind spots into operational clarity. Industry-leading companies around the world trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. Celonis is headquartered in Munich, Germany, and New York City, USA, with more than 20 offices worldwide.&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;1982&quot;&gt;Get familiar with the Celonis Process Intelligence Platform by watching this &lt;a class=&quot;_ymio1r31 _ypr0glyw _zcxs1o36 _mizu194a _1ah3dkaa _ra3xnqa1 _128mdkaa _1cvmnqa1 _4davt94y _4bfu18uv _1hms8stv _ajmmnqa1 _vchhusvi _kqswh2mm _ect4ttxp _2rkolb4i _syaz13af _1a3b18uv _4fpr8stv _5goinqa1 _f8pj13af _9oik18uv _1bnxglyw _jf4cnqa1 _30l313af _1nrm18uv _c2waglyw _1iohnqa1 _9h8h12zz _10531ra0 _1ien1ra0 _n0fx1ra0 _1vhv17z1&quot; href=&quot;https://www.youtube.com/watch?v=YR5oRJGhJYg&amp;amp;list=PLuVor-ZUD4pnM6G33C5D0tjXUvlTPYBRe&quot; data-renderer-mark=&quot;true&quot; data-is-router-link=&quot;false&quot; data-testid=&quot;link-with-safety&quot;&gt;video&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Celonis Inclusion Statement:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;At Celonis, we believe our people make us who we are and that “The Best Team Wins”. We know that the best teams are made up of people who bring different perspectives to the table. And when everyone feels included, able to speak up and knows their voice is heard - that&#39;s when creativity and innovation happen.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Your Privacy:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Any information you submit to Celonis as part of your application will be processed in accordance with Celonis’ &lt;a href=&quot;https://www.celonis.com/careers/candidate-notices&quot;&gt;Accessibility and Candidate Notices&lt;/a&gt;&lt;/p&gt; &lt;p&gt;By submitting this application, you confirm that you agree to the storing and processing of your personal data by Celonis as described in our &lt;a href=&quot;https://www.celonis.com/careers/privacy-notice/&quot;&gt;Privacy Notice for the Application and Hiring Process&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Use of Artificial Intelligence Tools&lt;/strong&gt;&lt;br&gt;&lt;br&gt;We rely on an artificial intelligence tool to match the information from your resume to the relevant Celonis job descriptions. This processing is limited to the information provided in your resume or in your candidate profile. The tool produces a match score per candidate for a role, suggests preliminary ranking, and provides recommendations.&lt;br&gt;&lt;br&gt;The tool is only used for support in parts of the job application process, including to facilitate the identification of the relevant Celonis Jobs for candidates and recruiters. All final decisions are made by hiring managers and the Celonis talent acquisition team. Hiring managers and HR specialists use this tool responsibly, are aware of the risk of potential bias, and are equipped to mitigate it.&lt;/p&gt; &lt;p&gt;Please be aware of common job offer scams, impersonators and frauds. Learn more &lt;a href=&quot;https://www.celonis.com/careers/fraud-alert/&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt; Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "value engineering"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-public-sector-227908",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-0fb077e30791",
+    "title": "Senior PreSales and Solution Consultant - Polizei / Bundeswehr",
+    "company": "celonis",
+    "location": "Remote",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI&#39;s operational blind spots into operational clarity. World&#39;s leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there&#39;s a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Help us build effective government in the age of AI.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;An effective government protects people, ensures security and delivers reliable public services. AI opens up new ways to fulfill this mission. Turning these opportunities into meaningful change together with public institutions is our mission at Celonis.&lt;/p&gt; &lt;p&gt;We are continuing to expand our Public Sector team for Germany, Austria and Switzerland. Our ambition is to fundamentally reshape how public authorities work, support decision-making and fulfill their public mandate. To achieve this, we combine Celonis’ experience in improving complex operations with Process Intelligence, the Celonis Context Model and modern AI technologies.&lt;/p&gt; &lt;p&gt;For the police, this means fulfilling their core mission: protecting people, ensuring security and maintaining their ability to respond effectively in complex situations. Together with our customers, we want to shape how information, people and AI work together in the future to support this mission effectively.&lt;/p&gt; &lt;p&gt;As a Senior PreSales and Solution Consultant (internal title: &lt;strong&gt;Senior Value Engineer&lt;/strong&gt;), you play a central role in this effort. You combine strategic understanding, technological expertise and the ability to inspire people to explore new possibilities. You help shape the solutions we develop, how we demonstrate their value and how they contribute to a growing solution portfolio for the public sector.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Native-level German proficiency is required for this role. Candidates must be able to lead customer workshops, conduct executive presentations, and manage stakeholder interactions in German.&lt;/strong&gt;&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;Your role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Together with Sales, you take responsibility for the journey from the customer’s initial idea to demonstrated value. You act as a domain expert and technical advisor to our customers, connecting their objectives with the capabilities of the Celonis platform.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;The work you’ll do:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Value Selling &amp;amp; Realization:&lt;/strong&gt; Uncover the real issues by peeling back layers of organizational complexity. Own the Outcome from first discovery through realized ROI for your process areas. Tell the Value Story by crafting powerful executive narratives and leading business value workshops.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Stakeholder Management:&lt;/strong&gt; Cultivate powerful executive sponsorship across core business units to champion transformation programs. Co-own change management with customer leaders and design CoE roadmaps that build self-sufficiency.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Program Management:&lt;/strong&gt; Steer Global Transformations across complex workstreams. Own and implement AI-driven account planning and AI-assisted project management. Automate executive governance (QBRs, SteerCos) with minimal manual friction.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Platform &amp;amp; AI Fluency:&lt;/strong&gt; Act as an AI-fluent operator, utilizing AI tools for rapid technical outputs while partnering with Applied Value Engineers for deep-dive solution builds. Champion platform adoption.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Scale Value &amp;amp; Innovation:&lt;/strong&gt; Build a strategic expansion roadmap embedding Celonis as a strategic platform to drive adoption. Provide feedback to R&amp;amp;D based on evolving customer use cases.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;The qualifications you need:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 5+ years of experience taking ownership of complex workstreams, process areas, and customer relationships in Value Engineering, Management/IT Consulting, or Pre-Sales.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;AI &amp;amp; Technical &amp;amp; Fluency:&lt;/strong&gt; Solid background in enterprise IT and business software (e.g., SAP, Workday, Salesforce, Oracle). You operate primarily as an AI-fluent operator, utilizing AI copilots to generate outputs and automations, avoiding heavy manual coding.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Builder Mentality:&lt;/strong&gt; Comfortable setting your own direction within an account team. Driven to &lt;em&gt;live for customer value&lt;/em&gt;, proactively hunting and ideating for highest-impact solutions.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Process Improvement &amp;amp; Value Realization:&lt;/strong&gt; Proven expertise in executing process improvements.&amp;nbsp;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Strategic Program &amp;amp; Stakeholder Management:&lt;/strong&gt; Demonstrated expertise orchestrating multi-region or business unit transformation programs. Expert at mobilizing VP/Director-level sponsorship.&amp;nbsp;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Degree:&lt;/strong&gt; Engineering, Computer Science, Mathematics, Business Analytics, or comparable technical degree or a Business/Economics degree paired with a technical minor&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Native-level or near-native German language skills, with the ability to confidently engage German-speaking customers, facilitate workshops, and present to executive stakeholders.&lt;/strong&gt;&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;Experience in the public sector, particularly with police forces or security agencies, is a plus. Familiarity with the Celonis platform, Process Mining or the introduction of AI in larger organizations is also valuable.&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;What makes this role special&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;You will help shape an area where technological innovation is directly linked to societal responsibility. You will work on the core missions of public institutions while helping to define how Celonis supports these institutions in the future.&lt;/p&gt; &lt;p&gt;The experience you gain from individual customer projects will inform solutions and capabilities that we aim to make available to many more institutions. You will have the opportunity to contribute your own ideas, build areas of expertise and actively shape the development of our team.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;If you understand technology, communicate persuasively and want to help shape the future of public institutions, we look forward to meeting you.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;br&gt;&lt;br&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;What Celonis can offer you:&lt;/strong&gt;&lt;/p&gt; &lt;ul class=&quot;p-rich_text_list p-rich_text_list__bullet p-rich_text_list--nested&quot; data-stringify-type=&quot;unordered-list&quot; data-list-tree=&quot;true&quot; data-indent=&quot;0&quot; data-border=&quot;0&quot;&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Pioneer Innovation:&lt;/span&gt; Work with the global leader in Process Mining and the Process Intelligence Graph to shape the future of AI-driven business operations.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Ownership from Day 1:&lt;/span&gt; Every full-time &quot;Celonaut&quot; is an owner, receiving Restricted Stock Units (RSUs) and merit-based refresh grants.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Unrivaled Family Support:&lt;/span&gt; Benefit from our inclusive parental leave policy—24 weeks of fully paid leave for primary carers and 12 weeks for supporting carers, available from your first day of employment.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Work-Life Integration:&lt;/span&gt; Enjoy Unlimited PTO (in applicable regions) and generous PTO globally, as well as a flexible hybrid work model that balances remote focus with vibrant office collaboration.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Continuous Growth:&lt;/span&gt; Elevate your skills through our 70-20-10 learning framework, mentorship programs, and access to a dedicated learning platform.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Holistic Well-being:&lt;/span&gt; Prioritize your health with subsidized Wellhub memberships, mental health counseling, and dedicated &quot;Wellness Weeks&quot; that prioritize work/life balance.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Drive Sustainability:&lt;/span&gt; Participate in annual Impact Days, where you receive paid time off to volunteer for community and environmental causes with your local office, or virtually.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Global Inclusion &amp;amp; Belonging:&lt;/span&gt; Find community through our Inclusion Think Tank and participate in our annual Inclusion Days, ensuring every voice is heard and valued.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Value-Driven Impact:&lt;/span&gt; Join a mission-led organization where our core values—Live for Customer Value, The Best Team Wins, We Own It, and Earth Is Our Future—drive every decision.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;About Us:&lt;/strong&gt;&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;1264&quot;&gt;Celonis is the trusted platform to industrialize Enterprise AI, empowering organizations to analyze, design, and operate AI-driven processes. The Celonis Platform is powered by the Celonis Context Model, which combines process data, business knowledge, and intelligence to create a living digital twin of the enterprise that AI can understand — turning AI’s operational blind spots into operational clarity. Industry-leading companies around the world trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. Celonis is headquartered in Munich, Germany, and New York City, USA, with more than 20 offices worldwide.&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;1982&quot;&gt;Get familiar with the Celonis Process Intelligence Platform by watching this &lt;a class=&quot;_ymio1r31 _ypr0glyw _zcxs1o36 _mizu194a _1ah3dkaa _ra3xnqa1 _128mdkaa _1cvmnqa1 _4davt94y _4bfu18uv _1hms8stv _ajmmnqa1 _vchhusvi _kqswh2mm _ect4ttxp _2rkolb4i _syaz13af _1a3b18uv _4fpr8stv _5goinqa1 _f8pj13af _9oik18uv _1bnxglyw _jf4cnqa1 _30l313af _1nrm18uv _c2waglyw _1iohnqa1 _9h8h12zz _10531ra0 _1ien1ra0 _n0fx1ra0 _1vhv17z1&quot; href=&quot;https://www.youtube.com/watch?v=YR5oRJGhJYg&amp;amp;list=PLuVor-ZUD4pnM6G33C5D0tjXUvlTPYBRe&quot; data-renderer-mark=&quot;true&quot; data-is-router-link=&quot;false&quot; data-testid=&quot;link-with-safety&quot;&gt;video&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Celonis Inclusion Statement:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;At Celonis, we believe our people make us who we are and that “The Best Team Wins”. We know that the best teams are made up of people who bring different perspectives to the table. And when everyone feels included, able to speak up and knows their voice is heard - that&#39;s when creativity and innovation happen.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Your Privacy:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Any information you submit to Celonis as part of your application will be processed in accordance with Celonis’ &lt;a href=&quot;https://www.celonis.com/careers/candidate-notices&quot;&gt;Accessibility and Candidate Notices&lt;/a&gt;&lt;/p&gt; &lt;p&gt;By submitting this application, you confirm that you agree to the storing and processing of your personal data by Celonis as described in our &lt;a href=&quot;https://www.celonis.com/careers/privacy-notice/&quot;&gt;Privacy Notice for the Application and Hiring Process&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Use of Artificial Intelligence Tools&lt;/strong&gt;&lt;br&gt;&lt;br&gt;We rely on an artificial intelligence tool to match the information from your resume to the relevant Celonis job descriptions. This processing is limited to the information provided in your resume or in your candidate profile. The tool produces a match score per candidate for a role, suggests preliminary ranking, and provides recommendations.&lt;br&gt;&lt;br&gt;The tool is only used for support in parts of the job application process, including to facilitate the identification of the relevant Celonis Jobs for candidates and recruiters. All final decisions are made by hiring managers and the Celonis talent acquisition team. Hiring managers and HR specialists use this tool responsibly, are aware of the risk of potential bias, and are equipped to mitigate it.&lt;/p&gt; &lt;p&gt;Please be aware of common job offer scams, impersonators and frauds. Learn more &lt;a href=&quot;https://www.celonis.com/careers/fraud-alert/&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt; Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "value engineering"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-presales-and-solution-consultant-polizei-bundeswehr-1307",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-f8d0c94190e0",
+    "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr",
+    "company": "celonis",
+    "location": "Remote",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI&#39;s operational blind spots into operational clarity. World&#39;s leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there&#39;s a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Help us build effective government in the age of AI.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;An effective government protects people, ensures security and delivers reliable public services. AI opens up new ways to fulfill this mission. Turning these opportunities into meaningful change together with public institutions is our mission at Celonis.&lt;/p&gt; &lt;p&gt;We are continuing to expand our Public Sector team for Germany, Austria and Switzerland. Our ambition is to fundamentally reshape how public authorities work, support decision-making and fulfill their public mandate. To achieve this, we combine Celonis’ experience in improving complex operations with Process Intelligence, the Celonis Context Model and modern AI technologies.&lt;/p&gt; &lt;p&gt;For the police, this means fulfilling their core mission: protecting people, ensuring security and maintaining their ability to respond effectively in complex situations. Together with our customers, we want to shape how information, people and AI work together in the future to support this mission effectively.&lt;/p&gt; &lt;p&gt;As a Senior Management &amp;amp; Technology Consultant (internal title: &lt;strong&gt;Senior Value Engineer&lt;/strong&gt;), you play a central role in this effort. You combine strategic understanding, technological expertise and the ability to inspire people to explore new possibilities. You help shape the solutions we develop, how we demonstrate their value and how they contribute to a growing solution portfolio for the public sector.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Native-level German proficiency is required for this role. Candidates must be able to lead customer workshops, conduct executive presentations, and manage stakeholder interactions in German.&lt;/strong&gt;&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;Your role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Together with Sales, you take responsibility for the journey from the customer’s initial idea to demonstrated value. You act as a domain expert and technical advisor to our customers, connecting their objectives with the capabilities of the Celonis platform.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;The work you’ll do:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Value Selling &amp;amp; Realization:&lt;/strong&gt; Uncover the real issues by peeling back layers of organizational complexity. Own the Outcome from first discovery through realized ROI for your process areas. Tell the Value Story by crafting powerful executive narratives and leading business value workshops.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Stakeholder Management:&lt;/strong&gt; Cultivate powerful executive sponsorship across core business units to champion transformation programs. Co-own change management with customer leaders and design CoE roadmaps that build self-sufficiency.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Program Management:&lt;/strong&gt; Steer Global Transformations across complex workstreams. Own and implement AI-driven account planning and AI-assisted project management. Automate executive governance (QBRs, SteerCos) with minimal manual friction.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Platform &amp;amp; AI Fluency:&lt;/strong&gt; Act as an AI-fluent operator, utilizing AI tools for rapid technical outputs while partnering with Applied Value Engineers for deep-dive solution builds. Champion platform adoption.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Scale Value &amp;amp; Innovation:&lt;/strong&gt; Build a strategic expansion roadmap embedding Celonis as a strategic platform to drive adoption. Provide feedback to R&amp;amp;D based on evolving customer use cases.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;The qualifications you need:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 5+ years of experience taking ownership of complex workstreams, process areas, and customer relationships in Value Engineering, Management/IT Consulting, or Pre-Sales.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;AI &amp;amp; Technical &amp;amp; Fluency:&lt;/strong&gt; Solid background in enterprise IT and business software (e.g., SAP, Workday, Salesforce, Oracle). You operate primarily as an AI-fluent operator, utilizing AI copilots to generate outputs and automations, avoiding heavy manual coding.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Builder Mentality:&lt;/strong&gt; Comfortable setting your own direction within an account team. Driven to &lt;em&gt;live for customer value&lt;/em&gt;, proactively hunting and ideating for highest-impact solutions.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Process Improvement &amp;amp; Value Realization:&lt;/strong&gt; Proven expertise in executing process improvements.&amp;nbsp;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Strategic Program &amp;amp; Stakeholder Management:&lt;/strong&gt; Demonstrated expertise orchestrating multi-region or business unit transformation programs. Expert at mobilizing VP/Director-level sponsorship.&amp;nbsp;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Degree:&lt;/strong&gt; Engineering, Computer Science, Mathematics, Business Analytics, or comparable technical degree or a Business/Economics degree paired with a technical minor&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Native-level or near-native German language skills, with the ability to confidently engage German-speaking customers, facilitate workshops, and present to executive stakeholders.&lt;/strong&gt;&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;Experience in the public sector, particularly with police forces or security agencies, is a plus. Familiarity with the Celonis platform, Process Mining or the introduction of AI in larger organizations is also valuable.&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;What makes this role special&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;You will help shape an area where technological innovation is directly linked to societal responsibility. You will work on the core missions of public institutions while helping to define how Celonis supports these institutions in the future.&lt;/p&gt; &lt;p&gt;The experience you gain from individual customer projects will inform solutions and capabilities that we aim to make available to many more institutions. You will have the opportunity to contribute your own ideas, build areas of expertise and actively shape the development of our team.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;If you understand technology, communicate persuasively and want to help shape the future of public institutions, we look forward to meeting you.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;br&gt;&lt;br&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;What Celonis can offer you:&lt;/strong&gt;&lt;/p&gt; &lt;ul class=&quot;p-rich_text_list p-rich_text_list__bullet p-rich_text_list--nested&quot; data-stringify-type=&quot;unordered-list&quot; data-list-tree=&quot;true&quot; data-indent=&quot;0&quot; data-border=&quot;0&quot;&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Pioneer Innovation:&lt;/span&gt; Work with the global leader in Process Mining and the Process Intelligence Graph to shape the future of AI-driven business operations.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Ownership from Day 1:&lt;/span&gt; Every full-time &quot;Celonaut&quot; is an owner, receiving Restricted Stock Units (RSUs) and merit-based refresh grants.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Unrivaled Family Support:&lt;/span&gt; Benefit from our inclusive parental leave policy—24 weeks of fully paid leave for primary carers and 12 weeks for supporting carers, available from your first day of employment.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Work-Life Integration:&lt;/span&gt; Enjoy Unlimited PTO (in applicable regions) and generous PTO globally, as well as a flexible hybrid work model that balances remote focus with vibrant office collaboration.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Continuous Growth:&lt;/span&gt; Elevate your skills through our 70-20-10 learning framework, mentorship programs, and access to a dedicated learning platform.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Holistic Well-being:&lt;/span&gt; Prioritize your health with subsidized Wellhub memberships, mental health counseling, and dedicated &quot;Wellness Weeks&quot; that prioritize work/life balance.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Drive Sustainability:&lt;/span&gt; Participate in annual Impact Days, where you receive paid time off to volunteer for community and environmental causes with your local office, or virtually.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Global Inclusion &amp;amp; Belonging:&lt;/span&gt; Find community through our Inclusion Think Tank and participate in our annual Inclusion Days, ensuring every voice is heard and valued.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Value-Driven Impact:&lt;/span&gt; Join a mission-led organization where our core values—Live for Customer Value, The Best Team Wins, We Own It, and Earth Is Our Future—drive every decision.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;About Us:&lt;/strong&gt;&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;1264&quot;&gt;Celonis is the trusted platform to industrialize Enterprise AI, empowering organizations to analyze, design, and operate AI-driven processes. The Celonis Platform is powered by the Celonis Context Model, which combines process data, business knowledge, and intelligence to create a living digital twin of the enterprise that AI can understand — turning AI’s operational blind spots into operational clarity. Industry-leading companies around the world trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. Celonis is headquartered in Munich, Germany, and New York City, USA, with more than 20 offices worldwide.&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;1982&quot;&gt;Get familiar with the Celonis Process Intelligence Platform by watching this &lt;a class=&quot;_ymio1r31 _ypr0glyw _zcxs1o36 _mizu194a _1ah3dkaa _ra3xnqa1 _128mdkaa _1cvmnqa1 _4davt94y _4bfu18uv _1hms8stv _ajmmnqa1 _vchhusvi _kqswh2mm _ect4ttxp _2rkolb4i _syaz13af _1a3b18uv _4fpr8stv _5goinqa1 _f8pj13af _9oik18uv _1bnxglyw _jf4cnqa1 _30l313af _1nrm18uv _c2waglyw _1iohnqa1 _9h8h12zz _10531ra0 _1ien1ra0 _n0fx1ra0 _1vhv17z1&quot; href=&quot;https://www.youtube.com/watch?v=YR5oRJGhJYg&amp;amp;list=PLuVor-ZUD4pnM6G33C5D0tjXUvlTPYBRe&quot; data-renderer-mark=&quot;true&quot; data-is-router-link=&quot;false&quot; data-testid=&quot;link-with-safety&quot;&gt;video&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Celonis Inclusion Statement:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;At Celonis, we believe our people make us who we are and that “The Best Team Wins”. We know that the best teams are made up of people who bring different perspectives to the table. And when everyone feels included, able to speak up and knows their voice is heard - that&#39;s when creativity and innovation happen.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Your Privacy:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Any information you submit to Celonis as part of your application will be processed in accordance with Celonis’ &lt;a href=&quot;https://www.celonis.com/careers/candidate-notices&quot;&gt;Accessibility and Candidate Notices&lt;/a&gt;&lt;/p&gt; &lt;p&gt;By submitting this application, you confirm that you agree to the storing and processing of your personal data by Celonis as described in our &lt;a href=&quot;https://www.celonis.com/careers/privacy-notice/&quot;&gt;Privacy Notice for the Application and Hiring Process&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Use of Artificial Intelligence Tools&lt;/strong&gt;&lt;br&gt;&lt;br&gt;We rely on an artificial intelligence tool to match the information from your resume to the relevant Celonis job descriptions. This processing is limited to the information provided in your resume or in your candidate profile. The tool produces a match score per candidate for a role, suggests preliminary ranking, and provides recommendations.&lt;br&gt;&lt;br&gt;The tool is only used for support in parts of the job application process, including to facilitate the identification of the relevant Celonis Jobs for candidates and recruiters. All final decisions are made by hiring managers and the Celonis talent acquisition team. Hiring managers and HR specialists use this tool responsibly, are aware of the risk of potential bias, and are equipped to mitigate it.&lt;/p&gt; &lt;p&gt;Please be aware of common job offer scams, impersonators and frauds. Learn more &lt;a href=&quot;https://www.celonis.com/careers/fraud-alert/&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt; Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "value engineering"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-89fabc8dca92",
+    "title": "Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr",
+    "company": "celonis",
+    "location": "Remote",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI&#39;s operational blind spots into operational clarity. World&#39;s leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there&#39;s a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Help us build effective government in the age of AI.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;An effective government protects people, ensures security and delivers reliable public services. AI opens up new ways to fulfill this mission. Turning these opportunities into meaningful change together with public institutions is our mission at Celonis.&lt;/p&gt; &lt;p&gt;We are continuing to expand our Public Sector team for Germany, Austria and Switzerland. Our ambition is to fundamentally reshape how public authorities work, support decision-making and fulfill their public mandate. To achieve this, we combine Celonis’ experience in improving complex operations with Process Intelligence, the Celonis Context Model and modern AI technologies.&lt;/p&gt; &lt;p&gt;For the police, this means fulfilling their core mission: protecting people, ensuring security and maintaining their ability to respond effectively in complex situations. Together with our customers, we want to shape how information, people and AI work together in the future to support this mission effectively.&lt;/p&gt; &lt;p&gt;As a Senior Digital Transformation &amp;amp; Process Optimisation Consultant (internal title: &lt;strong&gt;Senior Value Engineer&lt;/strong&gt;), you play a central role in this effort. You combine strategic understanding, technological expertise and the ability to inspire people to explore new possibilities. You help shape the solutions we develop, how we demonstrate their value and how they contribute to a growing solution portfolio for the public sector.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Native-level German proficiency is required for this role. Candidates must be able to lead customer workshops, conduct executive presentations, and manage stakeholder interactions in German.&lt;/strong&gt;&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;Your role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Together with Sales, you take responsibility for the journey from the customer’s initial idea to demonstrated value. You act as a domain expert and technical advisor to our customers, connecting their objectives with the capabilities of the Celonis platform.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;The work you’ll do:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Value Selling &amp;amp; Realization:&lt;/strong&gt; Uncover the real issues by peeling back layers of organizational complexity. Own the Outcome from first discovery through realized ROI for your process areas. Tell the Value Story by crafting powerful executive narratives and leading business value workshops.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Stakeholder Management:&lt;/strong&gt; Cultivate powerful executive sponsorship across core business units to champion transformation programs. Co-own change management with customer leaders and design CoE roadmaps that build self-sufficiency.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Program Management:&lt;/strong&gt; Steer Global Transformations across complex workstreams. Own and implement AI-driven account planning and AI-assisted project management. Automate executive governance (QBRs, SteerCos) with minimal manual friction.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Platform &amp;amp; AI Fluency:&lt;/strong&gt; Act as an AI-fluent operator, utilizing AI tools for rapid technical outputs while partnering with Applied Value Engineers for deep-dive solution builds. Champion platform adoption.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Scale Value &amp;amp; Innovation:&lt;/strong&gt; Build a strategic expansion roadmap embedding Celonis as a strategic platform to drive adoption. Provide feedback to R&amp;amp;D based on evolving customer use cases.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;The qualifications you need:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Experience:&lt;/strong&gt; 5+ years of experience taking ownership of complex workstreams, process areas, and customer relationships in Value Engineering, Management/IT Consulting, or Pre-Sales.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;AI &amp;amp; Technical &amp;amp; Fluency:&lt;/strong&gt; Solid background in enterprise IT and business software (e.g., SAP, Workday, Salesforce, Oracle). You operate primarily as an AI-fluent operator, utilizing AI copilots to generate outputs and automations, avoiding heavy manual coding.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Builder Mentality:&lt;/strong&gt; Comfortable setting your own direction within an account team. Driven to &lt;em&gt;live for customer value&lt;/em&gt;, proactively hunting and ideating for highest-impact solutions.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Process Improvement &amp;amp; Value Realization:&lt;/strong&gt; Proven expertise in executing process improvements.&amp;nbsp;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Strategic Program &amp;amp; Stakeholder Management:&lt;/strong&gt; Demonstrated expertise orchestrating multi-region or business unit transformation programs. Expert at mobilizing VP/Director-level sponsorship.&amp;nbsp;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Degree:&lt;/strong&gt; Engineering, Computer Science, Mathematics, Business Analytics, or comparable technical degree or a Business/Economics degree paired with a technical minor&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Native-level German language skills, with the ability to confidently engage German-speaking customers, facilitate workshops, and present to executive stakeholders.&lt;/strong&gt;&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;Experience in the public sector, particularly with police forces or security agencies, is a plus. Familiarity with the Celonis platform, Process Mining or the introduction of AI in larger organizations is also valuable.&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;What makes this role special&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;You will help shape an area where technological innovation is directly linked to societal responsibility. You will work on the core missions of public institutions while helping to define how Celonis supports these institutions in the future.&lt;/p&gt; &lt;p&gt;The experience you gain from individual customer projects will inform solutions and capabilities that we aim to make available to many more institutions. You will have the opportunity to contribute your own ideas, build areas of expertise and actively shape the development of our team.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;If you understand technology, communicate persuasively and want to help shape the future of public institutions, we look forward to meeting you.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;br&gt;&lt;br&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;What Celonis can offer you:&lt;/strong&gt;&lt;/p&gt; &lt;ul class=&quot;p-rich_text_list p-rich_text_list__bullet p-rich_text_list--nested&quot; data-stringify-type=&quot;unordered-list&quot; data-list-tree=&quot;true&quot; data-indent=&quot;0&quot; data-border=&quot;0&quot;&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Pioneer Innovation:&lt;/span&gt; Work with the global leader in Process Mining and the Process Intelligence Graph to shape the future of AI-driven business operations.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Ownership from Day 1:&lt;/span&gt; Every full-time &quot;Celonaut&quot; is an owner, receiving Restricted Stock Units (RSUs) and merit-based refresh grants.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Unrivaled Family Support:&lt;/span&gt; Benefit from our inclusive parental leave policy—24 weeks of fully paid leave for primary carers and 12 weeks for supporting carers, available from your first day of employment.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Work-Life Integration:&lt;/span&gt; Enjoy Unlimited PTO (in applicable regions) and generous PTO globally, as well as a flexible hybrid work model that balances remote focus with vibrant office collaboration.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Continuous Growth:&lt;/span&gt; Elevate your skills through our 70-20-10 learning framework, mentorship programs, and access to a dedicated learning platform.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Holistic Well-being:&lt;/span&gt; Prioritize your health with subsidized Wellhub memberships, mental health counseling, and dedicated &quot;Wellness Weeks&quot; that prioritize work/life balance.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Drive Sustainability:&lt;/span&gt; Participate in annual Impact Days, where you receive paid time off to volunteer for community and environmental causes with your local office, or virtually.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Global Inclusion &amp;amp; Belonging:&lt;/span&gt; Find community through our Inclusion Think Tank and participate in our annual Inclusion Days, ensuring every voice is heard and valued.&lt;/li&gt; &lt;li&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Value-Driven Impact:&lt;/span&gt; Join a mission-led organization where our core values—Live for Customer Value, The Best Team Wins, We Own It, and Earth Is Our Future—drive every decision.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;About Us:&lt;/strong&gt;&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;1264&quot;&gt;Celonis is the trusted platform to industrialize Enterprise AI, empowering organizations to analyze, design, and operate AI-driven processes. The Celonis Platform is powered by the Celonis Context Model, which combines process data, business knowledge, and intelligence to create a living digital twin of the enterprise that AI can understand — turning AI’s operational blind spots into operational clarity. Industry-leading companies around the world trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. Celonis is headquartered in Munich, Germany, and New York City, USA, with more than 20 offices worldwide.&lt;/p&gt; &lt;p data-renderer-start-pos=&quot;1982&quot;&gt;Get familiar with the Celonis Process Intelligence Platform by watching this &lt;a class=&quot;_ymio1r31 _ypr0glyw _zcxs1o36 _mizu194a _1ah3dkaa _ra3xnqa1 _128mdkaa _1cvmnqa1 _4davt94y _4bfu18uv _1hms8stv _ajmmnqa1 _vchhusvi _kqswh2mm _ect4ttxp _2rkolb4i _syaz13af _1a3b18uv _4fpr8stv _5goinqa1 _f8pj13af _9oik18uv _1bnxglyw _jf4cnqa1 _30l313af _1nrm18uv _c2waglyw _1iohnqa1 _9h8h12zz _10531ra0 _1ien1ra0 _n0fx1ra0 _1vhv17z1&quot; href=&quot;https://www.youtube.com/watch?v=YR5oRJGhJYg&amp;amp;list=PLuVor-ZUD4pnM6G33C5D0tjXUvlTPYBRe&quot; data-renderer-mark=&quot;true&quot; data-is-router-link=&quot;false&quot; data-testid=&quot;link-with-safety&quot;&gt;video&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Celonis Inclusion Statement:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;At Celonis, we believe our people make us who we are and that “The Best Team Wins”. We know that the best teams are made up of people who bring different perspectives to the table. And when everyone feels included, able to speak up and knows their voice is heard - that&#39;s when creativity and innovation happen.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Your Privacy:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Any information you submit to Celonis as part of your application will be processed in accordance with Celonis’ &lt;a href=&quot;https://www.celonis.com/careers/candidate-notices&quot;&gt;Accessibility and Candidate Notices&lt;/a&gt;&lt;/p&gt; &lt;p&gt;By submitting this application, you confirm that you agree to the storing and processing of your personal data by Celonis as described in our &lt;a href=&quot;https://www.celonis.com/careers/privacy-notice/&quot;&gt;Privacy Notice for the Application and Hiring Process&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Use of Artificial Intelligence Tools&lt;/strong&gt;&lt;br&gt;&lt;br&gt;We rely on an artificial intelligence tool to match the information from your resume to the relevant Celonis job descriptions. This processing is limited to the information provided in your resume or in your candidate profile. The tool produces a match score per candidate for a role, suggests preliminary ranking, and provides recommendations.&lt;br&gt;&lt;br&gt;The tool is only used for support in parts of the job application process, including to facilitate the identification of the relevant Celonis Jobs for candidates and recruiters. All final decisions are made by hiring managers and the Celonis talent acquisition team. Hiring managers and HR specialists use this tool responsibly, are aware of the risk of potential bias, and are equipped to mitigate it.&lt;/p&gt; &lt;p&gt;Please be aware of common job offer scams, impersonators and frauds. Learn more &lt;a href=&quot;https://www.celonis.com/careers/fraud-alert/&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt; Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "value engineering"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-428044",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-a154319fd31c",
+    "title": "Data Analytics Engineer (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Homeoffice",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Data Analytics Engineer (m/w/d). Projektstandort: Bonn Zeitraum: 08. Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote-Arbeit nur in Deutschland möglich Wichtig: Projektsprache in deutsch Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Bei unserem Kunden wird neben der zentralen Datenspeicherung und einer Datenanalyseplattform mit aktuellen Softwaretools zur Analyse auch eine simulationsbasierte Prognosefähigkeit zur zukunftsbezogenen Nutzungssteuerung erarbeitet. Die Aufgaben im Detail: Die Anwendung auf der grundbefähigten Cloud sicherzustellen und weiterzuentwickeln Arbeiten mit PaaS der Data Analytics und Big Data Platform Es werden im Rahmen verschiedener Domänen vorhandene Datenquellen zu zentralisiert, aggregiert, aufbereitet und zu analysiert Aufbau und Betrieb wesentlicher Anwendungskomponenten Deployment-Prozesse CI/CD, Imagebestellung und Bereitstellung, Automatisierung sicherzustellen Schnittstellen anzubinden sowie die Nutzung der Anwendung für Analytische Aufgaben MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Studium im Bereich Data Analytics, Mathematik, Statistik oder vergleichbare Qualifikation mind. 5 Jahre Erfahrung mit Python, plotly/matplotlib/seaborn, Dash, Jupyter, PySpark oder Flink, Panads, Numpy, SciPy, Statsmodels mind. 5 Jahre Erfahrung mit ETL/ELT Prozessen/Workflows, MinIO, Apache Airflow, Apache Iceberg, Trino mind. 5 Jahre Erfahrung mit Deskriptiven und induktive Statistik, Explorative Datenanalyse zur Muster- und Trenderkennung in Massendaten, Statistische Absicherung von Testergebnissen mind. 3 Jahre Erfahrung im Bereich Machine Learning, Anomaly Detection, Feature Engineering mind. 3 Jahre Erfahrung mit relationalen DB, PostgreSQL, Oracle, MySQL mind. 3 Jahre Erfahrung mit agilen Arbeitsweisen, Scrum, Kanban mind. 3 Jahre Erfahrung mit Big Data Processsing Frameworks mind. 3 Jahre Erfahrung in der Build Automatisierung CI/CD Pipelines, GiLab Pipelines mind. 3 Jahre Erfahrung in Datenvisualisierung, Exploration, Apache Superset mind. 3 Jahre Erfahrung in Anwendung von Softwarequalitätssicherungs-Prinzipien, Code Review, Clean Code, SOLID, statische Code Analyse mind. 1 Jahr Erfahrung in Linux System Administration mind. 1 Jahr Erfahrung mit Containertechnologien Kubernetes #LI-DNI Wenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung. Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker, Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen. Anna-Lena, Alicja, Jörg und Svenja virtual7 Recruiting-Team Alicja Okuniewicz, Anna-Lena Röcker, Jörg Becker +49 721 619017 31 Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "customer cluster defense & public security",
+      "remote"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-dc7267cff46b",
+    "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Homeoffice",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Senior GCA Infrastructure Engineer (m/w/d). Projektstandort: deutschlandweit Zeitraum: 8. Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine hochsichere Cloud-Infrastruktur auf Basis von Google Distributed Cloud Air-gapped (GCA) im öffentlichen Sektor aufzubauen. Ziel des Projekts ist es, eine abgeschottete Cloud-Umgebung bereitzustellen und deren sicheren und stabilen Betrieb zu gewährleisten. Die Aufgaben im Detail: Deployment, Installation und Betrieb von GCA-Instanzen gemäß Google Operator Documentation Begleitung und Überprüfung von Hardwareanlieferungen einschließlich Transportschäden, Siegeln, Plomben und Hardware Delivery Checklists Durchführung von Rack-Inspektionen (Verkabelung, Patchpanels, Statusanzeigen, Boot Loops und redundante Stromversorgung) sowie Hardware-Resets Bearbeitung von Incident-, Service- und Change-Tickets Dokumentation technischer Aktivitäten in Jira, SharePoint und Confluence MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Google GCA Infrastructure Operator Training oder vergleichbares Training Mindestens ein eigenständig durchgeführtes GCA-Deployment gemäß Google Operator Documentation Mindestens 5 Jahre Erfahrung in der Kubernetes-Administration Mindestens 5 Jahre Erfahrung in der Linux-Administration (OS- und Netzwerkmanagement, Troubleshooting, PXE Boot, systemd, journalctl, Container, Namespaces, Bash, Vim, tmux, SSH sowie Bash- oder Python-Scripting) Mindestens 5 Jahre Erfahrung im Networking (Switching, VLANs, Subnetting, Routing, IP-Adressierung und -Konfiguration, DHCP, DNS, TLS, Troubleshooting und Paketanalyse, Linux-Netzwerktools sowie OOB-Schnittstellen) Mindestens 5 Jahre Erfahrung mit Hardware und Rechenzentrumsinfrastruktur (iLO, OOB, Verkabelung, Storage Appliances, HSM, Server, NTP-Server, Switches und Firewalls) Mindestens 3 Jahre Erfahrung im Advanced Networking (Cisco-Switch-Konsolen, VXLAN, EVPN, VRF, OSPF, LLDP und BGP) Mindestens 3 Jahre Erfahrung mit Istio, Service-Mesh-Konzepten und Envoy Proxy Mindestens 3 Jahre Erfahrung mit PKI (SSL-/TLS-Zertifikate, Root CA, Intermediate CA, CSR, Zertifikatserneuerung und OpenSSL) Jeweils mindestens 3 Jahre Erfahrung mit Ansible, Prometheus, Cilium, Grafana/Loki und Virtualisierung in Kubernetes Mindestens 3 Jahre Erfahrung mit Scrum und ITIL Nice to have: Mindestens 3 Jahre Erfahrung mit ServiceNow Mindestens 3 Jahre Erfahrung mit Security-Tools (Nessus, Splunk, Trellix EDR/ENS, Elasticsearch, Burp Suite und ClamAV) Mindestens 3 Jahre Erfahrung mit Terraform DEIN NEUER PROJEKTEINSATZ Flexible Arbeitszeiten: Aufgaben können zeitlich flexibel erledigt werden. Remote-Möglichkeit: Ortsunabhängiges Arbeiten, z. B. im Homeoffice oder mobil. Freie Projektwahl: Projekte werden passend zum Profil und zu den Interessen ausgewählt. Selbstbestimmte Organisation: Eigenständige Planung und Strukturierung der Arbeit. Fairer Austausch: Klare Kommunikation und wertschätzende Zusammenarbeit auf Augenhöhe. #LI-DNI Wenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung. Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen. Jörg, Anna-Lena und Alicja virtual7 Recruiting-Team Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker +49 721 619017 31 Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "customer cluster defense & public security",
+      "remote"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-249790",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-84db22c1a557",
+    "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Homeoffice",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: Bonn Zeitraum: 8.Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine sichere Software Supply Chain für eine hochsichere, physisch isolierte Multi-Cloud-Plattform (Air-gapped) im öffentlichen Sektor weiterzuentwickeln. Ziel des Projekts ist es, den automatisierten, sicheren und nachvollziehbaren Transfer von Software-Artefakten aus externen Quellen in isolierte Cloud-Umgebungen zu ermöglichen. Die Aufgaben im Detail: Konzeption und Weiterentwicklung einer flexiblen Secure Software Supply Chain für unterschiedliche Cloud-Technologie-Stacks Automatisierter Bezug von Software-Artefakten aus externen Repositories Integration skalierbarer, Kubernetes-basierter Antivirus-Scanner in Artefakt-Import-Pipelines Verarbeitung unterschiedlicher Artefaktformate (OCI Container Images, Helm Charts, ISO-Images, Archive und Binärdateien) Sicherstellung der Artefakt-Integrität durch kryptografische Prüfsummen und Signaturen (z. B. Cosign) Bündelung, Kompression und Vorbereitung von Artefakten für den Air-Gap-Transfer (z. B. OCI, TAR, OCM) Betrieb einer skalierbaren, mandantenfähigen Artefakt-Registry-Infrastruktur auf Kubernetes Entwicklung und Betrieb von Kubernetes-Operatoren in Go (Golang) und API Extensions zur automatisierten Beschaffung, Verwaltung und Prüfung von Artefakten MUST-HAVES FÜR DIESE POSITION Mindestens 3 Jahre Erfahrung mit Go (Golang), Python und der Entwicklung von Kubernetes-Operatoren Mindestens 3 Jahre Erfahrung im Bereich DevOps oder DevSecOps, insbesondere im Aufbau und in der Nutzung von CI/CD-Pipelines Mindestens 3 Jahre Erfahrung im Aufbau und Betrieb von Kubernetes-Umgebungen Mindestens 3 Jahre Erfahrung mit Linux, Automatisierung und Scripting Mindestens 3 Jahre Erfahrung mit Infrastructure as Code (IaC) und GitOps Mindestens 3 Jahre Erfahrung mit SDLC, Codeversionierung und Git Mindestens 3 Jahre Erfahrung mit Ceph, Rook und Object Storage Mindestens 3 Jahre Erfahrung im Betrieb von OCI-Registries auf Kubernetes (z. B. Harbor, Nexus Repository, Artifactory, Zot) Mindestens 3 Jahre Erfahrung mit Artefakt-Signierung, kryptografischen Hashes (SHA-256/512) und Provenance (Herkunftsnachweis) Mindestens 3 Jahre Erfahrung mit SBOMs (Software Bill of Materials) und automatisierten Security-Scannern (z. B. Falco) Mindestens 3 Jahre Erfahrung in der Dokumentation von User Stories und Features in Jira Mindestens 3 Jahre Erfahrung mit agilen Methoden (Scrum oder Kanban) Mindestens 2 Jahre Erfahrung mit physisch oder logisch isolierten IT-Umgebungen (Air-gapped) Nice to have: Mindestens 2 Jahre Erfahrung in der resilienten Verarbeitung von Großdateien über 10 GB (Multipart-Downloads, Chunking, Resume-Mechanismen und On-the-fly-Prüfsummenvalidierung) DEIN NEUER PROJEKTEINSATZ Flexible Arbeitszeiten: Aufgaben können zeitlich flexibel erledigt werden. Remote-Möglichkeit: Ortsunabhängiges Arbeiten, z. B. im Homeoffice oder mobil. Freie Projektwahl: Projekte werden passend zum Profil und zu den Interessen ausgewählt. Selbstbestimmte Organisation: Eigenständige Planung und Strukturierung der Arbeit. Fairer Austausch: Klare Kommunikation und wertschätzende Zusammenarbeit auf Augenhöhe. #LI-DNI Wenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung. Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen. Jörg, Anna-Lena und Alicja virtual7 Recruiting-Team Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker +49 721 619017 31 Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "customer cluster defense & public security",
+      "remote"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-6e31ea73b29d",
+    "title": "Global Product Manager - Machine Vision (m/f/d)",
+    "company": "Vision Markets - Your global growth in Machine Vision",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Our client is a leading player in industrial imaging and machine vision, valued by manufacturers worldwide for its precision-engineered cameras and deep application know how. For more than four decades, the company has built a strong presence across Europe, North America, and Asia. Its cameras are embedded in world-class systems for quality inspection, industrial sorting, aerial imaging, and other demanding systems. In line with the growth strategy, we are looking for a Global Product Manager - Machine Vision (m/f/d) You will own a part of a broad portfolio of cameras and imaging components, develop the portfolio strategy by combining global market needs and commercial goals, and coordinate product roadmaps with international R&D teams. This key position gives you the scope to apply your technical expertise and individual strengths, to shape our client's product portfolio and to develop with the role. Tasks Manage the full lifecycle of your product lines, from the initial idea, business case, and R&D requirements through their market launch, growth phase, and end-of-life. Integrate products from corporate acquisitions and create a harmonized portfolio. Serve as the product expert for Sales and Applications teams, translating technical details into clear messages and training. Engage directly with customers, OEMs and system integrators and turn field insights into requirements and roadmaps for R&D. Lead global product launches, including pricing and positioning, and support the global Sales team on strategic design-ins. Help to shape the transition from components to complete solutions. Requirements 5+ years’ experience in B2B Product Management, Field Application Engineering, Technical Sales, or Product Marketing within machine vision, industrial cameras, optics, sensors, metrology, or related high-tech industry. Master’s or bachelor’s degree in engineering, physics, business, or a related education, and a solid understanding of imaging, optics or sensor technology. Experience with evolving product lines, ideally including post-acquisition integration and aligning Sales behind a new portfolio. Strong people skills and cultural sensitivity, with the ability to adapt your communication to work constructively across cultures and build trust globally. A self-driven, well-organized personality who works independently from a home office and brings global teams along through trust and empathy rather than formal authority. Very good communication skills in English and willingness to travel (20% - 30 %) in Europe and Asia. Benefits A compelling key role with clear responsibility of a defined part of the portfolio at a recognized player in the global machine vision industry. Excellent career development opportunities at a national and international level, with leading the Product Management team as a medium- to long-term perspective. A secure and varied working environment within a financially strong company. In-depth insight into the latest imaging technologies and collaboration with experts who gladly share their know-how. An attractive salary and bonus package including additional benefits. Flexible working from your home office in Germany or Benelux, with the freedom to organize your work independently. Are you ready to shape what's next in industrial imaging ? We look forward to receiving your application. For more information about this role please directly get in contact with Bernhard Hofer via phone (+49 176 9693 4721) or LinkedIn. Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "product management"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/vision-markets-your-global-growth-in-machine-vision/global-product-manager-machine-vision-berlin-493764",
+    "date_posted": null
+  },
+  {
     "id": "arbeitnow-3be9cddeb2a2",
     "title": "Senior Consultant SAP SD (m/w/d) S/4HANA Sales",
     "company": "cbs Corporate Business Solutions GmbH",
@@ -1234,60 +1374,6 @@
     "requirements": [],
     "source": "Arbeitnow",
     "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-successfactors-employee-central-munchen-143412",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-92cfa5467580",
-    "title": "Solution Architect SAP DM (m/w/d)",
-    "company": "cbs Corporate Business Solutions GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Wir sind die Berater der Weltmarktführer : Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten . Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Als S AP &amp; Prozessberater im Supply Chain &amp; Manufacturing realisieren wir mit unseren Kunden eine gemeinsame Vision: Eine wettbewerbsfähige, intelligente und resiliente Supply Chain, die den Champions der Fertigungsindustrie nachhaltiges Wachstum in einem unsicheren Umfeld ermöglicht. Unsere SSCM Practice verbindet strategische Business Beratung mit tiefgreifender Umsetzungskompetenz in der IT - von der Strategie über den Produktentstehungsprozess (PLM), Produktion (PP / PS, DM, MES, PM), Lager (WM), Qualität (QM) und Beschaffung (MM) bis hin zu Vertrieb, Zollabwicklung und Service (SD, GTS, CX. S/4 Service). Durch umfassende Value Stream Kompetenzen von Design to Operate erzeugen wir kontinuierlichen Business Value – Strategy to Execution! Zur Verstärkung unseres Teams suchen wir erfahrene SAP DM / ME Consultants (m/w/d) an allen Standorten. Was Dich erwartet Mitarbeit als Lead Consultant in innovativen Projekten im Bereich Sustainable Supply Chain Beratung, Konzeption und Implementierung von SAP Digital Manufacturing Lösungen Ausarbeitung von Templates und Anwendungsfällen für das Solutiondesigns/-architektur im Umfeld Manufacturing Erarbeitung von kundenspezifischen Solution Designs im Bereich Manufacturing inklusive Aufwandsabschätzungen als Unterstützung im Presales Analyse und Optimierung von Fertigungsprozessen sowie Unterstützung bei der Digitalisierung der Produktion Durchführung von Workshops, Schulungen und Wissenstransfer beim Kunden Zusammenarbeit mit interdisziplinären Teams aus IT, Produktion und Supply Chain Management Was wir uns wünschen Mehrjährige Erfahrung als SAP Berater/in &amp; Architekt im Bereich SAP Digital Manufacturing Verständnis von Produktionsprozessen, Fertigungssteuerung und Industrie 4.0 Themen Erfahrung in der Integration von SAP DM in komplexe SAP &amp; Shopfloor Landschaften Selbstständige und proaktive Arbeitsweise, analytische und konzeptionelle Denkweise, ausgeprägte Kommunikationsfähigkeit auf Ebene des Teams und der Abteilungsleitung in multikulturellen Umgebungen Sehr gute Deutsch- und Englischkenntnisse Reisebereitschaft, auch für gelegentliche Auslandseinsätze Unsere Benefits: Aus- und Weiterbildung SAP- und Salesforce-Zertifizierungen, Competence Center-Tage, Fachspezifische Schulungen Betriebliche Gesundheitsförderung Zuschuss zur betrieblichen Altersvorsorge, Zusatzversicherungen, diverse Sportangebote wie Urban Sports Club, Yoga etc. Events Beratertage, Weihnachtsfeier, Sommerfest, Teamevents, Alumni-Treffen, Jubiläumsfeiern und -reisen Prämien Umsatzbeteiligungen, Prämienzahlungen für erfolgreich abgeschlossene Projekte, Attraktive Gehaltsmodelle, Mitarbeiterempfehlungsprämien Arbeitszeiten Flexible Arbeitszeitmodelle, mobiles Arbeiten, 30 Tage Urlaub, Workation Ausstattung Firmenhandy (iPhone), Notebook / Macbook, Mitarbeiter PC Programm, Ergonomische Arbeitsplätze, Kostenlose Getränke, Gemeinschaftsräume mit Wohlfühlcharakter Firmenwagen Firmenwagen inkl. Tankkarte/ Mobilitätspauschale, Bahncard, Jobrad Zuwendungen Zuschüsse für Kindergarten/Kita und außerordentliche Zuwendungen je Lebenssituation und Betriebszugehörigkeit J Dein Ansprechpartner Dennis Keller Senior Recruiter +49 1516 5577245 Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "manufacturing mes",
-      "remote"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-solution-architect-sap-dm-dortmund-447217",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-404ba387c010",
-    "title": "Senior Consultant SAP S/4HANA Service (m/w/d)",
-    "company": "cbs Corporate Business Solutions GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Mit SAP S/4HANA läutet SAP eine neue Ära der Digitalisierung von Service Prozessen ein. Die klassischen SAP Produkte SAP CS (ECC) und SAP CRM werden abgelöst und in S/4HANA Service zusammengeführt. In Zusammenspiel mit den SAP CX Komponenten SAP Service Cloud und SAP Field Service Management bietet SAP ihren Kunden erstmalig ein vollumfängliches integriertes Service Portfolio an. Durch unsere enge und exklusive Kooperation mit der SAP Produktentwicklung bieten wir unseren Kunden und Mitarbeitern einzigartige Möglichkeiten, neuste Innovationen und Trends im Bereich Service erfolgreich in Projekten einzusetzen. Zur Verstärkung unseres Teams suchen wir erfahrene SAP S/4HANA Service Lead / Senior Consultants (m/w/d). Was dich erwartet Lösungsorientierte Prozessberatung großer Industrieunternehmen mit einem Schwerpunkt in der produzierenden Industrie Konzeption, Design und Implementierung von Unternehmenslösungen im Bereich SAP S/4HANA Service Übernahme von Modulverantwortung im Bereich Kundenservice in nationalen und internationalen SAP Projekten Change Management &amp; Coaching Unterstützung im Presales und beim Auf- und Ausbau unserer Kundenbeziehungen Durchführung von Workshops und Schulungen Mentoring von Trainees und angehenden Senior Consultants Was wir uns wünschen Erstklassiger Hochschulabschluss in BWL, (Wirtschafts-)Informatik, Maschinenbau, Logistik oder vergleichbare Qualifikation Mindestens vier&nbsp;Jahre Berufserfahrung als SAP Berater mit dem Schwerpunkt SAP CS und/oder SAP CRM&nbsp; in Prozess- und Optimierungsprojekten&nbsp; Idealerweise modulübergreifende Integrationskenntnisse&nbsp; Erste Erfahrungen als Projektleiter von fachbereichsnahen SAP Beratern oder als Teilprojektleiter in großen SAP Projekten von Vorteil Selbstständige und proaktive Arbeitsweise, analytische und konzeptionelle Denkweise, ausgeprägte Kommunikationsfähigkeit auf Ebene des Teams und der Abteilungsleitung in multikulturellen Umgebungen&nbsp; Sehr gute Deutsch- und Englischkenntnisse Reisebereitschaft, auch für gelegentliche Auslandseinsätze Unsere Benefits: Aus- und Weiterbildung SAP- und Salesforce-Zertifizierungen, Competence Center-Tage, Fachspezifische Schulungen Betriebliche Gesundheitsförderung Zuschuss zur betrieblichen Altersvorsorge, Zusatzversicherungen, diverse Sportangebote wie Urban Sports Club, Yoga etc. Events Beratertage, Weihnachtsfeier, Sommerfest, Teamevents, Alumni-Treffen, Jubiläumsfeiern und -reisen Prämien Umsatzbeteiligungen, Prämienzahlungen für erfolgreich abgeschlossene Projekte, Attraktive Gehaltsmodelle, Mitarbeiterempfehlungsprämien Arbeitszeiten Flexible Arbeitszeitmodelle, mobiles Arbeiten, 30 Tage Urlaub, Workation Ausstattung Firmenhandy (iPhone), Notebook / Macbook, Mitarbeiter PC Programm, Ergonomische Arbeitsplätze, Kostenlose Getränke, Gemeinschaftsräume mit Wohlfühlcharakter Firmenwagen Firmenwagen inkl. Tankkarte/ Mobilitätspauschale, Bahncard, Jobrad Zuwendungen Zuschüsse für Kindergarten/Kita und außerordentliche Zuwendungen je Lebenssituation und Betriebszugehörigkeit Dein Ansprechpartner Dennis Keller Senior Recruiter +49 1516 5577245 Find Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "operate",
-      "remote"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-s-4hana-service-heidelberg-480937",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-8df45c08ffef",
-    "title": "(Senior) SAP SuccessFactors Consultant – Onboarding (m/w/d)",
-    "company": "cbs Corporate Business Solutions GmbH",
-    "location": "Homeoffice",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Was Dich erwartet Vielfältige Projekte bei namhaften Kunden auch über den Standard hinaus Projektvielfalt &amp; sinnvolle Aufgaben mit Verantwortung von Anfang an Weiterentwicklungsmöglichkeiten entsprechend deiner individuellen Stärken und Interessen Perspektive auf cross-modulare Expertise oder eigene Implementation Tracks Ein starkes Expertenteam, flache Hierarchien &amp; echte Zusammenarbeit Flexible Arbeitsbedingungen – remote, hybrid, eigenverantwortlich Hoher Gestaltungsspielraum &amp; Vertrauen in Deine Kompetenz Was wir uns wünschen Langjährige Erfahrung mit SAP SuccessFactors Onboarding, idealerweise zertifiziert Erfahrung in mindestens einem anderen SAP SuccessFactors Modul Gutes Verständnis von ganzheitlichen Onboardingprozessen auch in Verbindung mit den angrenzenden Schnittmengen wie Recruiting, Learning, G&amp;P und Employee Central Beratungskompetenz, Empathie &amp; konzeptionelles Denken Freude an Teamarbeit &amp; Weiterentwicklung Sehr gute Deutsch- und Englischkenntnisse Unsere Benefits: Aus- und Weiterbildung SAP- und Salesforce-Zertifizierungen, Competence Center-Tage, Fachspezifische Schulungen Betriebliche Gesundheitsförderung Zuschuss zur betrieblichen Altersvorsorge, Zusatzversicherungen, diverse Sportangebote wie Urban Sports Club, Yoga etc. Events Beratertage, Weihnachtsfeier, Sommerfest, Teamevents, Alumni-Treffen, Jubiläumsfeiern und -reisen Prämien Umsatzbeteiligungen, Prämienzahlungen für erfolgreich abgeschlossene Projekte, Attraktive Gehaltsmodelle, Mitarbeiterempfehlungsprämien Arbeitszeiten Flexible Arbeitszeitmodelle, mobiles Arbeiten, 30 Tage Urlaub, Workation Ausstattung Firmenhandy (iPhone), Notebook / Macbook, Mitarbeiter PC Programm, Ergonomische Arbeitsplätze, Kostenlose Getränke, Gemeinschaftsräume mit Wohlfühlcharakter Firmenwagen Firmenwagen inkl. Tankkarte/ Mobilitätspauschale, Bahncard, Jobrad Zuwendungen Zuschüsse für Kindergarten/Kita und außerordentliche Zuwendungen je Lebenssituation und Betriebszugehörigkeit Find Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "hcm",
-      "remote"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-sap-successfactors-consultant-onboarding-heidelberg-372148",
     "date_posted": null
   }
 ]
