@@ -1,60 +1,196 @@
 [
   {
-    "id": "jobicy-f6f9ee7553e3",
-    "title": "Backend Engineer (Go), Primitives: Workflow Engine",
-    "company": "GitLab",
-    "location": "UK",
+    "id": "jobicy-b1db625129a2",
+    "title": "Principal Financial Analyst, Financial Planning & Analysis",
+    "company": "Mission Lane",
+    "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
+    "description": "Mission Lane is combining the power of data, technology, and exceptional service to pave a clear way forward for millions of people on the path to financial success. By attracting top talent and leveraging cutting-edge technology, we’re enabling people to unlock real financial progress. Sound like a mission you can get behind? We're looking for&hellip;",
     "required_skills": [
-      "software engineering"
+      "finance & accounting"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174087-backend-engineer-go-primitives-workflow-engine-2",
+    "url": "https://jobicy.com/jobs/174237-principal-financial-analyst-financial-planning-analysis",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-98f1f5bd4415",
-    "title": "Senior Backend Software Engineer | CX Tech",
-    "company": "Wellhub",
-    "location": "Brazil",
+    "id": "jobicy-86688ae645b0",
+    "title": "Sales Executive",
+    "company": "Common Thread Collective",
+    "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we’re&hellip;",
+    "description": "Sales Executive The Sales Executive plays a pivotal role in shaping CTC’s sales strategy and driving sustained revenue growth through consistent high value deals. This leader is a seasoned professional with a proven ability to navigate complex sales cycles, foster strong client relationships, and expertly handle objections. The ideal candidate thrives in a dynamic, fast-paced&hellip;",
     "required_skills": [
-      "software engineering"
+      "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174086-senior-backend-software-engineer-cx-tech",
+    "url": "https://jobicy.com/jobs/174236-sales-executive-2",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-b1e589e0ce22",
-    "title": "Backend Product Software Engineer",
-    "company": "Dropbox",
-    "location": "Mexico",
+    "id": "jobicy-8fdab37f8326",
+    "title": "Senior Channel Account Manager",
+    "company": "HackerOne",
+    "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver exceptional user experiences. You will work closely with cross-functional teams, turning innovative ideas into robust, scalable, and&hellip;",
+    "description": "HackerOne is a global leader in Continuous Threat Exposure Management (CTEM) and the only solution provider that pairs the simultaneous trust of the Fortune 500 and the world's largest community of security researchers to secure the AI-native enterprise. The H1 Platform unites agentic AI solutions with security researchers ingenuity to continuously discover, validate, prioritize, and&hellip;",
     "required_skills": [
-      "software engineering"
+      "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174085-backend-product-software-engineer",
+    "url": "https://jobicy.com/jobs/174235-senior-channel-account-manager",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-10cb0fde8566",
-    "title": "Outbound Account Development Representative - BeNeLux",
+    "id": "jobicy-8c14a0d4cdfb",
+    "title": "Business Development Representative (BDR/SDR), Automotive",
+    "company": "Conversica",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Conversica is seeking a proactive, results-driven Business Development Representative (BDR/SDR) to help drive new business growth in the automotive market. This fully remote, U.S.-based role offers the opportunity to identify and engage prospective customers, connect with key decision-makers at automotive dealerships and dealer groups, and generate qualified sales opportunities for our Account Executives. You'll take&hellip;",
+    "required_skills": [
+      "business development"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174234-business-development-representative-bdr-sdr-automotive-2",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-32929e3747f2",
+    "title": "Principal Associate Compliance Manager",
+    "company": "Mission Lane",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Mission Lane is combining the power of data, technology, and exceptional service to pave a clear way forward for millions of people on the path to financial success. By attracting top talent and leveraging cutting-edge technology, we’re enabling people to unlock real financial progress. Sound like a mission you can get behind? We're looking for&hellip;",
+    "required_skills": [
+      "legal & compliance"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174233-principal-associate-compliance-manager",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-f9feaa7aedba",
+    "title": "DTC Growth Strategist",
+    "company": "Common Thread Collective",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "DTC GROWTH STRATEGIST A DTC Growth Strategist at CTC drives profitable growth for clients by translating raw financial data into precise marketing maneuvers. You will guide clients and teammates with clear financial models, diagnostic reviews, and actionable recommendations, ensuring every marketing dollar is understood through the lens of profit. When results deviate from plan, you’ll&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174232-dtc-growth-strategist-2",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-436d51391759",
+    "title": "Senior Security Engineer, Incident Response",
+    "company": "HackerOne",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "HackerOne is a global leader in Continuous Threat Exposure Management (CTEM) and the only solution provider that pairs the simultaneous trust of the Fortune 500 and the world's largest community of security researchers to secure the AI-native enterprise. The H1 Platform unites agentic AI solutions with security researchers ingenuity to continuously discover, validate, prioritize, and&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174231-senior-security-engineer-incident-response",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-b88afb3568ed",
+    "title": "Account Executive, Automotive",
+    "company": "Conversica",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "We're looking for a driven, results-oriented Account Executive to grow new business within an assigned geographic territory in our Automotive vertical. In this role, you'll introduce Conversica's AI-powered solutions to automotive dealerships and dealer groups, helping them improve customer engagement and drive measurable business results. This is a quota-carrying sales role focused primarily on new&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174230-account-executive-automotive-2",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-4d2fb61320e0",
+    "title": "Principal Cloud Engineer, GCP",
+    "company": "Brain Co.",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Brain Corp is a San Diego, California, USA-based AI company creating transformative core technology for the robotics industry. Our purpose is to create autonomous technology that helps the real world work better. Brain's robotic and AI solutions help retailers ensure that the right product is on the right shelf at the right price, in a&hellip;",
+    "required_skills": [
+      "devops & infrastructure"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174229-principal-cloud-engineer-gcp",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-fbf326d87537",
+    "title": "Recruiting Operations Associate",
+    "company": "Casa",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Casa Casa is building the future of autonomous home care. We make it effortless to maintain and improve your home with a deep, digital understanding of your home combined with the people to service it. Founded by some of Uber's earliest employees, we’re bringing deep technical and operational expertise to transform the homeownership experience.&hellip;",
+    "required_skills": [
+      "hr & recruiting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174228-recruiting-operations-associate",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-25756571dbd8",
+    "title": "Associate Account Executive",
+    "company": "Common Thread Collective",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Associate Account Executive The Associate Account Executive plays a key role in driving CTC’s growth by managing a portfolio of eCommerce brands and uncovering opportunities to expand each partnership. This individual builds strong, trust-based relationships with clients, ensuring seamless delivery while identifying ways to increase value through new initiatives and strategic recommendations. The ideal candidate&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174225-associate-account-executive-2",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-011bf497ee0f",
+    "title": "Core Enterprise Account Executive EST/CST",
     "company": "Samsara",
-    "location": "Netherlands",
+    "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
@@ -64,335 +200,318 @@
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174084-outbound-account-development-representative-benelux-2",
+    "url": "https://jobicy.com/jobs/174223-core-enterprise-account-executive-est-cst-2",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-49dff15b2abb",
-    "title": "Performance Marketer (Remote - Poland)",
-    "company": "EverAI",
-    "location": "Poland",
+    "id": "jobicy-7a76e313d2fc",
+    "title": "Mobile Engineer",
+    "company": "Fin",
+    "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+    "description": "About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions of dollars in seconds - whether to other Fin users, directly into bank accounts, or&hellip;",
     "required_skills": [
-      "marketing & sales"
+      "software engineering"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174083-performance-marketer-remote-poland-2",
+    "url": "https://jobicy.com/jobs/174222-mobile-engineer-3",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-697e3eb75124",
-    "title": "Staff Software Engineer, Windows/Enterprise",
+    "id": "jobicy-42bb50e2a718",
+    "title": "Senior Machine Learning Engineer",
     "company": "Mozilla",
-    "location": "Finland",
+    "location": "Canada",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology&hellip;",
+    "description": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser, and Pocket, a service for keeping up with the best content online. Now, with more than 225 million people around the world using&hellip;",
     "required_skills": [
-      "software engineering"
+      "data science & analytics"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174082-staff-software-engineer-windows-enterprise-2",
+    "url": "https://jobicy.com/jobs/174221-senior-machine-learning-engineer",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-c72485f58488",
-    "title": "Forward Deployed Engineer, APJ",
-    "company": "Arize AI",
-    "location": "Singapore",
+    "id": "jobicy-24b4e7a892d0",
+    "title": "Core Account Executive",
+    "company": "Samsara",
+    "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "About Arize AI is rapidly transforming the world. As generative AI reshapes industries, teams need powerful ways to monitor, troubleshoot, and optimize their AI systems. That’s where we come in. Arize AI is the leading AI &amp; Agent Engineering observability and evaluation platform, empowering AI engineers to ship high-performing, reliable agents and applications. From first&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174081-forward-deployed-engineer-apj-2",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-dd87a404e728",
-    "title": "Sr. Account Executive",
-    "company": "Instructure",
-    "location": "Japan",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Instructure, we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and careers.We do this by giving smart, creative, passionate people&hellip;",
+    "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical&hellip;",
     "required_skills": [
       "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174080-sr-account-executive",
+    "url": "https://jobicy.com/jobs/174220-core-account-executive",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-5570bd5d1d0e",
-    "title": "Head of Travel Advisory & Community DACH",
-    "company": "TripActions",
-    "location": "Germany",
+    "id": "jobicy-f852dda7c7d2",
+    "title": "Business Development Lead",
+    "company": "Fin",
+    "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "We are seeking an influential and enterprise-savvy Head of Travel Advisory and Community, DACH to strengthen Navan’s customer advocacy and travel consultancy efforts at the highest level. This individual will serve as the connective tissue between our customers, product, sales, and brand—crafting a best-in-class enterprise practice that drives strategic deal-making, brand evangelism, and long-term customer&hellip;",
+    "description": "About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions of dollars in seconds - whether to other Fin users, directly into bank accounts, or&hellip;",
     "required_skills": [
       "business development"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174079-head-of-travel-advisory-community-dach-2",
+    "url": "https://jobicy.com/jobs/174219-business-development-lead-2",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-a45e0d14377b",
-    "title": "Apparel Designer (Tech Packs)",
-    "company": "Fresh Prints",
-    "location": "Philippines",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Help Build the Next Chapter of Product Development at Fresh Prints Hi, I’m Andy, the Product Development Manager at Fresh Prints. Before Fresh Prints, I spent five years with a national fashion retail group in the Philippines, working my way from graphic designer to creative lead. When I joined Fresh Prints as a graphic designer&hellip;",
-    "required_skills": [
-      "creative & design"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174078-apparel-designer-tech-packs",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-bf052fd8b451",
-    "title": "Senior Software Engineer, Windows/Enterprise",
+    "id": "jobicy-974bd146c3bf",
+    "title": "Head of Marketing Operations, Firefox Marketing",
     "company": "Mozilla",
-    "location": "France",
+    "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
     "description": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology&hellip;",
     "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174077-senior-software-engineer-windows-enterprise-2",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-2828e135cf32",
-    "title": "Head of Recruiting, Product & Engineering",
-    "company": "TRM Labs",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. Our&hellip;",
-    "required_skills": [
-      "hr & recruiting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174076-head-of-recruiting-product-engineering",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-de961728fec9",
-    "title": "Account Director, Public Sector (DHS)",
-    "company": "TRM Labs",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. We&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174075-account-director-public-sector-dhs",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-3694aca14377",
-    "title": "Senior Software Engineer, Full Stack | Product Engineering",
-    "company": "TRM Labs",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174074-senior-software-engineer-full-stack-product-engineering",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-dcc0daa03af3",
-    "title": "Staff Agent Engineer - US Remote",
-    "company": "TRM Labs",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174073-staff-agent-engineer-us-remote-2",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-7bd49c7fe564",
-    "title": "Agent Engineer - US Remote",
-    "company": "TRM Labs",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174072-agent-engineer-us-remote",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-2d8ca56e31fa",
-    "title": "Senior Software Engineer, Data Infrastructure (RDBMS)",
-    "company": "TRM Labs",
-    "location": "Canada,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The&hellip;",
-    "required_skills": [
-      "devops & infrastructure"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174071-senior-software-engineer-data-infrastructure-rdbms-2",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-870742af7eab",
-    "title": "Head of Analytics Engineering",
-    "company": "ClassDojo",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "ClassDojo's goal is to give every child on Earth an education they love. We started by building a powerful network for communication. ClassDojo’s flagship app is the #1 communication app connecting K-12 teachers, children, and families globally. Teachers use it to share what’s happening throughout the day through photos, videos, and messages that make parents&hellip;",
-    "required_skills": [
-      "data science & analytics"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174069-head-of-analytics-engineering",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-3d8a7b4eefe9",
-    "title": "Senior Data Scientist, Full Stack",
-    "company": "TRM Labs",
-    "location": "Canada,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. TRM&hellip;",
-    "required_skills": [
-      "data science & analytics"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174068-senior-data-scientist-full-stack-2",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-416b3bbd842a",
-    "title": "Senior Product Manager, Learner Platform Experience",
-    "company": "CodePath",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "CodePath is the largest educator of college computer science students in the country. We have trained 50,000+ students from 1,000+ universities, and our alumni work at more than 4,000 companies. Our partners include Amazon, Google, and Microsoft. After nearly a decade training technical talent, we just launched Claude Corps, a $150M initiative with Anthropic, building&hellip;",
-    "required_skills": [
       "product & operations"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174067-senior-product-manager-learner-platform-experience-2",
+    "url": "https://jobicy.com/jobs/174218-head-of-marketing-operations-firefox-marketing",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-94634dc351b2",
-    "title": "Controller",
-    "company": "Updater",
+    "id": "jobicy-f82d9b547bb3",
+    "title": "Senior Software Engineer",
+    "company": "BigID",
+    "location": "Argentina",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who we are: BigID is an innovative tech startup that focuses on solutions for data security, compliance, privacy, and AI data management. We're leading the market in all things data: helping our customers reduce risk, drive business innovation, achieve compliance, build customer trust, make better decisions, and get more value from their data. We are&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174217-senior-software-engineer-4",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-e6b1f54f0f20",
+    "title": "Contract and Billing Specialist - USA",
+    "company": "Samsara",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "View All Jobs About the Role Updater is entering a major period of finance transformation, and we're looking for a Controller to lead our accounting function and own the integrity of our financial results. This is a hands-on leadership role: you'll run the monthly close and financial reporting, audit, and tax coordination, strengthen our internal&hellip;",
+    "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical&hellip;",
     "required_skills": [
       "finance & accounting"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174066-controller-3",
+    "url": "https://jobicy.com/jobs/174216-contract-and-billing-specialist-usa-2",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-27ccc763f951",
-    "title": "Senior Software Engineer - Infrastructure Security",
-    "company": "Quora",
-    "location": "Canada,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "[Quora is a privately held, \"remote-first\" company. This position can be performed remotely from anywhere in Canada or the United States. Please visit careers.quora.com/eligible-countries for details regarding employment eligibility by country.] About Quora: Quora’s mission is to grow the world's collective intelligence. To do so, we have two platforms: Quora: a global knowledge sharing platform&hellip;",
-    "required_skills": [
-      "cybersecurity"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174064-senior-software-engineer-infrastructure-security",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-3db77bfcc0d4",
-    "title": "Senior Software Engineer (Applied AI)",
-    "company": "Teamworks",
+    "id": "jobicy-38800c4f695d",
+    "title": "Account Executive, Field Sales",
+    "company": "Fin",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "We're starting a new line of AI products for college athletic departments and professional sports organizations, and we haven't locked the product yet. That's on purpose. What we build will be decided by working prototypes and by what athletic staff tell us. You'll be one of two engineers in this role on a very small&hellip;",
+    "description": "About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions of dollars in seconds - whether to other Fin users, directly into bank accounts, or&hellip;",
     "required_skills": [
-      "software engineering"
+      "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174063-senior-software-engineer-applied-ai",
+    "url": "https://jobicy.com/jobs/174214-account-executive-field-sales-2",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-f6f32dde2171",
-    "title": "Vice President, Solutions Engineering & Growth",
+    "id": "jobicy-43f6c6eb17cf",
+    "title": "Executive Communications Lead",
+    "company": "Mozilla",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology&hellip;",
+    "required_skills": [
+      "content & editorial"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174213-executive-communications-lead",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-0f92e65882f4",
+    "title": "Regional Sales Manager - Midwest",
+    "company": "BigID",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who we are: BigID is an innovative tech startup that focuses on solutions for data security, compliance, privacy, and AI data management. We're leading the market in all things data: helping our customers reduce risk, drive business innovation, achieve compliance, build customer trust, make better decisions, and get more value from their data. We are&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174212-regional-sales-manager-midwest",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-6ca19d4a57fd",
+    "title": "Community Engagement Manager, Data Centers (Ohio)",
+    "company": "Anthropic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174211-community-engagement-manager-data-centers-ohio",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-f4ac0375a8c2",
+    "title": "Chief of Staff to CTO",
+    "company": "Dropbox",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Role Description We’re looking for a strategic Chief of Staff to partner with Dropbox’s Chief Technology Officer. You’ll serve as a trusted advisor to the CTO advance priorities, address issues across teams, and prepare for important decisions. You’ll lead selected cross-functional initiatives, bring together the information leaders need to act, and ensure decisions translate into&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174209-chief-of-staff-to-cto",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-94724ef9acef",
+    "title": "Community Engagement Manager, Data Centers (Montana & Utah)",
+    "company": "Anthropic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the&hellip;",
+    "required_skills": [
+      "business development"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174208-community-engagement-manager-data-centers-montana-utah",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-dcca403f581c",
+    "title": "Business Development Representative, DBX Agent Cloud",
+    "company": "Dropbox",
+    "location": "Canada",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Role Description Dropbox is expanding its role in the infrastructure that powers applications and AI. DBX Agent Cloud brings together developer-focused infrastructure offerings, including DBX Object Storage. Our recent acquisition of Tigris, a globally distributed, S3-compatible object-storage platform, accelerates this direction. As a Business Development Representative, you will own building the pipeline for this emerging&hellip;",
+    "required_skills": [
+      "business development"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174205-business-development-representative-dbx-agent-cloud",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-a9e1b1c0d246",
+    "title": "Community Engagement Manager, Data Centers (Louisiana)",
+    "company": "Anthropic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174204-community-engagement-manager-data-centers-louisiana",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-99fe6af9844d",
+    "title": "Creative Technologist",
+    "company": "Superside",
+    "location": "LATAM",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Superside is hiring a Creative Technologist to turn how our creatives work into skills: reusable, documented capabilities that AI agents run. You're a designer first, with strong visual judgment plus the systems thinking and curiosity to build. You work with AI coding agents, deliver real client work through your skills to learn where they break,&hellip;",
+    "required_skills": [
+      "creative & design"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174202-creative-technologist",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-63660f33a283",
+    "title": "Account Executive, Acquisition",
+    "company": "Dropbox",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Role Description As an Account Executive on the Acquisition team, you will help Dropbox expand how we bring our Product Suite and emerging AI products to new customers. In this role, you’ll focus on identifying, engaging, and developing opportunities with net new customers. You’ll work with prospects to understand their needs, learn which use cases&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174200-account-executive-acquisition",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-ae65bc39a460",
+    "title": "CMC & Manufacturing Lead, Life Sciences",
+    "company": "Anthropic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the&hellip;",
+    "required_skills": [
+      "healthcare & medical"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174199-cmc-manufacturing-lead-life-sciences",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-edd0844d9fed",
+    "title": "Senior Revenue Operations Manager",
     "company": "SEON",
     "location": "USA",
     "remote": true,
@@ -400,454 +519,335 @@
     "salary": null,
     "description": "SEON is the fraud prevention platform that stops complex automated attacks without adding unnecessary friction. SEON is the fraud prevention platform that stops complex automated attacks without adding unnecessary friction. It combines 1,100+ real-time, first-party signals with AI to surface patterns that are hard to see otherwise. Digital footprint, device and behavior data let SEON&hellip;",
     "required_skills": [
-      "sales"
+      "product & operations"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174062-vice-president-solutions-engineering-growth",
+    "url": "https://jobicy.com/jobs/174197-senior-revenue-operations-manager",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-fcc9cfe89189",
-    "title": "Sales Development Representative",
-    "company": "Socket",
+    "id": "jobicy-53115cc69acd",
+    "title": "Member Support Specialist",
+    "company": "Fruitful Ventures",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "About Us Socket helps devs and security teams ship faster by cutting out security busywork. Thousands of orgs use Socket to safely find, audit, and manage open source code. Our customers - from Anthropic to xAI, and Figma to Vercel - love Socket (just check out their tweets to see for yourself!) Founded by Feross&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174061-sales-development-representative-4",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-6fad54006ab2",
-    "title": "Software Engineering Manager, Insurance (Hands-On) - Canada",
-    "company": "NerdWallet",
-    "location": "Canada",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At NerdWallet, we’re on a mission to bring clarity to all of life’s financial decisions, and every great mission needs a team of exceptional Nerds. We’ve built an inclusive, flexible, and candid culture where you’re empowered to grow and take informed risks. We invest in your well-being, development, and ability to make an impact because&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174060-software-engineering-manager-insurance-hands-on-canada",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-d97b34f9dd96",
-    "title": "HRIS Analyst",
-    "company": "Huntress",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber&hellip;",
-    "required_skills": [
-      "hr & recruiting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174059-hris-analyst-2",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-6314f1f1a302",
-    "title": "Product Success Manager II (Teamworks Football, Professional, North America)",
-    "company": "Teamworks",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "We're hiring a Product Success Manager (Teamworks Football, Professional, North America) to be the dedicated point of contact for all 32 NFL teams on our football products, driving adoption, deepening relationships, and uncovering the next stage of growth. I'm Sam Curtis, Director, Football Product Success at Teamworks. Our Coaching and Player Personnel products are widely&hellip;",
+    "description": "Fruitful is the financial membership that transforms every paycheck into progress—guided by experts and powered by AI automation. Through our proprietary Money Map, Fruitful converts financial advice into a personalized money system that automates someone's entire financial life with a single click—closing the long-standing execution gap in financial planning. Members partner with a dedicated CERTIFIED&hellip;",
     "required_skills": [
       "customer support & success"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174058-product-success-manager-ii-teamworks-football-professional-north-america-2",
+    "url": "https://jobicy.com/jobs/174195-member-support-specialist-2",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-0d10a6551205",
-    "title": "Director, Deal Desk",
-    "company": "SEON",
+    "id": "jobicy-72f201e7ce58",
+    "title": "Enterprise Sales Director",
+    "company": "Chili Piper",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "SEON is the fraud prevention platform that stops complex automated attacks without adding unnecessary friction. SEON is the fraud prevention platform that stops complex automated attacks without adding unnecessary friction. It combines 1,100+ real-time, first-party signals with AI to surface patterns that are hard to see otherwise. Digital footprint, device and behavior data let SEON&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174057-director-deal-desk-2",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-41443ce7d6cd",
-    "title": "Customer Success Engineer",
-    "company": "Socket",
-    "location": "Canada,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Us Socket helps devs and security teams ship faster by cutting out security busywork. Thousands of orgs use Socket to safely find, audit, and manage open source code. Our customers - from Anthropic to xAI, and Figma to Vercel - love Socket (just check out their tweets to see for yourself!) Founded by Feross&hellip;",
-    "required_skills": [
-      "technical support"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174056-customer-success-engineer-2",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-ef216e85b86a",
-    "title": "Software Engineering Manager, Insurance (Hands-On)",
-    "company": "NerdWallet",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At NerdWallet, we’re on a mission to bring clarity to all of life’s financial decisions, and every great mission needs a team of exceptional Nerds. We’ve built an inclusive, flexible, and candid culture where you’re empowered to grow and take informed risks. We invest in your well-being, development, and ability to make an impact because&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174055-software-engineering-manager-insurance-hands-on",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-f5d1e91f5624",
-    "title": "Principal Applied AI Engineer / Forward-Deployed Engineer",
-    "company": "Qualified Digital",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Principal Applied AI Engineer / Forward-Deployed Engineer About the Role We’re seeking a Principal Applied AI Engineer / Forward-Deployed Engineer to join our growing team. This is a full-time, remote position reporting to the EVP, Applied AI. This role is ideal for a senior engineer who enjoys working directly with business teams and clients to&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174054-principal-applied-ai-engineer-forward-deployed-engineer-2",
-    "date_posted": "2027-01-01"
-  },
-  {
-    "id": "jobicy-1837d8512ff4",
-    "title": "Associate Account Manager, Service Providers",
-    "company": "Huntress",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber&hellip;",
+    "description": "About Chili Piper Chili Piper is a B2B SaaS company that helps GTM teams turn inbound leads into qualified meetings - instantly. Our Demand Conversion Platform makes it easier for buyers and sellers to connect fast, without the usual friction in the funnel. We’re a fully remote, global team that loves building solutions that truly&hellip;",
     "required_skills": [
       "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174053-associate-account-manager-service-providers",
+    "url": "https://jobicy.com/jobs/174194-enterprise-sales-director",
     "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-e44926b98e3f",
-    "title": "Staff Software Engineer, Performance & Scalability",
-    "company": "Domino Data Lab",
+    "id": "jobicy-5b544fed070d",
+    "title": "Revenue Accounting Manager | United States | Remote",
+    "company": "Grafana Labs",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Who we are At Domino, we build solutions that help the largest, highly regulated organizations adopt AI to accelerate mission-critical use cases. Our platform integrates a streamlined model and app development environment, advanced model, agent, and app hosting capabilities, and novel governance capabilities providing regulator-ready AI at scale. Our customers — like Johnson &amp; Johnson,&hellip;",
+    "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving&hellip;",
     "required_skills": [
-      "devops & infrastructure"
+      "finance & accounting"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174052-staff-software-engineer-performance-scalability",
-    "date_posted": "2026-12-31"
+    "url": "https://jobicy.com/jobs/174193-revenue-accounting-manager-united-states-remote",
+    "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-2a1c57a0234a",
-    "title": "Product Manager",
-    "company": "AlertMedia",
+    "id": "jobicy-60d44e50f70e",
+    "title": "Principal Frontend Engineer",
+    "company": "ClickUp",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Do work that matters. At AlertMedia, we help organizations protect their people, operations, and brand. Our modern Risk Intelligence and Response platform empowers teams to detect emerging threats, assess impact, and respond with confidence. We believe building resilience should be simpler—and it starts with bringing critical information and workflows together in one unified platform. Our&hellip;",
+    "description": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and&hellip;",
     "required_skills": [
-      "product & operations"
+      "software engineering"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174051-product-manager-5",
-    "date_posted": "2026-12-31"
+    "url": "https://jobicy.com/jobs/174192-principal-frontend-engineer-2",
+    "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-275506bb53a7",
-    "title": "Product Marketing Lead",
-    "company": "SeatGeek",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "SeatGeek believes live events are powerful experiences that unite humans. With our technological savvy and fan-first attitude we’re simplifying and modernizing the ticketing industry. As a Product Marketing Lead, reporting to the Head of Product Marketing, you will be responsible for core positioning, messaging and go-to-market of key products, articulating their unique benefits to clients&hellip;",
-    "required_skills": [
-      "marketing & sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174050-product-marketing-lead-7",
-    "date_posted": "2026-12-31"
-  },
-  {
-    "id": "jobicy-91a738343140",
-    "title": "Marketing Campaigns and Programs Associate",
-    "company": "Harness",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors including Goldman Sachs, Menlo Ventures, IVP, Unusual Ventures, Citi Ventures, and more. As AI accelerates code&hellip;",
-    "required_skills": [
-      "marketing & sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174049-marketing-campaigns-and-programs-associate-2",
-    "date_posted": "2026-12-31"
-  },
-  {
-    "id": "jobicy-7cb1b47379fb",
-    "title": "Revenue Operations Engineer",
-    "company": "DeleteMe",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About DeleteMe: DeleteMe is the leader in proactive privacy protection. We help security teams reduce their human attack surface by continuously monitoring and removing exposed personal data (PII) from the open web — the very data threat actors use to launch social engineering, phishing, Gen-AI deepfake, doxxing campaigns, physical threats, and identity fraud. Operating as&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174048-revenue-operations-engineer",
-    "date_posted": "2026-12-31"
-  },
-  {
-    "id": "jobicy-ee815fbfc3f7",
-    "title": "Program Manager",
+    "id": "jobicy-24ca600fa6d9",
+    "title": "Senior Growth Manager, Demand",
     "company": "Liftoff",
-    "location": "USA",
+    "location": "Canada",
     "remote": true,
     "location_restriction": null,
     "salary": null,
     "description": "Liftoff is a leading AI-powered performance marketing platform for the mobile app economy. Our end-to-end technology stack helps app marketers acquire and retain high-value users, while enabling publishers to maximize revenue across programmatic and direct demand. Liftoff’s solutions, including Accelerate, Direct, Monetize, Intelligence, and Vungle Exchange, support over 6,600 mobile businesses across 74 countries in&hellip;",
     "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174190-senior-growth-manager-demand",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-9571a7ee6d09",
+    "title": "Senior Software Engineer, Internally Deployed Products",
+    "company": "ClickUp",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174189-senior-software-engineer-internally-deployed-products-2",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-80fa59e79da9",
+    "title": "Content Marketing Strategist (Canada)",
+    "company": "Brafton",
+    "location": "Canada",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider \"marketing content.\" We create result-focused strategies and content to drive SEO, social engagement and leads for our clients. Our teams continuously build expertise across new media&hellip;",
+    "required_skills": [
+      "seo"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174188-content-marketing-strategist-canada",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-23c9a5386c08",
+    "title": "Account Manager, Japan",
+    "company": "StackAdapt",
+    "location": "Japan",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable results across the entire customer journey. The most forward-thinking marketers choose StackAdapt to orchestrate high-impact campaigns across&hellip;",
+    "required_skills": [
+      "customer support & success"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174186-account-manager-japan-2",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-5822e3c3e96d",
+    "title": "Lead Engineer (South Korea)",
+    "company": "BJAK",
+    "location": "South Korea",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174185-lead-engineer-south-korea-2",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-9e75809b7d45",
+    "title": "Technical Project Manager (Managed Kubernetes)",
+    "company": "Nebius",
+    "location": "Europe",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+    "required_skills": [
       "project & program management"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174046-program-manager",
-    "date_posted": "2026-12-31"
+    "url": "https://jobicy.com/jobs/174184-technical-project-manager-managed-kubernetes-2",
+    "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-4133ae68da37",
-    "title": "Solution Architect",
-    "company": "Domino Data Lab",
-    "location": "USA",
+    "id": "jobicy-82a50702a137",
+    "title": "Supply Chain Manager",
+    "company": "Nebius",
+    "location": "APAC",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Who we are At Domino, we build solutions that help the largest, highly regulated organizations adopt AI to accelerate mission-critical use cases. Our platform integrates a streamlined model and app development environment, advanced model, agent, and app hosting capabilities, and novel governance capabilities providing regulator-ready AI at scale. Our customers — like Johnson &amp; Johnson,&hellip;",
-    "required_skills": [
-      "devops & infrastructure"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174045-solution-architect-2",
-    "date_posted": "2026-12-31"
-  },
-  {
-    "id": "jobicy-040c2fb4d50b",
-    "title": "Manager, Supply Performance",
-    "company": "SeatGeek",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "SeatGeek believes live events are powerful experiences that unite humans. With our technological savvy and fan-first attitude we’re simplifying and modernizing the ticketing industry. As the leader of the Supply Performance function, you will sit at the intersections of analytics, business strategy, sales &amp; client management, AI adoption, and operational execution. Reporting to the Vice&hellip;",
+    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
     "required_skills": [
       "product & operations"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174043-manager-supply-performance",
-    "date_posted": "2026-12-31"
+    "url": "https://jobicy.com/jobs/174183-supply-chain-manager",
+    "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-7c5eff001717",
-    "title": "Senior UX Designer (Contractor)",
-    "company": "Findem",
-    "location": "USA",
+    "id": "jobicy-958ae09c3124",
+    "title": "Principal Solutions Architect, Japan",
+    "company": "Nebius",
+    "location": "Japan",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "What is Findem: Findem is the AI platform for talent outcomes. Its Labeling Engine transforms billions of unstructured people data points into verified Success Signals — context about what drives success — and Relationship Signals — insight into how people are connected and where influence flows. Together, these give customers a competitive edge in hiring,&hellip;",
-    "required_skills": [
-      "web, ui & ux design"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174042-senior-ux-designer-contractor-2",
-    "date_posted": "2026-12-31"
-  },
-  {
-    "id": "jobicy-86825960101e",
-    "title": "Customer Support Specialist",
-    "company": "Everway",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway, we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're creating a world where differences are recognized and&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174041-customer-support-specialist-2",
-    "date_posted": "2026-12-31"
-  },
-  {
-    "id": "jobicy-d0690ab26781",
-    "title": "Forward Deployed Engineer - DevOps/SRE",
-    "company": "Harness",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors including Goldman Sachs, Menlo Ventures, IVP, Unusual Ventures, Citi Ventures, and more. As AI accelerates code&hellip;",
+    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
     "required_skills": [
       "devops & infrastructure"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174040-forward-deployed-engineer-devops-sre-2",
-    "date_posted": "2026-12-31"
+    "url": "https://jobicy.com/jobs/174182-principal-solutions-architect-japan",
+    "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-8670a829ff8b",
-    "title": "Territory Manager (North Arkansas)",
-    "company": "Halter",
-    "location": "USA",
+    "id": "jobicy-0efd0d118116",
+    "title": "Enterprise Account Executive",
+    "company": "Standard Template Labs",
+    "location": "Germany,  UK",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no&hellip;",
+    "description": "STLabs is an AI service management platform that resolves employee requests end-to-end, grounded in a living model of the enterprise. This matters because we're able to resolve requests with full context - the people, systems, services, and policies that define how an organization actually runs. Requests that used to take days of back-and-forth resolve in&hellip;",
     "required_skills": [
       "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174038-territory-manager-north-arkansas-2",
-    "date_posted": "2026-12-31"
+    "url": "https://jobicy.com/jobs/174181-enterprise-account-executive-10",
+    "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-795711f6e8a6",
-    "title": "Enterprise Sales Manager",
-    "company": "Swoogo",
+    "id": "jobicy-7868f91ffb16",
+    "title": "Executive Assistant",
+    "company": "Ping Identity",
+    "location": "Australia",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They&hellip;",
+    "required_skills": [
+      "admin & virtual assistance"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174180-executive-assistant",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-4310f1f37b66",
+    "title": "Insurance Producer - Attleboro, MA",
+    "company": "Horace Mann Educators Corporation",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Who You Are You're a sales leader who doesn't just manage a number; you build the people behind it. You've spent time in the trenches as an enterprise AE, you know what great looks like, and you're genuinely fired up to coach others to get there. You lead with empathy and accountability in equal measure,&hellip;",
+    "description": "Join Horace Mann: Empower Educators, Achieve Financial Success Ready to Make a Difference? Join Horace Mann today and take the first step toward achieving your career and financial goals while making a meaningful impact on the educators you serve. Together, we can help educators secure their future while empowering you to achieve your own. As&hellip;",
     "required_skills": [
       "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174037-enterprise-sales-manager",
-    "date_posted": "2026-12-31"
+    "url": "https://jobicy.com/jobs/174179-insurance-producer-attleboro-ma",
+    "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-0fd88e471d68",
-    "title": "Regional Sales Lead (Kansas)",
-    "company": "Halter",
+    "id": "jobicy-022d994818d3",
+    "title": "Release Strategist, Professional Services",
+    "company": "LaunchDarkly",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no&hellip;",
+    "description": "About the Job: Most companies don’t have a “release problem” so much as a way-of-working problem. Shipping live functionality to their customers takes too long, depends on a few heroes, or happens with fingers crossed, and AI-assisted development is raising the stakes. LaunchDarkly Professional Services is helping our most strategic customers change that, and we’re&hellip;",
+    "required_skills": [
+      "project & program management"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174178-release-strategist-professional-services-2",
+    "date_posted": "2027-01-01"
+  },
+  {
+    "id": "jobicy-708ce269a872",
+    "title": "Enterprise Account Executive",
+    "company": "Ping Identity",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They&hellip;",
     "required_skills": [
       "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174036-regional-sales-lead-kansas-2",
-    "date_posted": "2026-12-31"
+    "url": "https://jobicy.com/jobs/174176-enterprise-account-executive-9",
+    "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-b0318ed0c1ab",
-    "title": "Paralegal",
-    "company": "Teamshares",
+    "id": "jobicy-8431aabe3785",
+    "title": "Insurance Producer - Atlanta, GA",
+    "company": "Horace Mann Educators Corporation",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "About Teamshares Teamshares (Nasdaq: TMS) is a technology-enabled acquirer of small and midsize businesses. We buy companies with $0.5 million to $5 million in EBITDA, integrate them with our platform, and help employees become owners. Founded in 2019, we operate 90+ subsidiaries with more than $500 million in consolidated revenue across 40+ industries and 30&hellip;",
+    "description": "Join Horace Mann: Empower Educators, Achieve Financial Success Ready to Make a Difference? Join Horace Mann today and take the first step toward achieving your career and financial goals while making a meaningful impact on the educators you serve. Together, we can help educators secure their future while empowering you to achieve your own. As&hellip;",
     "required_skills": [
-      "legal & compliance"
+      "sales"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174035-paralegal-3",
-    "date_posted": "2026-12-31"
+    "url": "https://jobicy.com/jobs/174175-insurance-producer-atlanta-ga",
+    "date_posted": "2027-01-01"
   },
   {
-    "id": "jobicy-ea285797420c",
-    "title": "Senior Account Manager, Affiliate Marketing",
-    "company": "Acceleration Partners",
+    "id": "jobicy-7b3239aeab66",
+    "title": "Head of Procurement",
+    "company": "LaunchDarkly",
     "location": "USA",
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Senior Account Manager, Affiliate Marketing Location: The Senior Account Manager, Affiliate Marketing position is a remote, work-from-home role, as are all positions at Acceleration Partners. West Coast-based candidates are preferred. Some travel is required for client meetings, internal meetings, conferences, and other events. The Role As a Senior Account Manager, you will own the planning&hellip;",
+    "description": "About the Job: LaunchDarkly is looking for a Head of Procurement to join our Accounting team. As the owner of the Procurement function, you will design and drive the end-to-end procure-to-pay (“P2P”) process, partner closely with Accounting, FP&amp;A, Legal and cross-functional stakeholders (e.g. Engineering, Product, Go-to-Market, Ops) and ensure the vendor ecosystem supports our strategic&hellip;",
     "required_skills": [
-      "marketing & sales"
+      "product & operations"
     ],
     "requirements": [],
     "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174034-senior-account-manager-affiliate-marketing",
-    "date_posted": "2026-12-31"
-  },
-  {
-    "id": "jobicy-96c81649b487",
-    "title": "Scaled Client Engagement & Success Manager",
-    "company": "Wellhub",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we’re&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174033-scaled-client-engagement-success-manager-2",
-    "date_posted": "2026-12-31"
+    "url": "https://jobicy.com/jobs/174174-head-of-procurement",
+    "date_posted": "2027-01-01"
   },
   {
     "id": "remotive-ca3b2f90679b",
@@ -1089,6 +1089,111 @@
     "date_posted": "2026-12-02"
   },
   {
+    "id": "arbeitnow-93fb630bece2",
+    "title": "Pre-Sales Manager (m/w/d)",
+    "company": "Enpal",
+    "location": "Remote",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-gestützte Plattform Enpal.One +, die tausende Systeme intelligent vernetzt und Strombezug sowie -einspeisung effizient am Energiemarkt optimiert. Bist Du bereit für Lösungen, die mehr als nur ein Versprechen sind und täglich echte Lebensqualität in tausende Haushalte bringen? Was du bei Enpal gestaltest, liefert morgen sauberen Strom und verändert nachhaltig, wie wir Energie nutzen. Deine Aufgaben Als erste:r Ansprechpartner:in für unsere Kunden fungierst du als zentrale Schnittstelle und sorgst dafür, dass sie sich gut aufgehoben fühlen. Du bist verantwortlich für die effiziente Koordination und Terminierung der Gespräche mit unseren Sales Managern, um einen reibungslosen Ablauf zu gewährleisten. Die Vorbereitung der Kunden auf ihre Expertengespräche liegt in deiner Hand. Durch deine überzeugende Kommunikation schaffst du es, unsere Kunden nicht nur zufriedenzustellen, sondern sie langfristig zu begeistern und zu Fans zu machen. Mit deinem Engagement trägst du aktiv zur Optimierung unserer internen Prozesse bei und arbeitest eng mit den anderen Abteilungen zusammen, um bestmögliche Ergebnisse zu erzielen. Dein Profil Eine sympathische, aufgeschlossene und kommunikationsstarke Persönlichkeit zeichnet dich aus, wodurch du leicht mit verschiedenen Menschen in Kontakt kommst. Teamgeist liegt dir im Blut – du arbeitest gerne im Team und trägst aktiv zu einer positiven und unterstützenden Arbeitsatmosphäre bei. Mit einer selbständigen und gut organisierten Arbeitsweise meisterst du deine Aufgaben effizient und behältst auch in stressigen Situationen den Überblick. Deine positive Ausstrahlung wirkt motivierend auf dein Umfeld und sorgt für eine angenehme Zusammenarbeit. Hervorragende Deutschkenntnisse runden dein Profil ab und ermöglichen dir eine präzise und professionelle Kommunikation in Wort und Schrift. Du überzeugst nicht nur durch dein Fachwissen, sondern auch durch deine proaktive Herangehensweise und deinen lösungsorientierten Arbeitsstil. Du bist interessiert, auch wenn du nicht alle Anforderungen erfüllst? Bewirb dich trotzdem! Wir freuen uns darauf, dein Potenzial zu entdecken - unabhängig davon, ob deine Erfahrung jede einzelne Voraussetzung erfüllt. ☀️ Darauf kannst Du Dich freuen Arbeite in Deutschlands erstem grünen Unicorn - Gestalte aktiv die solare Energiewende mit. Die Sonne scheint auf der ganzen Welt - Bei Enpal arbeitest du mit einem hochmotivierten, diversen Team aus über 65 Nationalitäten. Grown-up Business &amp; Startup Spirit - In unserem modernen Office in Berlin-Friedrichshain findest du von höhenverstellbaren Tischen, Tischtennisplatte bis gefüllten Getränkekühlschränken und Barista-Coffee alles was das Herz begehrt. Dein Kick-start bei Enpal - Onboarding-Tag mit Welcome Bag, Buddy-Programm und einem Team, das dich wirklich abholt. Bleib auf dem Laufenden &amp; gestalte mit - Transparente All-Hands, kurze Entscheidungswege und eine offene Feedback-Kultur, denn ohne Fehler gibt es keinen Fortschritt. Energiewende geht nur gemeinsam - Bei Enpal erwartet dich ein legendärer Teamspirit und unvergessliche Team- und Companyevents. Dein Extra-Boost - 29 + 2 Urlaubstage, vergünstigte Mitgliedschaft bei Wellhub und Corporate Benefits. Alles, was dir hilft, Arbeit und Leben gut zu verbinden. Wir bei Enpal sind stolz auf die Vielfältigkeit unseres Teams. Weder bei der Einstellung noch während des Beschäftigungsverhältnisses werden Entscheidungen auf Basis von Hautfarbe, Religion oder religiösen Glaubens, ethnischer oder nationaler Herkunft, Nationalität, Geschlechteridentität, sexuelle Orientierung, Behinderung oder Alter getroffen. Enpal steht für einen sicheren Arbeitsplatz und geht gegen Diskriminierung und Belästigung jeglicher Art vor. Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/enpal/remote-pre-sales-manager-7397",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-1ec7f4bb73eb",
+    "title": "Selbstständiger Finanzberater",
+    "company": "DeinFinanzexperte24.de",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Wie Sie bei DeinFinanzexperte24.de arbeiten DeinFinanzexperte24.de verbindet persönliche Beratung mit digitalen Lösungen für Finanzen, Versicherungen, Vermögensaufbau, Immobilien und Finanzierung. Um komplexe Themen verständlich zu machen und langfristige Kundenbeziehungen aufzubauen, suchen wir eine engagierte Verstärkung für unser Team von 11 bis 50 Mitarbeitenden. Ihre Aufgaben im Bereich Finanzberatung Sie beraten Kunden eigenverantwortlich zu Finanzthemen, Versicherungen und Vermögensaufbau. Dabei vergleichen Sie Angebote, erstellen individuelle Finanzanalysen und begleiten Menschen auf Basis transparenter und vertrauensvoller Ansätze bei ihren finanziellen Entscheidungen. Eigenständige Kundengewinnung. Das erwartet Sie bei uns Arbeiten im Homeoffice und flexibel remote Flexible Arbeitszeiten für Ihre persönliche Planung Berufliche Bildung und Mentoring zur Weiterentwicklung Regelmäßige Teamevents und Firmenfeiern Ihre ersten Monate In Ihren ersten Wochen übernehmen Sie die eigenständige Beratung von Kundinnen und Kunden und nutzen unsere digitalen Lösungen für passgenaue Analysen. Sie stimmen sich eng mit dem Team ab und bauen Ihren eigenen Kundenstamm im Bereich der privaten Finanzberatung auf. Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "private banking"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/deinfinanzexperte24de/selbststandiger-finanzberater-berlin-496267",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-d27ca4dae23d",
+    "title": "Mitarbeiter:in Marketing & Content in Teilzeit (m/w/d)",
+    "company": "docunest GmbH",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Über docunest docunest ist die Software für Steuerkanzleien: Mandantenportal, digitale Freizeichnungen, Aufträge für wiederkehrende Mandantenarbeit, KI-Buchhaltung mit DATEV-Anbindung und Zeiterfassung. Wir sind ein kleines, schnell wachsendes Team und haben viel zu erzählen: neue Funktionen, Geschichten aus Kanzleien, Wissen rund um KI und Digitalisierung. Dafür suchen wir dich. Deine Aufgaben Du betreust unsere Social-Media-Kanäle, vor allem LinkedIn: Themen planen, Beiträge schreiben, veröffentlichen und auf Kommentare antworten. Du schreibst Artikel für unsere Website, die Steuerkanzleien wirklich weiterhelfen und bei Google und in KI-Suchen gefunden werden. Du erstellst Content in allen Formaten: Grafiken, kurze Videos, Bildschirmaufnahmen, Newsletter. Du arbeitest dabei täglich mit KI: Du erzeugst Texte, Bilder und Videos mit KI-Tools, nutzt unsere Skills (fertige Arbeitsanleitungen für die KI) und entwickelst sie weiter. Du machst aus einem Thema mehrere Inhalte, zum Beispiel aus einem Webinar einen Artikel, drei Beiträge und einen Clip. Du schaust dir an, was gut läuft und was nicht, und leitest daraus die nächsten Ideen ab. Das bringst du mit Du hast Erfahrung in Marketing, Content oder Social Media, ob aus Job, Ausbildung oder Studium. Ein bestimmter Abschluss ist uns nicht wichtig. Du kannst gut mit KI-Tools wie Claude oder ChatGPT umgehen, holst starke Ergebnisse heraus und merkst, wann ein KI-Text noch nicht gut genug ist. Du schreibst gern und gut: klar, fehlerfrei und ohne Floskeln. Du hast ein Gespür dafür, welche Beiträge Menschen lesen und welche sie wegwischen. Du hast schon Inhalte erstellt, ob im Job, im Studium oder für ein eigenes Projekt, und kennst Tools wie Canva oder CapCut. Du arbeitest selbstständig und bringst eigene Ideen mit. Mit Steuern musst du dich nicht auskennen. Du solltest aber Lust haben, dich in die Welt der Kanzleien einzuarbeiten. Sehr gutes Deutsch in Wort und Schrift. Das bieten wir Direkte Zusammenarbeit mit dem Gründer und kurze Entscheidungswege. Freiraum: Deine Ideen gehen online, statt in Abstimmungsrunden zu verschwinden. Inhalte mit deiner Handschrift, die du später als Arbeitsproben zeigen kannst. Flexible Arbeitszeiten, die zu deinem Alltag passen. Du arbeitest komplett remote. Interesse? Bewirb dich direkt hier mit deinem Lebenslauf und zwei bis drei Arbeitsproben. Das können Beiträge, Texte, Videos oder ein eigener Kanal sein, gern auch als Link. Ein klassisches Anschreiben brauchen wir nicht. Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "social media manager"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/docunest-gmbh/mitarbeiterin-marketing-content-in-teilzeit-berlin-198926",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-6444776a1774",
+    "title": "Product Manager, Agent Platform",
+    "company": "0G",
+    "location": "Remote",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About the Role 0G is building the platform that enables AI agents to complete complex, long-running tasks. We’re looking for a Product Manager to own the 0G Agent Harness, agent memory, tooling, evals and developer APIs . Your focus will be making agents fast, reliable and capable—from accessing tools and retaining useful context to completing tasks with minimal intervention. You’ll work closely with engineering to understand developer needs, define priorities and use evaluation results to guide product decisions. This role suits someone who has built LLM platforms, API products, search and retrieval systems or developer tools. You may have started as an engineer; what matters is your ability to combine technical depth with strong product judgment. What You’ll Do Own the Agent Platform roadmap Define the product direction, requirements and priorities for the 0G Agent Harness. Understand developer use cases and translate them into platform capabilities, clear specifications and measurable outcomes. Make trade-offs across capability, reliability, latency, cost and developer experience. Build capabilities for complex, long-running tasks Own the product roadmap for agent memory and tooling, including browser access, sandbox environments, tool calling and payment modules. Identify where agents lose context, misuse tools, stall or fail to complete tasks, and prioritise improvements with engineering. Define expected behaviour, failure handling and acceptance criteria for new capabilities. Make product decisions from evals Partner with engineering to develop evaluations grounded in real user tasks. Establish measures for task completion, output quality, latency and reliability. Use eval results, production feedback and failure analysis to guide releases, identify regressions and prioritise the roadmap. Create a strong developer experience Shape developer APIs and workflows that make the platform straightforward to integrate, test and troubleshoot. Work with developers to understand adoption barriers and turn feedback into product improvements. Partner with engineering and technical content teams on documentation, examples and release communication. Drive delivery and learning Align engineering and other stakeholders around clear priorities and release goals. Stay involved from discovery through launch, assess results and refine the roadmap based on evidence. What You’ll Bring Experience owning products in LLM platforms, APIs, developer tools, search and retrieval, or related technical infrastructure. Enough technical depth to discuss APIs, system behaviour and engineering trade-offs with confidence. A track record of turning ambiguous customer needs into clear product requirements and shipped capabilities. Experience using evaluations, experiments or performance data to make product decisions. Strong judgment about which problems to solve first and how to balance near-term delivery with platform development. Clear communication and the ability to build alignment across technical and business teams. Nice to Have Previous experience as a software engineer or another hands-on technical practitioner. Experience with agent frameworks, memory systems, retrieval, tool execution or sandboxed environments. Experience building eval suites or improving the reliability of AI systems in production. Familiarity with developer communities, open-source products or API ecosystems. What to Share Alongside your résumé, tell us about a technical product you owned: the users and problem, the decisions you made, how you measured success and what changed after launch. We’re particularly interested in examples where evaluation results or failure analysis changed your product priorities. ** What we offer Purpose : The opportunity to contribute to making AI a public good Growth : A self-directed environment where you can take initiative to shape your role and career Compensation : Market-competitive compensation including, for most roles, exposure to pre-launch tokens In addition, 0G Labs is committed to the health and well being of all of our team members. To that end, we provide reimbursements towards a holistic set of experiences and courses: Core self : Transcendental Meditation Mind : Landmark Education Emotion : Art of Communication Presence : Speech Coach Body : Fitness, gym and exercise memberships/classes Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "product"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/0g/remote-product-manager-agent-platform-88618",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-2d3c9ac4177d",
+    "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
+    "company": "Rockstardevelopers GmbH",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Du baust KI-Funktionen, die Menschen bei ihrer täglichen Arbeit in einer Anwendung benutzen. Wir suchen jemanden, der das schon einmal bis in den Betrieb gebracht hat: vom Aufruf des Sprachmodells über das geprüfte Ergebnis bis zur Oberfläche. Wer KI bisher nur als Werkzeug beim eigenen Programmieren einsetzt, ist bei dieser Stelle nicht richtig. Wer wir sind Rockstardevelopers wurde 2015 in Mannheim gegründet und hat Büros in Stuttgart und München. Wir haben hunderte Projekte für Enterprise- und Mittelstandskunden umgesetzt. Seit einiger Zeit verschiebt sich unser Schwerpunkt in Richtung KI und Machine Learning, und zwar mit Lösungen, die beim Kunden produktiv gehen. Worum es geht Unser Kunde ist ein Softwarehersteller, dessen Produkte viele Anwender jeden Tag beruflich nutzen, im Web und in der App. In diese Produkte bauen wir gemeinsam mit den Entwicklern des Kunden KI-Funktionen ein. Ein Beispiel: Ein Nutzer spricht oder tippt, was er gerade erledigt hat. Die KI erkennt daraus die einzelnen Vorgänge und legt sie strukturiert an, der Nutzer gibt das Ergebnis frei, dann wird gespeichert. Die Daten in diesen Produkten sind sensibel. Entsprechend sorgfältig arbeiten wir mit ihnen. Du arbeitest in einem gemischten Team und gibst dein Wissen an die Entwickler des Kunden weiter. Der Start ist für Anfang 2027 geplant. Du arbeitest überwiegend remote und bist zum Start und zu einzelnen Terminen vor Ort beim Kunden in Deutschland. Projektsprache ist Deutsch. Der Kunde will ein festes Team, in dem das Wissen bleibt. Deshalb suchen wir dich in Festanstellung. Aufgaben KI-Funktionen in bestehende Apps und Weboberflächen einbauen Backend-Dienste für den KI-Teil entwickeln: Modellaufrufe, Werkzeugaufrufe (Tool Calling) und Ergebnisse in einem festen Schema Gesprochene und getippte Eingaben verarbeiten, bis zum geprüften Datensatz Die Freigabe durch den Menschen als festen Schritt im Ablauf bauen Testfälle mit erwartetem Ergebnis aufbauen, damit jede Änderung an Prompt oder Modell messbar wird Sorgfältig mit sensiblen Daten umgehen: so wenige Daten wie möglich ans Modell geben, Kunden sauber voneinander trennen, Zugriffe protokollieren Dein Vorgehen im Team erklären und die Entwickler des Kunden mitnehmen Das musst du mitbringen Jeder Punkt muss im Lebenslauf nachweisbar sein. Mindestens fünf Jahre Softwareentwicklung nach Ausbildung oder Studium Mindestens eine KI-Funktion auf Basis eines Sprachmodells, die du selbst gebaut hast und die Endnutzer in einem Produkt verwenden Werkzeugaufrufe (Tool Calling) oder strukturierte Ausgaben mit festem Schema in einem Projekt eingesetzt Du hast schon gemessen, ob eine KI-Funktion nach einer Änderung noch richtig arbeitet, mit Testfällen und erwartetem Ergebnis Mindestens drei Jahre Backend-Entwicklung mit TypeScript (Node.js) oder Python Mindestens zwei Jahre Frontend-Entwicklung mit Angular, React oder Vue Deutsch mindestens auf C1-Niveau, in Wort und Schrift Das bringst du idealerweise mit Das ist kein Muss, aber je mehr davon, desto besser: Entwicklung mobiler Apps, zum Beispiel mit Flutter oder React Native Spracherkennung (Speech-to-Text) in einem Projekt Selbst betriebene offene Sprachmodelle Ein Projekt mit besonders schützenswerten Daten und den Auflagen, die dazugehören Cloud-Betrieb auf AWS oder Azure Erfahrung damit, ein bestehendes Produkt zu erweitern, ohne den Kern umzubauen Arbeit in SAFe-Programmen (Release Train, PI-Planning) Was wir bieten Echte Produktivprojekte: KI-Funktionen, die beim Kunden in Betrieb gehen, statt Prototypen für die Schublade Überwiegend remote, zum Start und zu einzelnen Terminen vor Ort beim Kunden Internes Upskilling, wir investieren in deine KI-Skills MacBook (außer der Kunde stellt eigene Hardware) Flache Hierarchien, die Gründer sind deine direkten Ansprechpartner Ein Lebenslauf reicht, ein Anschreiben ist nicht nötig. Wir melden uns innerhalb weniger Tage. Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "software development"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-777857e622e9",
+    "title": "IT-Systemadministrator (m/w/d) Reinert",
+    "company": "Ritter von Gral GmbH",
+    "location": "Homeoffice",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Server-Management : Installation, Konfiguration und Wartung von Windows- und Linux-Servern in einer virtualisierten Umgebung (VMware/Hyper-V) Netzwerkadministration : Verwaltung von LAN/WAN-Netzwerken, einschließlich Switches, Router und Firewalls; Überwachung der Netzwerkperformance und -sicherheit Backup &amp; Recovery : Entwicklung von Notfallwiederherstellungsplänen Softwareverwaltung : Installation, Konfiguration und Aktualisierung von Unternehmenssoftware sowie Lizenzmanagement Monitoring : Einsatz von Monitoring-Lösungen (z.B. Nagios, Zabbix) zur Überwachung der Systemverfügbarkeit und Performance; proaktive Identifikation von Problemen Dokumentation : Erstellung und Pflege technischer Dokumentationen und Betriebsanleitungen Projektmitarbeit : Unterstützung bei der Planung und Umsetzung von IT-Projekten, z.B. Migrationen, Rollouts neuer Systeme oder Cloud-Lösungen Abgeschlossene Ausbildung als Fachinformatiker/in für Systemintegration oder vergleichbare Qualifikation Mindestens 3 Jahre Berufserfahrung in der Systemadministration Fundierte Kenntnisse in: Windows Server, Active Directory, DNS, DHCP; Netzwerktechnologien (TCP/IP, VLANs, VPN); Virtualisierungstechnologien (VMware vSphere, Microsoft Hyper-V); Backup-Lösungen (Veeam); Sicherheitslösungen (Firewalls etc.) Ausgezeichnete Problemlösungsfähigkeiten sowie analytisches Denkvermögen Teamfähigkeit sowie die Fähigkeit zur selbständigen Arbeit; hohe Kommunikationskompetenz Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/ritter-von-gral-gmbh/remote-it-systemadministrator-reinert-cottbus-360074",
+    "date_posted": null
+  },
+  {
     "id": "arbeitnow-09c97aa69f05",
     "title": "Data Analytics Engineer (m/w/d)",
     "company": "virtual7 GmbH",
@@ -1096,7 +1201,7 @@
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Data Analytics Engineer (m/w/d). Projektstandort: Bonn Zeitraum: 08. Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote-Arbeit nur in Deutschland möglich Wichtig: Projektsprache in deutsch Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Bei unserem Kunden wird neben der zentralen Datenspeicherung und einer Datenanalyseplattform mit aktuellen Softwaretools zur Analyse auch eine simulationsbasierte Prognosefähigkeit zur zukunftsbezogenen Nutzungssteuerung erarbeitet. Die Aufgaben im Detail: Die Anwendung auf der grundbefähigten Cloud sicherzustellen und weiterzuentwickeln Arbeiten mit PaaS der Data Analytics und Big Data Platform Es werden im Rahmen verschiedener Domänen vorhandene Datenquellen zu zentralisiert, aggregiert, aufbereitet und zu analysiert Aufbau und Betrieb wesentlicher Anwendungskomponenten Deployment-Prozesse CI/CD, Imagebestellung und Bereitstellung, Automatisierung sicherzustellen Schnittstellen anzubinden sowie die Nutzung der Anwendung für Analytische Aufgaben MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Studium im Bereich Data Analytics, Mathematik, Statistik oder vergleichbare Qualifikation mind. 5 Jahre Erfahrung mit Python, plotly/matplotlib/seaborn, Dash, Jupyter, PySpark oder Flink, Panads, Numpy, SciPy, Statsmodels mind. 5 Jahre Erfahrung mit ETL/ELT Prozessen/Workflows, MinIO, Apache Airflow, Apache Iceberg, Trino mind. 5 Jahre Erfahrung mit Deskriptiven und induktive Statistik, Explorative Datenanalyse zur Muster- und Trenderkennung in Massendaten, Statistische Absicherung von Testergebnissen mind. 3 Jahre Erfahrung im Bereich Machine Learning, Anomaly Detection, Feature Engineering mind. 3 Jahre Erfahrung mit relationalen DB, PostgreSQL, Oracle, MySQL mind. 3 Jahre Erfahrung mit agilen Arbeitsweisen, Scrum, Kanban mind. 3 Jahre Erfahrung mit Big Data Processsing Frameworks mind. 3 Jahre Erfahrung in der Build Automatisierung CI/CD Pipelines, GiLab Pipelines mind. 3 Jahre Erfahrung in Datenvisualisierung, Exploration, Apache Superset mind. 3 Jahre Erfahrung in Anwendung von Softwarequalitätssicherungs-Prinzipien, Code Review, Clean Code, SOLID, statische Code Analyse mind. 1 Jahr Erfahrung in Linux System Administration mind. 1 Jahr Erfahrung mit Containertechnologien Kubernetes #LI-DNI Wenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung. Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker, Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen. Anna-Lena, Alicja, Jörg und Svenja virtual7 Recruiting-Team Alicja Okuniewicz, Anna-Lena Röcker, Jörg Becker +49 721 619017 31 Find Jobs in Germany on Arbeitnow",
+    "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Data Analytics Engineer (m/w/d). Projektstandort: Bonn Zeitraum: 08. Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote-Arbeit nur in Deutschland möglich Wichtig: Projektsprache in deutsch Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Bei unserem Kunden wird neben der zentralen Datenspeicherung und einer Datenanalyseplattform mit aktuellen Softwaretools zur Analyse auch eine simulationsbasierte Prognosefähigkeit zur zukunftsbezogenen Nutzungssteuerung erarbeitet. Die Aufgaben im Detail: Die Anwendung auf der grundbefähigten Cloud sicherzustellen und weiterzuentwickeln Arbeiten mit PaaS der Data Analytics und Big Data Platform Es werden im Rahmen verschiedener Domänen vorhandene Datenquellen zu zentralisiert, aggregiert, aufbereitet und zu analysiert Aufbau und Betrieb wesentlicher Anwendungskomponenten Deployment-Prozesse CI/CD, Imagebestellung und Bereitstellung, Automatisierung sicherzustellen Schnittstellen anzubinden sowie die Nutzung der Anwendung für Analytische Aufgaben MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Studium im Bereich Data Analytics, Mathematik, Statistik oder vergleichbare Qualifikation mind. 5 Jahre Erfahrung mit Python, plotly/matplotlib/seaborn, Dash, Jupyter, PySpark oder Flink, Panads, Numpy, SciPy, Statsmodels mind. 5 Jahre Erfahrung mit ETL/ELT Prozessen/Workflows, MinIO, Apache Airflow, Apache Iceberg, Trino mind. 5 Jahre Erfahrung mit Deskriptiven und induktive Statistik, Explorative Datenanalyse zur Muster- und Trenderkennung in Massendaten, Statistische Absicherung von Testergebnissen mind. 3 Jahre Erfahrung im Bereich Machine Learning, Anomaly Detection, Feature Engineering mind. 3 Jahre Erfahrung mit relationalen DB, PostgreSQL, Oracle, MySQL mind. 3 Jahre Erfahrung mit agilen Arbeitsweisen, Scrum, Kanban mind. 3 Jahre Erfahrung mit Big Data Processsing Frameworks mind. 3 Jahre Erfahrung in der Build Automatisierung CI/CD Pipelines, GiLab Pipelines mind. 3 Jahre Erfahrung in Datenvisualisierung, Exploration, Apache Superset mind. 3 Jahre Erfahrung in Anwendung von Softwarequalitätssicherungs-Prinzipien, Code Review, Clean Code, SOLID, statische Code Analyse mind. 1 Jahr Erfahrung in Linux System Administration mind. 1 Jahr Erfahrung mit Containertechnologien Kubernetes #LI-DNI Wenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung. Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker, Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen. Anna-Lena, Alicja, Jörg und Svenja virtual7 Recruiting-Team Alicja Okuniewicz, Anna-Lena Röcker, Jörg Becker +49 721 619017 31 Find more English Speaking Jobs in Germany on Arbeitnow",
     "required_skills": [
       "customer cluster defense & public security",
       "remote"
@@ -1140,29 +1245,6 @@
     "requirements": [],
     "source": "Arbeitnow",
     "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-acf7f69be6d0",
-    "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
-    "company": "Timetoact Group",
-    "location": "Köln",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Begleite unsere Kunden auf ihrem Weg in die Digitalisierung! Wofür wir dich suchen Millionen Menschen verlassen sich darauf, dass digitale Prozesse und der Datenaustausch zwischen Behörden zuverlässig und sicher funktionieren. Als Teil unseres Center of Excellence Software Quality Assurance &amp; Test Management gestaltest du gemeinsam mit unseren Kunden die Qualitätssicherung geschäftskritischer IT-Systeme in der öffentlichen Verwaltung. Was du bei uns bewegst Du planst und realisierst risikobasierte Integrations-, System-, Regressions- und Abnahmetests, insbesondere für Datenaustausch- und Batchverfahren. Du analysierst Anforderungen hinsichtlich ihrer Testbarkeit, erstellst Testfälle und stellst geeignete Testdaten bereit. Du dokumentierst und analysierst Fehler und unterstützt bei fachlichen Abnahmen und Freigabeentscheidungen. Du etablierst und optimierst Testprozesse, Testmanagement-Werkzeuge und automatisierte Regressionstests. Du nutzt KI-gestützte Werkzeuge zur effizienten Erstellung von Testfällen, Testdaten und Testautomatisierungen. Du gestaltest unsere Testing-Standards, Methoden und Best Practices im CoE aktiv mit. Was du mitbringst Mehrjährige Berufserfahrung im Software Testing oder Quality Engineering. Fundierte Kenntnisse in Testmethodik, Testfalldesign, Testautomatisierung und Defect Management. Erfahrung im Testdatenmanagement sowie sicherer Umgang mit SQL und relationalen Datenbanken. Projekterfahrung in der öffentlichen Verwaltung, idealerweise mit KRITIS-Bezug. Technisches Verständnis von Softwarearchitekturen, Schnittstellen, Git, UML, CI/CD und Applikationssicherheit. Eine strukturierte, eigenverantwortliche Arbeitsweise und ausgeprägtes Qualitätsbewusstsein. Bereitschaft zu einer erweiterten Sicherheitsüberprüfung (Ü2). Sehr gute Deutschkenntnisse in Wort und Schrift. Wünschenswert ISTQB-Zertifizierung (Foundation oder Advanced Level). Praktische Erfahrungen im Bereich Security Testing. Erfahrungen mit Testmanagement-Werkzeugen wie qTest oder Jira/Xray. Kenntnisse in Testautomatisierungsframeworks wie Playwright oder vergleichbaren Technologien. Erfahrungen im Performance- und Lasttesting. Kenntnisse in der Sozialversicherung oder im behördlichen Datenaustausch. Was wir dir bieten Womit wir dir einen echten Mehrwert bieten: Workation bietet dir die Möglichkeit für eine gewisse Zeit mobil aus dem EU-Ausland oder den EFTA-Staaten (Island, Liechtenstein, Norwegen, Schweiz) zu arbeiten Betriebliche Altersvorsorge und Berufsunfähigkeitsversicherung bieten den Rahmen für deine Vorsorge Möglichkeiten wie z.B. Jobrad, Jobticket/Klimaticket oder ein Firmenwagen sorgen für deine Mobilität Betriebliches Gesundheitsmanagement sowie die Bezuschussung von Sportangeboten wie z.B. URBAN SPORTS CLUB und Just Fit helfen dir gesund und aktiv zu sein Deine Empfehlungen honorieren wir mit einer Prämie (Mitarbeitenden-Empfehlungsprogramm) Durch legendäre Afterwork Events wie Cocktailabend, Kicker-Turnier, Hackathon lernst du uns besser kennen Was für uns selbstverständlich ist und Ausdruck unserer WIR-Kultur: Mobiles und flexibles Arbeiten sorgt für deine optimale Work-Life Integration Regelmäßige Aus- und Weiterbildungen und Förderung individueller Zertifizierungen bringen dich weiter 30 Tage Urlaub, Sonderurlaub und individuelle Sabbatical Regelungen bieten dir Auszeit und Entspannung Die Hardware kannst du auch für private Zwecke nutzen Softgetränke sowie Kaffee und Tee kriegst du bei uns kostenlos Großartige Firmenevents machen unsere Kultur für dich erlebbar *Die abgebildeten Leistungen können je nach Unternehmen, Standort und Land leicht variieren. Über uns Miteinander. Für das Digitale von morgen. ATVANTAGE steht für Cloud, Data &amp; AI, Software-Engineering, UX-Design und Digitalstrategie – und für ein Team, das diese Themen mit Leidenschaft voranbringt. Als Teil der TIMETOACT GROUP, einem der führenden IT-Dienstleister, arbeiten wir mit über 1.700 Kolleg:innen an Standorten in ganz Europa und darüber hinaus. Für dich bedeutet das u. a.: vielfältige Karrierewege, Zugang zu Academy-Angeboten und unserer GROUP-weiten Initiative für Frauen, attraktive Benefits und Events – und das gute Gefühl, Teil eines Teams zu sein, das Zusammenhalt großschreibt. Geschlecht, Herkunft, sexuelle Orientierung, Alter und religiöse Ausrichtung spielen bei uns keine Rolle – wichtig sind uns stattdessen das funktionierende Team, gegenseitiger Respekt, Wertschätzung, sowie Motivation und Spaß an der Arbeit. Wir freuen uns auf deine Bewerbung über unser Onlineformular. So erreichen deine Unterlagen direkt die richtige Ansprechperson. Bewerbungsunterlagen in Papierform können wir leider nicht zurücksenden. Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "professional",
-      "engineering",
-      "remote",
-      "kontakt thomas",
-      "intern",
-      "benefits standard",
-      "faq professional"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
     "date_posted": null
   }
 ]
