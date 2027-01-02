@@ -1,5 +1,770 @@
 [
   {
+    "id": "jobicy-05ac8a7981c8",
+    "title": "Senior Software Engineer",
+    "company": "Ping Identity",
+    "location": "UK",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174706-senior-software-engineer-6",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-2e69cd38e2ab",
+    "title": "Knowledge Base & Content Program Manager",
+    "company": "Imprint",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who We Are Imprint is on a mission to make every customer a regular. You know how it feels when you walk into your favorite coffee shop and they know your name and start prepping your usual? Imprint makes it possible for the largest brands to create that experience at scale. We bring payments, loyalty,&hellip;",
+    "required_skills": [
+      "project & program management"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174705-knowledge-base-content-program-manager",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-7e85f15c58ff",
+    "title": "Founding Product Manager",
+    "company": "infisical",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, certificates, and more. We’ve raised ~$60M from Y Combinator, Google, and Elad Gil, and our customers include Hugging Face,&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174704-founding-product-manager-2",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-0e3a80a1778b",
+    "title": "Mid-Enterprise Account Executive, Ohio Valley",
+    "company": "Horizon3.ai",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud,&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174703-mid-enterprise-account-executive-ohio-valley",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-dbc658bb10ef",
+    "title": "Senior Lifecycle Marketing Manager",
+    "company": "Imprint",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who We Are Imprint is on a mission to make every customer a regular. You know how it feels when you walk into your favorite coffee shop and they know your name and start prepping your usual? Imprint makes it possible for the largest brands to create that experience at scale. We bring payments, loyalty,&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174702-senior-lifecycle-marketing-manager-2",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-6e72a2e480e6",
+    "title": "Pricing & Packaging Director",
+    "company": "Yubico",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Meet Yubico Yubico is a global leader in identity security and creator of the YubiKey, the original hardware-backed passkey. We are publicly traded on Nasdaq Stockholm; our global footprint includes headquarters in Stockholm, Sweden, Silicon Valley, California; and Singapore. Why Join Our Mission? At Yubico, we are guided by a shared belief that your work&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174701-pricing-packaging-director",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-a537ab2399e3",
+    "title": "Engineering Manager",
+    "company": "infisical",
+    "location": "Canada,  USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, certificates, and more. We’ve raised ~$60M from Y Combinator, Google, and Elad Gil, and our customers include Hugging Face,&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174700-engineering-manager-6",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-989cc82053b0",
+    "title": "Senior Sales Engineer (Ohio Valley)",
+    "company": "Horizon3.ai",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud,&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174699-senior-sales-engineer-ohio-valley",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-39e15360d894",
+    "title": "Marketing Ops Specialist",
+    "company": "Imprint",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who We Are Imprint is on a mission to make every customer a regular. You know how it feels when you walk into your favorite coffee shop and they know your name and start prepping your usual? Imprint makes it possible for the largest brands to create that experience at scale. We bring payments, loyalty,&hellip;",
+    "required_skills": [
+      "marketing & sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174698-marketing-ops-specialist",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-bc447500fe63",
+    "title": "Enterprise Account Director, Department of Defense",
+    "company": "Yubico",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Meet Yubico Yubico is a global leader in identity security and creator of the YubiKey, the original hardware-backed passkey. We are publicly traded on Nasdaq Stockholm; our global footprint includes headquarters in Stockholm, Sweden, Silicon Valley, California; and Singapore. Why Join Our Mission? At Yubico, we are guided by a shared belief that your work&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174697-enterprise-account-director-department-of-defense",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-5a8bef50447b",
+    "title": "Recruiter",
+    "company": "infisical",
+    "location": "Canada,  USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, certificates, and more. We’ve raised ~$60M from Y Combinator, Google, and Elad Gil, and our customers include Hugging Face,&hellip;",
+    "required_skills": [
+      "hr & recruiting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174696-recruiter",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-22201623db45",
+    "title": "Senior Software Engineer, Data Platform",
+    "company": "Doximity",
+    "location": "LATAM,  Canada,  USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Location: This role is remote in the United States, Canada, or some countries in South America. Visa sponsorship is not available for this role. Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted by over 85% of U.S. physicians and 300+ health systems. Doximity's&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174694-senior-software-engineer-data-platform",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-302674afabbc",
+    "title": "Staff Software Engineer, AI/ML",
+    "company": "Maven Clinic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174693-staff-software-engineer-ai-ml",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-6edf0ca1901c",
+    "title": "Staff Security Engineer, Detection & Response",
+    "company": "Maven Clinic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174691-staff-security-engineer-detection-response",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-0abb471f038c",
+    "title": "Staff Product Manager, Growth",
+    "company": "Maven Clinic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174689-staff-product-manager-growth",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-37e82d3957f2",
+    "title": "SMB Account Executive",
+    "company": "Maven Clinic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174687-smb-account-executive",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-c238618d1aad",
+    "title": "Cyber Security Operations Center (CSOC) Analyst (English Speaker)",
+    "company": "BTSE",
+    "location": "APAC",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About BTSE: BTSE Group is a global leader in fintech and blockchain technology, anchored by three core business pillars: Exchange, Payments, and Infrastructure Development. Serving over 100 corporate clients worldwide, we provide white-label exchange and payment solutions. Our offerings encompass everything from exchange infrastructure hosting and development to custody, wallets, payments, blockchain integration, trading, and&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174686-cyber-security-operations-center-csoc-analyst-english-speaker",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-646a26549359",
+    "title": "Senior Software Engineer, Backend Engineering",
+    "company": "Maven Clinic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174684-senior-software-engineer-backend-engineering",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-cc9bb77f552a",
+    "title": "Senior Security Engineer, Detection & Response",
+    "company": "Maven Clinic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174682-senior-security-engineer-detection-response-2",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-2a8423532f81",
+    "title": "Senior Revenue Strategy & Operations Associate",
+    "company": "Maven Clinic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174680-senior-revenue-strategy-operations-associate",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-4f849e897483",
+    "title": "Sales Development Representative (SDR)",
+    "company": "Swoogo",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who You Are You have a knack for opening doors and making real connections. You’re curious about people and their businesses, ask thoughtful questions, and know how to listen for what really matters. You live for the chase—identifying the right accounts, crafting personalized outreach that cuts through the noise, and turning strategy into momentum. You’re&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174679-sales-development-representative-sdr-2",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-aef99d0cb265",
+    "title": "Manager, Payments & Reconciliation",
+    "company": "Maven Clinic",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting&hellip;",
+    "required_skills": [
+      "finance & accounting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174677-manager-payments-reconciliation-2",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-31168cc4070a",
+    "title": "Sales Development Representative Manager",
+    "company": "Swoogo",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Who You Are You’re a builder, a coach, and a strategist. You get just as much satisfaction from helping someone on your team have a breakthrough as you do from exceeding a pipeline target. You’re curious about what makes people successful and know how to bring out the best in others. You see outbound as&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174676-sales-development-representative-manager",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-2513e6497995",
+    "title": "Senior/Principal Local LLM & Generative AI Platform Engineer",
+    "company": "Parallel Wireless",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Parallel Wireless is a U.S.-based pioneer in Open RAN innovation, transforming how mobile networks are built, optimized, and powered. Through our GreenRAN™ portfolio, we help operators deliver secure, energy-efficient, automated, and flexible connectivity across 2G, 3G, 4G, 5G, and the path toward 6G.Our software-centric, hardware-agnostic approach brings intelligence into the RAN while helping customers reduce&hellip;",
+    "required_skills": [
+      "software engineering"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174674-senior-principal-local-llm-generative-ai-platform-engineer",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-44fbeb143b51",
+    "title": "CPC Processor Customer Support I",
+    "company": "Datavant",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life sciences companies. From fulfilling a single patient’s request for their medical records to&hellip;",
+    "required_skills": [
+      "customer support & success"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174673-cpc-processor-customer-support-i",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-3f1350581998",
+    "title": "Director, Sales Engineering",
+    "company": "Veeam Software",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for the convergence of identity, data, security,&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174672-director-sales-engineering",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-8f40e1b578c9",
+    "title": "Senior Program Manager - US Defense and Federal Group",
+    "company": "Parallel Wireless",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Parallel Wireless is reimagining mobile networks with innovative, energy-efficient Open RAN solutions. Join us as we lead the future of telecommunications, driving innovation through green and sustainable networks. Learn more about our mission, vision and values. Parallel Wireless is seeking a Program Manager for the US Defense and Federal Group. The Program Manager directs all&hellip;",
+    "required_skills": [
+      "project & program management"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174671-senior-program-manager-us-defense-and-federal-group",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-3ad4985ae6b4",
+    "title": "CPC- Processor Customer Support- 9197",
+    "company": "Datavant",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life sciences companies. From fulfilling a single patient’s request for their medical records to&hellip;",
+    "required_skills": [
+      "customer support & success"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174670-cpc-processor-customer-support-9197",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-635e535b183c",
+    "title": "Director, Revenue Intelligence (Sales AI Strategy & Operations)",
+    "company": "Veeam Software",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for the convergence of identity, data, security,&hellip;",
+    "required_skills": [
+      "product & operations"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174668-director-revenue-intelligence-sales-ai-strategy-operations",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-adf5235f587f",
+    "title": "Sales Director / Customer Executive - Pacific Region",
+    "company": "Parallel Wireless",
+    "location": "APAC",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Parallel Wireless is reimagining mobile networks with innovative, energy-efficient Open RAN solutions. Join us as we lead the future of telecommunications, driving innovation through green and sustainable networks. Learn more about our mission, vision and values. We are seeking a highly driven Sales Director / Customer Executive to lead Radio Access Network (RAN) sales growth&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174667-sales-director-customer-executive-pacific-region",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-9a8128a07470",
+    "title": "CPC- Processor Customer Support- 9160",
+    "company": "Datavant",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life sciences companies. From fulfilling a single patient’s request for their medical records to&hellip;",
+    "required_skills": [
+      "customer support & success"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174666-cpc-processor-customer-support-9160",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-e67c1a418e69",
+    "title": "Technical Support Engineer",
+    "company": "Plaid",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people rely on to live a healthier financial life.&hellip;",
+    "required_skills": [
+      "technical support"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174665-technical-support-engineer",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-0e15b6951146",
+    "title": "Head of Risk",
+    "company": "Payoneer",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Payoneer Founded in 2005, Payoneer is the global financial platform that removes friction from doing business across borders, with a mission to connect the world’s underserved businesses to a rising global economy. We’re a community with over 2,500 colleagues all over the world, working to serve customers, and partners in over 190 countries and&hellip;",
+    "required_skills": [
+      "finance & accounting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174663-head-of-risk-2",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-434e82018f24",
+    "title": "Director, Commercial Accounts",
+    "company": "Veeam Software",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for the convergence of identity, data, security,&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174662-director-commercial-accounts",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-854ad7c55197",
+    "title": "Technical Solutions Manager",
+    "company": "Unite Us",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Job Title: Technical Solutions Manager Department: Product Delivery About the Role: The Technical Solution Manager (TSM) is responsible for working with customers through the discovery, design, and execution on the technical scope and contract deliverables for all of our standard Unite Us technical product offerings. To accomplish this, the TSM must be self-motivated with a&hellip;",
+    "required_skills": [
+      "project & program management"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174661-technical-solutions-manager",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-cf8a46a9848d",
+    "title": "Physician Liaison - Illinois",
+    "company": "Metro Vein Centers",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Metro Vein Centers is a rapidly growing healthcare practice specializing in state-of-the-art vein treatments. Our board-certified physicians and expert staff are on a mission to improve people’s quality of life by relieving the painful, yet highly treatable symptoms of vein disease—such as varicose veins and heavy, aching legs. With over 80 clinics across 9 states,&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174659-physician-liaison-illinois",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-995aa61a1e10",
+    "title": "Principal Financial Analyst, FP&A",
+    "company": "WorkWave",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About the Role We're looking for a Principal Financial Analyst to join our FP&amp;A team as a strategic finance business partner — a “mini-CFO” for the organization or function you support. This isn't a back-office reporting seat. You'll work side by side with business leaders every day, own the financial story of your area, and&hellip;",
+    "required_skills": [
+      "finance & accounting"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174658-principal-financial-analyst-fp-a-2",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-ef1b2b8ab0f6",
+    "title": "Manager - Public Policy - Government Relations",
+    "company": "DailyPay",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Us:DailyPay is the leader in On-Demand Pay, helping employers modernize how people get their pay. DailyPay serves more than 1,900 employers and over 6 million employees, including many of the world's most recognized brands. By providing real-time access to earned pay and financial wellness tools, DailyPay helps employees manage their finances and helps employers&hellip;",
+    "required_skills": [
+      "legal & compliance"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174657-manager-public-policy-government-relations",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-3cd9d1e97c9f",
+    "title": "Staff Cloud Security Engineer",
+    "company": "Unite Us",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Job Title: Staff Cloud Security Engineer Department: Product Development About the Role: The Staff Cloud Security Engineer is the technical owner of cloud security posture for the AWS environments that store and process protected health information. The role is accountable for knowing what is running in the estate, who owns it, what is exposed to&hellip;",
+    "required_skills": [
+      "cybersecurity"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174656-staff-cloud-security-engineer",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-fbeab5bb04aa",
+    "title": "Solutions Engineering Integration Specialist",
+    "company": "Echodyne",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Radar Reinvented. Echodyne designs and manufactures high-performance short- and medium-range radars that help machines make sense of the world around them. Airspace awareness is our core mission, and our radars also serve as a primary sensor on advanced crewed and uncrewed platforms on land, at sea, and in the air. Our patented MESA® technology uses&hellip;",
+    "required_skills": [
+      "technical support"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174655-solutions-engineering-integration-specialist-2",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-cd4e6777ea48",
+    "title": "Physician Liaison - Fort Worth, Texas",
+    "company": "Metro Vein Centers",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Metro Vein Centers is a rapidly growing healthcare practice specializing in state-of-the-art vein treatments. Our board-certified physicians and expert staff are on a mission to improve people’s quality of life by relieving the painful, yet highly treatable symptoms of vein disease—such as varicose veins and heavy, aching legs. With over 80 clinics across 9 states,&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174653-physician-liaison-fort-worth-texas",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-de5f5a1f591b",
+    "title": "Manager - Sales Trainer",
+    "company": "DailyPay",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "About Us:DailyPay is the leader in On-Demand Pay, helping employers modernize how people get their pay. DailyPay serves more than 1,900 employers and over 6 million employees, including many of the world's most recognized brands. By providing real-time access to earned pay and financial wellness tools, DailyPay helps employees manage their finances and helps employers&hellip;",
+    "required_skills": [
+      "education & e-learning"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174652-manager-sales-trainer",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-115dd6a6b95f",
+    "title": "Senior Customer Success Manager - Hawaii",
+    "company": "Unite Us",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Job Title: Senior Customer Success Manager - Hawaii Department: Customer Success About the Role: At Unite Us, as a Senior Customer Success Manager (Sr. CSM) you will serve as a strategic advisor responsible for owning customer outcomes, retention, and growth across a portfolio of complex accounts. You will build strong relationships with operational and executive&hellip;",
+    "required_skills": [
+      "customer support & success"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174651-senior-customer-success-manager-hawaii",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-b2c90d88dbaa",
+    "title": "Enterprise Account Executive - USA",
+    "company": "CloudSEK",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "WHO ARE WE? We are a bunch of super enthusiastic, passionate, and highly driven people, working to achieve a common goal! We believe that work and the workplace should be joyful and always buzzing with energy! CloudSEK, one of India’s most trusted Cyber security product companies, is on a mission to build the world’s fastest&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174650-enterprise-account-executive-usa",
+    "date_posted": "2027-01-02"
+  },
+  {
+    "id": "jobicy-3a221a87c705",
+    "title": "Regional Sales Manager - LATAM",
+    "company": "Echodyne",
+    "location": "USA",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Radar Reinvented. Echodyne designs and manufactures high-performance short- and medium-range radars that help machines make sense of the world around them. Airspace awareness is our core mission, and our radars also serve as a primary sensor on advanced crewed and uncrewed platforms on land, at sea, and in the air. Our patented MESA® technology uses&hellip;",
+    "required_skills": [
+      "sales"
+    ],
+    "requirements": [],
+    "source": "Jobicy",
+    "url": "https://jobicy.com/jobs/174649-regional-sales-manager-latam-2",
+    "date_posted": "2027-01-02"
+  },
+  {
     "id": "jobicy-7a0eb241f8fc",
     "title": "Group Product Manager, Investor Experience",
     "company": "YipitData",
@@ -82,771 +847,6 @@
     "requirements": [],
     "source": "Jobicy",
     "url": "https://jobicy.com/jobs/174644-regional-sales-manager-south-central-2",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-6172aa3b243b",
-    "title": "Employment Counsel",
-    "company": "YipitData",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of alternative data points to uncover actionable insights across sectors like software, AI, cloud, e-commerce, ridesharing, and payments.&hellip;",
-    "required_skills": [
-      "legal & compliance"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174643-employment-counsel",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-8063f856078d",
-    "title": "Associate Mental Health Therapist",
-    "company": "Valera Health",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Are you looking for a career that aligns your passion and values with your purpose? Then we are looking for you! At Valera Health we are at the forefront of tele-mental health. We are committed to delivering compassionate mental health care that is accessible and affordable to all. To learn more about Valera, check us&hellip;",
-    "required_skills": [
-      "healthcare & medical"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174642-associate-mental-health-therapist-2",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-8123c621814e",
-    "title": "Account Executive, SLED Accounts",
-    "company": "Veeam Software",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for the convergence of identity, data, security,&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174641-account-executive-sled-accounts",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-ba31ca7d3c78",
-    "title": "Sales Development Manager, Enterprise",
-    "company": "Influ2",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Influ2 brings ABM to the contact level. With Influ2, you can act on contact-level intent, reach specific buyers with ads, orchestrate journeys across channels, and make the revenue impact clear. 200+ enterprises and mid-market companies worldwide, including industry leaders such as Snowflake, AppsFlyer, and Capgemini, love our technology. We hope you will love it too.&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174640-sales-development-manager-enterprise",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-96e7a2fad96e",
-    "title": "Regional Sales Manager (Northeast)",
-    "company": "Standard Bots",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Standard Bots Standard Bots is America's largest manufacturer of AI-native industrial robots. Full-stack robots—hardware, software, and AI—all designed and assembled in Glen Cove, New York. The company makes AI-native robots anyone can buy and deploy, with customers ranging from family-owned machine shops to the Fortune 500. Customers include Sunoco, Lockheed Martin, NASA, and the&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174639-regional-sales-manager-northeast-2",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-a3b31cab0fed",
-    "title": "Business Development Executive",
-    "company": "YipitData",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of alternative data points to uncover actionable insights across sectors like software, AI, cloud, e-commerce, ridesharing, and payments.&hellip;",
-    "required_skills": [
-      "business development"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174638-business-development-executive",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-21a8112130a0",
-    "title": "Lead Instructor",
-    "company": "TRM Labs",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. TRM&hellip;",
-    "required_skills": [
-      "education & e-learning"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174636-lead-instructor",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-9450460e14d0",
-    "title": "Senior / Staff Threat Intelligence Engagement Lead (Critical Infrastructure)",
-    "company": "TRM Labs",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. About&hellip;",
-    "required_skills": [
-      "cybersecurity"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174635-senior-staff-threat-intelligence-engagement-lead-critical-infrastructure",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-cb9e2e81c86b",
-    "title": "Senior Software Engineer, AI Engineer",
-    "company": "TRM Labs",
-    "location": "Canada,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. TRM's&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174634-senior-software-engineer-ai-engineer",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-8116e5dd15f6",
-    "title": "Account Director, National Security",
-    "company": "TRM Labs",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. TRM&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174633-account-director-national-security",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-d24cc1aa48db",
-    "title": "Backend Engineer, Agent Tools",
-    "company": "TRM Labs",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. Team&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174631-backend-engineer-agent-tools",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-4da86ac53764",
-    "title": "Senior Vice President of Product Management",
-    "company": "Cyware",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Job Title: Senior Vice President of Product Management Location: USA About Cyware Cyware delivers an innovative approach to cybersecurity that unifies threat intelligence, automation, threat response, and vulnerability management with data insights gleaned from assets, users, malware, attackers, and vulnerabilities. Cyware’s Cyber Fusion platform integrates SOAR and TIP technology, enabling collaboration across siloed security teams.&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174630-senior-vice-president-of-product-management-2",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-272126a8238c",
-    "title": "Tax Lead, Nino",
-    "company": "CoinTracker",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Overview Our mission is to unlock everyone's financial potential so they can build the life they want. We have two core products: CoinTracker and Nino. CoinTracker is the crypto tax and portfolio product that millions of users trust to trade digital assets with peace of mind. Nino is your CPA and financial planner in one,&hellip;",
-    "required_skills": [
-      "finance & accounting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174629-tax-lead-nino-2",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-d541da19d049",
-    "title": "Risk Controls Manager",
-    "company": "Branch",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About us: Branch is on a mission to empower workers with financial freedom. We do this by helping companies accelerate payments and providing working Americans with accessible, free financial services. We’re committed to building and delivering more inclusive, transparent, and frictionless financial products. Our goal of empowerment extends to our own employees, too. Have a&hellip;",
-    "required_skills": [
-      "legal & compliance"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174628-risk-controls-manager-3",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-0cb72ad6c6ad",
-    "title": "Customer Success Manager, Public Sector (Law Enforcement)",
-    "company": "TRM Labs",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174626-customer-success-manager-public-sector-law-enforcement",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-a59eb4ab2358",
-    "title": "Hydrus - Voice Contributor - Dutch (Netherlands)",
-    "company": "Welo Global",
-    "location": "Netherlands",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About the Project Project Hydrus is a scripted and conversational audio data collection project. We're looking for native-level speakers who can deliver natural, everyday-sounding speech — recordings that hold up whether you're reading a script or speaking spontaneously. Please note: the recordings you produce may be used to create synthesized, AI-generated voices for conversational AI&hellip;",
-    "required_skills": [
-      "creative & design"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174625-hydrus-voice-contributor-dutch-netherlands-2",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-7924beae38cd",
-    "title": "Senior Channel Manager - Spain",
-    "company": "Lightspeed Commerce",
-    "location": "Spain",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Hi there! Thanks for stopping by Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! We’re looking for a Senior Channel Manager, VARs &amp; Install to join our centralised EMEA Partnerships team, based in Spain. In this role, you will be&hellip;",
-    "required_skills": [
-      "business development"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174624-senior-channel-manager-spain-2",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-da5d4323ec98",
-    "title": "Senior Manager, Commercial Learning and Development",
-    "company": "Elation Health",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Elation, our team is committed to enhancing physician and patient quality of life. We are a SaaS cloud-based clinical platform on a mission to enable every patient to receive the highest quality of care. Since inception, we’ve been focused on building a delightful, world‑class customer experience that empowers physicians to focus on delivering phenomenal&hellip;",
-    "required_skills": [
-      "education & e-learning"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174623-senior-manager-commercial-learning-and-development-2",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-c2a8118cb931",
-    "title": "Engineering Manager - Bank Accounts",
-    "company": "Mercury",
-    "location": "Canada,  USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Roman aqueducts quietly carried water across cities and made daily life possible. Their value was not in the structures themselves, but in everything they enabled. The Bank Accounts team plays a similar role at Mercury. We build the foundation for depository accounts*: managing money held in Mercury accounts and helping customers move money between accounts&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174621-engineering-manager-bank-accounts-2",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-f4301610d291",
-    "title": "Senior Partner Programs Manager",
-    "company": "Acquia, Inc.",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Acquia Acquia empowers the world’s most ambitious brands to create digital customer experiences that matter. With open source Drupal at its core, the Acquia Digital Experience Platform (DXP) enables marketers, developers, and IT operations teams at thousands of global organizations to rapidly compose and deploy digital products and services that engage customers, enhance conversions,&hellip;",
-    "required_skills": [
-      "project & program management"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174606-senior-partner-programs-manager",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-44f32bf2a291",
-    "title": "Key Account Manager",
-    "company": "Acquia, Inc.",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Acquia Acquia empowers the world’s most ambitious brands to create digital customer experiences that matter. With open source Drupal at its core, the Acquia Digital Experience Platform (DXP) enables marketers, developers, and IT operations teams at thousands of global organizations to rapidly compose and deploy digital products and services that engage customers, enhance conversions,&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174604-key-account-manager",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-2a5bd0b41730",
-    "title": "Senior Director, GTM Analytics",
-    "company": "Kaseya",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Kaseya Kaseya is the leading provider of AI-powered IT management and cybersecurity software, serving Managed Service Providers (MSPs) and internal IT organizations worldwide. Our comprehensive platform helps organizations efficiently manage, secure, and automate their IT environments, driving operational efficiency and long-term business success. Backed by Insight Partners, a leading global software investor, Kaseya has&hellip;",
-    "required_skills": [
-      "data science & analytics"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174603-senior-director-gtm-analytics-2",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-16f29b2ed7a8",
-    "title": "Global Account Manager",
-    "company": "Acquia, Inc.",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Acquia Acquia empowers the world’s most ambitious brands to create digital customer experiences that matter. With open source Drupal at its core, the Acquia Digital Experience Platform (DXP) enables marketers, developers, and IT operations teams at thousands of global organizations to rapidly compose and deploy digital products and services that engage customers, enhance conversions,&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174601-global-account-manager-3",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-553eea8b455e",
-    "title": "Peer Success Manager",
-    "company": "Kaseya",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Kaseya Kaseya is the leading provider of AI-powered IT management and cybersecurity software, serving Managed Service Providers (MSPs) and internal IT organizations worldwide. Our comprehensive platform helps organizations efficiently manage, secure, and automate their IT environments, driving operational efficiency and long-term business success. Backed by Insight Partners, a leading global software investor, Kaseya has&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174600-peer-success-manager",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-5fb91186512d",
-    "title": "Product Manager",
-    "company": "Fin",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions of dollars in seconds - whether to other Fin users, directly into bank accounts, or&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174599-product-manager-9",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-12dc906b2d02",
-    "title": "Customer Success Manager, Enterprise",
-    "company": "Kontakt.io",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Kontakt.io Inside health systems, where every second can matter, operations are still spread across dozens of disconnected tools and platforms. Kontakt.io is changing that. We combine proprietary hardware, AI-powered intelligence, and deep integrations with the technology health systems already have in place to build real-time understanding of what's happening across their operations. That intelligence&hellip;",
-    "required_skills": [
-      "customer support & success"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174597-customer-success-manager-enterprise",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-af7e7c76fc3b",
-    "title": "Director, Analyst Relations and Communications",
-    "company": "Acquia, Inc.",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Acquia Acquia empowers the world’s most ambitious brands to create digital customer experiences that matter. With open source Drupal at its core, the Acquia Digital Experience Platform (DXP) enables marketers, developers, and IT operations teams at thousands of global organizations to rapidly compose and deploy digital products and services that engage customers, enhance conversions,&hellip;",
-    "required_skills": [
-      "marketing & sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174596-director-analyst-relations-and-communications",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-c5704a2bc356",
-    "title": "Associate General Counsel",
-    "company": "Kaseya",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Kaseya Kaseya is the leading provider of AI-powered IT management and cybersecurity software, serving Managed Service Providers (MSPs) and internal IT organizations worldwide. Our comprehensive platform helps organizations efficiently manage, secure, and automate their IT environments, driving operational efficiency and long-term business success. Backed by Insight Partners, a leading global software investor, Kaseya has&hellip;",
-    "required_skills": [
-      "legal & compliance"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174595-associate-general-counsel-5",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-e56b8a072eb2",
-    "title": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
-    "company": "Twilio",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174594-revops-business-automation-manager-ai-workflows-gtm-systems",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-82aaf3f87488",
-    "title": "Senior, ML Engineer - VLM",
-    "company": "Torc Robotics",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About the Company At Torc, we have always believed that autonomous vehicle technology will transform how we travel, move freight, and do business. A leader in autonomous driving since 2007, Torc has spent over a decade commercializing our solutions with experienced partners. Now a part of the Daimler family, we are focused solely on developing&hellip;",
-    "required_skills": [
-      "data science & analytics"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174593-senior-ml-engineer-vlm",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-c8d923dc3224",
-    "title": "Regulated Verticals Senior Strategic Account Executive",
-    "company": "Twilio",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
-    "required_skills": [
-      "sales"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174591-regulated-verticals-senior-strategic-account-executive",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-20f0ce237c64",
-    "title": "Senior, ML Engineer - Tracking",
-    "company": "Torc Robotics",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About the Company At Torc, we have always believed that autonomous vehicle technology will transform how we travel, move freight, and do business. A leader in autonomous driving since 2007, Torc has spent over a decade commercializing our solutions with experienced partners. Now a part of the Daimler family, we are focused solely on developing software&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174590-senior-ml-engineer-tracking",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-829cb2eac36d",
-    "title": "Sr. Systems Engineer – Flight Management System (FMS)",
-    "company": "Quest Defense Systems &#038; Solutions, Inc.",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "We’re seeking engineers who thrive on solving hard problems and turning bold ideas into real-world solutions. If you’re driven to design, develop, and test technology that truly makes an impact, you’ll feel at home here. Quest Defense Systems and Solutions is actively hiring Systems Engineer to support the design, development, integration, and testing of Flight&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174589-sr-systems-engineer-flight-management-system-fms",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-63c2d375ec16",
-    "title": "Principal, Product Manager ( L5)",
-    "company": "Twilio",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174588-principal-product-manager-l5",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-05a4754c12d9",
-    "title": "Senior, ML Engineer - 3D Reconstruction",
-    "company": "Torc Robotics",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About the Company At Torc, we have always believed that autonomous vehicle technology will transform how we travel, move freight, and do business. A leader in autonomous driving since 2007, Torc has spent over a decade commercializing our solutions with experienced partners. Now a part of the Daimler family, we are focused solely on developing software&hellip;",
-    "required_skills": [
-      "data science & analytics"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174587-senior-ml-engineer-3d-reconstruction",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-8f0c6418f4a9",
-    "title": "Senior Nuclear Systems Engineer – I&C / BWR",
-    "company": "Quest Defense Systems &#038; Solutions, Inc.",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Join the elite team at QDSS where our engineers are at the forefront of developing cutting-edge Aerospace, Defense, Space, and Medical Device products. Your work will make a real impact, contributing to the core of engineering solutions that drive technological advancements. If you’ve designed and operated instrumentation and controls (I&amp;C) at a boiling water reactor&hellip;",
-    "required_skills": [
-      "software engineering"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174586-senior-nuclear-systems-engineer-i-c-bwr",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-49d864d2755f",
-    "title": "Principal Product Manager",
-    "company": "Twilio",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174584-principal-product-manager-6",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-2f6e5edd6b7e",
-    "title": "HiL V&V Manager",
-    "company": "Torc Robotics",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "What you will do: As the HiL Test Manager, you will lead a team of HiL test engineers responsible for the hardware-in-the-loop verification and validation (V&amp;V) of Torc’s autonomous truck. You will own the HiL test strategy and set the technical direction for the team, ensuring that HiL test evidence supports Torc’s safety case and&hellip;",
-    "required_skills": [
-      "qa & testing"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174582-hil-v-v-manager",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-ba839f472dbd",
-    "title": "Telemedicine Physician Consultant",
-    "company": "Carrot",
-    "location": "Anywhere",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from&hellip;",
-    "required_skills": [
-      "healthcare & medical"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174580-telemedicine-physician-consultant-2",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-1bf8fe68819a",
-    "title": "Senior Quality Assurance Engineer",
-    "company": "Hudl",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Hudl, we build great teams. We hire the best of the best to ensure you’re working with people you can constantly learn from. You’re trusted to get your work done your way while testing the limits of what’s possible and what’s next. We work hard to provide a culture where everyone feels supported, and&hellip;",
-    "required_skills": [
-      "qa & testing"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174576-senior-quality-assurance-engineer-2",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-401da52b0acc",
-    "title": "Senior Legal Counsel",
-    "company": "Hudl",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Hudl, we build great teams. We hire the best of the best to ensure you’re working with people you can constantly learn from. You’re trusted to get your work done your way while testing the limits of what’s possible and what’s next. We work hard to provide a culture where everyone feels supported, and&hellip;",
-    "required_skills": [
-      "legal & compliance"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174573-senior-legal-counsel-3",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-3cf45f50f87f",
-    "title": "Senior FinOps Analyst",
-    "company": "Hudl",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Hudl, we build great teams. We hire the best of the best to ensure you’re working with people you can constantly learn from. You’re trusted to get your work done your way while testing the limits of what’s possible and what’s next. We work hard to provide a culture where everyone feels supported, and&hellip;",
-    "required_skills": [
-      "devops & infrastructure"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174569-senior-finops-analyst",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-059ba052b057",
-    "title": "Product Manager - Ice Hockey",
-    "company": "Hudl",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Hudl, we build great teams. We hire the best of the best to ensure you’re working with people you can constantly learn from. You’re trusted to get your work done your way while testing the limits of what’s possible and what’s next. We work hard to provide a culture where everyone feels supported, and&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174563-product-manager-ice-hockey",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-48b1c19d8410",
-    "title": "Order Management System Administrator",
-    "company": "Hudl",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Hudl, we build great teams. We hire the best of the best to ensure you’re working with people you can constantly learn from. You’re trusted to get your work done your way while testing the limits of what’s possible and what’s next. We work hard to provide a culture where everyone feels supported, and&hellip;",
-    "required_skills": [
-      "product & operations"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174561-order-management-system-administrator",
-    "date_posted": "2027-01-02"
-  },
-  {
-    "id": "jobicy-d8a123af96f2",
-    "title": "Lead HRIS Analyst",
-    "company": "Hudl",
-    "location": "USA",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "At Hudl, we build great teams. We hire the best of the best to ensure you’re working with people you can constantly learn from. You’re trusted to get your work done your way while testing the limits of what’s possible and what’s next. We work hard to provide a culture where everyone feels supported, and&hellip;",
-    "required_skills": [
-      "hr & recruiting"
-    ],
-    "requirements": [],
-    "source": "Jobicy",
-    "url": "https://jobicy.com/jobs/174555-lead-hris-analyst",
     "date_posted": "2027-01-02"
   },
   {
@@ -1089,6 +1089,60 @@
     "date_posted": "2026-12-02"
   },
   {
+    "id": "arbeitnow-1b20132028e1",
+    "title": "Messepromoter (m/w/d) – Minijob / kurzfristige Beschäftigung, deutschlandweit",
+    "company": "Lemontaps",
+    "location": "Berlin",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Du gehst gern auf Menschen zu und hast an einzelnen Tagen Zeit? Dann sammle für uns Kontakte auf Messen in deiner Nähe. Lemontaps aus Stuttgart entwickelt eine App, mit der Unternehmen Messekontakte digital erfassen. Du stellst sie den Ausstellern direkt an ihrem Stand vor. Deine Aufgaben Du besuchst die Messe als Besucher und sprichst Aussteller an ihren Ständen an. Du stellst kurz vor, wer wir sind, und zeigst unsere App. Du scannst die Visitenkarte deiner Gesprächspartner in der App und ergänzt eine kurze Notiz. Du musst nichts verkaufen. Es geht nur darum, Kontakte zu sammeln. Das bringst du mit Du bist offen, kommunikativ und trittst sicher auf. Du sprichst sehr gut Deutsch. Englisch ist ein Plus. Du bist mindestens 18 Jahre alt und hast ein eigenes Smartphone. Du hast an mindestens einem Messetag Zeit. Erfahrung auf Messen, in der Promotion oder im Verkauf hilft, ist aber kein Muss. Das bieten wir 16 € pro Stunde Messeticket und Verpflegung übernehmen wir Einzelne Einsatztage, die du mit uns abstimmst Kurze Einarbeitung per Video und Gespräch Weitere Einsätze im Laufe des Jahres, wenn es für beide Seiten passt Geplante Einsätze 2027 Berlin: Januar Essen, Dortmund und Köln: Februar Stuttgart: März und Mai Friedrichshafen: März Leipzig: März Frankfurt: März und Juni Nürnberg: März und Mai Hannover: April München: April und Juni Düsseldorf: Juni Bewerbung Bewirb dich in wenigen Minuten mit Lebenslauf und ein paar kurzen Antworten, ein Anschreiben brauchst du nicht. Schreib uns dazu, in welchen Städten du arbeiten kannst. Dein Ansprechpartner ist Raji Sarhi. Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "trade marketing"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/lemontaps/messepromoter-minijob-kurzfristige-beschaftigung-deutschlandweit-berlin-339016",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-4912d4dcd224",
+    "title": "Freelance Recruiter (m/w/d) – auf Provisionsbasis",
+    "company": "Uvvo UG (haftungsbeschränkt)",
+    "location": "Hanover",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "Uvvo ist eine Recruiting-Plattform, die Unternehmen in Deutschland mit passenden Kandidaten verbindet. Wir suchen selbstständige Recruiter, Personalvermittler und Recruiting-Partner, die Zugang zu qualifizierten Kandidaten haben und diese für aktuelle Vakanzen empfehlen möchten. Wichtig : Es handelt sich nicht um eine Festanstellung, sondern um eine freie Zusammenarbeit auf Erfolgsbasis. Vergütung: erfolgsabhängige Provision ab 1.250 € pro erfolgreicher Vermittlung bei ausgewählten Vakanzen. Kein Fixgehalt. Ihre Aufgaben Empfehlung passender Kandidaten für aktuelle Vakanzen unserer Kunden Nutzung Ihres Netzwerks, Ihrer Recruiting-Kanäle oder Ihrer bestehenden Kandidatenkontakte Erste Einschätzung von Qualifikation, Erfahrung, Sprachkenntnissen und Verfügbarkeit der Kandidaten Einreichung geeigneter Kandidaten über Uvvo Abstimmung mit Uvvo zu passenden Stellenangeboten und Kandidatenprofilen Uvvo übernimmt die Zusammenarbeit mit den Unternehmen. Sie konzentrieren sich auf die Identifikation und Empfehlung passender Kandidaten. Ihr Profil Erfahrung im Recruiting, Active Sourcing, HR oder in der Personalvermittlung ist von Vorteil Zugang zu qualifizierten Kandidaten in Deutschland Verständnis für berufliche Qualifikationen, Lebensläufe und Bewerbungsunterlagen Sorgfältiger und professioneller Umgang mit Kandidatendaten Gute Deutschkenntnisse; Englischkenntnisse sind von Vorteil Selbstständige, zuverlässige und ergebnisorientierte Arbeitsweise Besonders relevant sind Kandidaten, die bereits in Deutschland sind oder über eine gültige Arbeitserlaubnis verfügen. Uvvo unterstützt aktuell nicht bei der Beantragung von Visa oder Arbeitserlaubnissen. Benefits Bis zu 1.250 € Prämie pro erfolgreicher Vermittlung bei ausgewählten Top-Vakanzen Fertige Stellenangebote von Unternehmen in Deutschland Keine eigene Kundensuche notwendig Remote und flexible Zusammenarbeit Transparente Kandidatenzuordnung Persönlicher Support durch Uvvo Kostenlose Registrierung als Recruiting-Partner Ideal als zusätzliche Einnahmequelle für erfahrene Recruiter Wenn Sie als selbstständiger Recruiter oder Recruiting-Partner passende Kandidaten empfehlen möchten, freuen wir uns über Ihre Bewerbung. Nach Ihrer Kontaktaufnahme erhalten Sie weitere Informationen zum Ablauf, zu den aktuellen Vakanzen und zu den Recruiter-Prämien. Find more English Speaking Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "recruitment and selection"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/uvvo-ug-haftungsbeschrankt/freelance-recruiter-auf-provisionsbasis-hanover-203314",
+    "date_posted": null
+  },
+  {
+    "id": "arbeitnow-e4bca55f3846",
+    "title": "VA Virtuelle Assistenz Recruiting (m/w/d) – 100 % Remote in Teilzeit",
+    "company": "NETSHAKE",
+    "location": "Stuttgart",
+    "remote": true,
+    "location_restriction": null,
+    "salary": null,
+    "description": "VA Virtuelle Assistenz Recruiting & Teamaufbau (m/w/d) – 100 % Remote in Teilzeit Bau mit uns das Team auf, mit dem NETSHAKE wächst. Du findest die richtigen Leute, holst sie an Bord und sorgst dafür, dass sie gut starten. Dafür nutzt du KI-Systeme, die es bei uns schon gibt, und baust sie weiter aus. NETSHAKE ist TÜV-zertifizierter Shopify Premier Partner mit 26 Jahren E-Commerce-Erfahrung und über 1.700 Projekten. Wir arbeiten AI-First, mit Standorten in Stuttgart und Dubai und einem Team, das remote verteilt ist. KI gehört bei uns zur täglichen Arbeit, auch im Recruiting. Du startest mit 20 Stunden pro Woche, auf Freelance-Basis und von wo du willst. Du verantwortest das Recruiting selbst und bringst dafür Erfahrung und nachweisbare Erfolge mit. Was du davon hast Du baust ein Team auf. Du besetzt Rollen in Vertrieb, E-Commerce und virtueller Assistenz und siehst, was aus den Menschen wird, die du geholt hast. Du arbeitest mit KI, statt Listen abzutippen. KI hilft dir bei Anzeigen, Vorauswahl und Auswertungen. So bleibt dir mehr Zeit für Gespräche. Du gestaltest das System. Wenn du einen besseren Weg siehst, testest du ihn und setzt ihn um. Du hast kurze Wege. Du sprichst direkt mit den Entscheidern und bekommst schnell Antworten. Du bist frei in Ort und Alltag. 100 % remote, weltweit, mit festem Stundenhonorar. Du kannst mitwachsen. Bei guter Zusammenarbeit bekommst du mehr Stunden und mehr Verantwortung. Aufgaben Team aufbauen Du klärst mit uns, welche Rollen wir als Nächstes brauchen und wen wir dafür suchen. Du schreibst die Stellenbeschreibungen und entscheidest, auf welchen Portalen und Kanälen wir ausschreiben. Du sichtest die Bewerbungen, führst die Erstgespräche und gibst eine klare Empfehlung ab. Du organisierst die Schnuppertage und wertest sie mit dem Team aus. Du begleitest neue Leute bis zum abgeschlossenen Onboarding. Wenn jemand geht, übernimmst du das Offboarding. KI-Systeme nutzen und weiterbauen Du arbeitest mit JOIN, Close und Claude, zum Beispiel für die Auswertung von Fragebögen, Erstgesprächen und Schnuppertagen. Du verbesserst diese Skills und baust neue, wo sie dir und dem Team Zeit sparen. Du automatisierst Aufgaben, die sich wiederholen, etwa Terminabsprachen, Erinnerungen, Statusmeldungen und Berichte. Du prüfst, was die KI liefert und verbesserst täglich die Prozesse mit Hilfe der KI. KPIs liefern und dich einbringen Du lieferst jede Woche alle KPIs: Bewerbungen, Anteil passender Bewerber, Schnuppertage, Einstellungen, Dauer und Kosten pro Stelle. Dazu sagst du uns, was läuft, was hakt und was du änderst. Du sorgst dafür, dass unser Recruiting-Dashboard über Claude immer auf dem aktuellen Stand ist, und entwickelst es weiter. Du bringst Ideen ein, wo sie Sinn machen, auch über das Recruiting hinaus: bei der Einarbeitung, der Zusammenarbeit im Team und unseren Abläufen. Qualifikation Das musst du mitbringen Recruiting-Erfahrung: Du hast über mehrere Jahre Stellen von der Ausschreibung bis zur Einstellung selbst verantwortet. Nachweisbare Erfolge: Du kannst sagen, welche Stellen du besetzt hast, über welche Kanäle und in welcher Zeit. Du kennst dich mit KI aus: Das ist Pflicht. Du arbeitest täglich mit Claude oder vergleichbaren Tools und hast damit schon eigene Abläufe, Auswertungen oder Automatisierungen gebaut. Eigenständigkeit: Du bekommst eine offene Stelle und bringst sie ohne tägliche Abstimmung bis zur Einstellung. Menschenkenntnis: Du erkennst im Erstgespräch, ob jemand fachlich und ins Team passt, und sagst auch freundlich und klar ab. Deutsch auf C2-Niveau: Du schreibst Anzeigen auf Deutsch und führst Gespräche auf Deutsch. Verlässlichkeit: Du bist täglich zu Zeiten erreichbar, in denen Bewerber im DACH-Raum telefonieren können, und gehst vertraulich mit Bewerberdaten um. Das hilft zusätzlich Du hast schon ein Team in einem wachsenden oder remote arbeitenden Unternehmen mit aufgebaut. Du hast schon Vertriebsrollen wie Opener, Setter oder Closer besetzt. Du kennst JOIN, Close oder Automatisierungstools wie n8n, Make oder Zapier. So bewirbst du dich Schick uns deinen Lebenslauf, ein Anschreiben brauchen wir nicht. Nach deiner Bewerbung bekommst du automatisch eine E-Mail mit ein paar Fragen. Mit deinen Antworten finden wir heraus, ob wir zueinander passen. Du willst ein Team aufbauen und das System dahinter gleich mit? Dann bewirb dich jetzt. Find Jobs in Germany on Arbeitnow",
+    "required_skills": [
+      "remote",
+      "recruitment and selection"
+    ],
+    "requirements": [],
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/netshake/va-virtuelle-assistenz-recruiting-100-remote-in-teilzeit-stuttgart-150978",
+    "date_posted": null
+  },
+  {
     "id": "arbeitnow-0e655e2a2d5d",
     "title": "(Junior) E-Commerce Manager (w/m/d)",
     "company": "NETSHAKE",
@@ -1096,7 +1150,7 @@
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Du packst an, denkst mit und liebst Shopify & AI? Du bist organisiert, lösungsorientiert und kommunikationsstark? Dann bist du bei uns richtig! Wir sind NETSHAKE – die AI-First E-Commerce Agentur Als Shopify Premier Partner und eine der führenden AI-First-Agenturen Europas verbinden wir E-Commerce-Expertise mit künstlicher Intelligenz. Unser Anspruch: bessere Ergebnisse, schneller umgesetzt, mit maximalem Output. Deine Rolle: Shopify & AI Traffic Als Junior E-Commerce Manager verbindest du Shopify mit AI Traffic : Du entwickelst und optimierst Shops und sorgst dafür, dass sie in Google, ChatGPT, Perplexity und Gemini gefunden und empfohlen werden. Du bist der Single Point of Contact für deine Kunden , führst Workshops, definierst Ziele und verantwortest die Umsetzung deiner Projekte eigenständig. Dein Teamlead gibt die Richtung vor – du bringst die Projekte ins Ziel. Unsere DNA: AI First Bei NETSHAKE ist AI kein Add-on, sondern unser Betriebssystem. Wir denken Prozesse neu, automatisieren intelligent und investieren gezielt in deine AI-Kompetenz. Denn wer AI meisterhaft einsetzt, wird nicht ersetzt – sondern unverzichtbar. Du willst Verantwortung übernehmen, schnell wachsen und die Zukunft des E-Commerce mitgestalten? Dann bewirb dich jetzt bei NETSHAKE! Aufgaben 🛍️ Shopify-Umsetzung Du baust Shopify-Shops von der Konzeption bis zum Go-live – Theme-Architektur, Liquid, App-Integrationen und Shopify Functions setzt du eigenständig um. Du berätst Händler zu Shop-Struktur, Funktionalität und technischen Entscheidungen – verständlich, ehrlich, lösungsorientiert. Du verantwortest das Gesamtergebnis deiner Projekte, nicht nur deinen eigenen Task. 🔎 GEO & KI-Sichtbarkeit Du setzt GEO-Strategien operativ um – strukturierte Daten, Schema Markup, Feeds, Content-Optimierung – damit Kundenshops in ChatGPT, Perplexity, Gemini & Co. als relevante Quelle erkannt und empfohlen werden. Du führst KI-Shop-Analysen durch und leitest daraus konkrete, umsetzbare Maßnahmen ab. Du testest, iterierst und optimierst kontinuierlich – datenbasiert, nicht aus dem Bauch heraus. ✍️ Content & Lifecycle Du erstellst Inhalte, die für klassische Suchmaschinen und generative KI-Systeme gleichermaßen performen. Du verantwortest den laufenden Content-Lifecycle deiner Kundenprojekte – Erstellung, Optimierung, Monitoring. Du erstellst monatliche Performance-Reportings und machst daraus konkrete nächste Schritte. Du unterstützt bei bezahlter Reichweite und setzt Ads-Kampagnen für Kundenshops mit auf. ⚙️ AI-Tools & Automation Du setzt AI in jedem Arbeitsschritt ein – Recherche, Shop-Umsetzung, Content, Datenanalyse, QA, Reporting. Du baust AI-gestützte Workflows und Automatisierungen, die wiederkehrende Aufgaben eliminieren und den Output maximieren. Du experimentierst proaktiv mit neuen AI-Technologien und bringst sie mit konkretem Anwendungsfall ins Team. 🤝 Händler & Workshops Du führst Workshops mit Händlern durch – mit klarem Fokus auf messbaren Projekterfolg. Du kommunizierst so proaktiv, dass kein Händler und niemand im Team je nachfragen muss, wie ein Projekt läuft. Du holst nach jedem Projektabschluss zwei Bewertungen ein – auf Shopify und auf Google. Dein Anspruch: 5 Sterne. Qualifikation 🎯 Ownership. Wenn etwas schiefläuft, suchst du nicht nach Schuldigen, sondern nach Lösungen. Du fühlst dich für das Gesamtergebnis verantwortlich, nicht nur für deinen Teil. Und dein Ownership endet nicht an deinen Projekten: Du fühlst dich für den Erfolg des ganzen Teams mitverantwortlich. ⚡ Eigenverantwortung. Du bekommst am Montag ein Ziel und planst selbst, wie du bis Freitag dorthin kommst. Du organisierst deine Sprints, hältst deine Deadlines und sprichst Risiken früh an – nicht erst, wenn es eng wird. Deine Projekte brauchen keinen externen Antreiber. Du bist selbst der Motor. 💡 Über den Tellerrand. Du denkst über die eigentliche Aufgabe hinaus. Du siehst Probleme, bevor sie entstehen, und Lücken im Prozess, bevor sie jemand benennt. Du kommst nicht mit Fragen, sondern mit Optionen: „Ich sehe drei Wege, ich empfehle diesen, hier ist warum.“ Du hinterfragst, ob bestehende Prozesse noch zeitgemäß sind – und bringst bessere mit. 🤖 AI-fit. AI ist für dich keine Funktion, die du benutzt, sondern eine Denkweise. Du kennst ChatGPT, Claude, Gemini, Perplexity, Cursor und weißt, welches Tool wo den größten Hebel hat. Du entdeckst neue Tools und Claude Skills, bevor das Team davon gehört hat – und bringst sie mit sofort umsetzbarem Mehrwert. Du kombinierst Tools, APIs und KI zu Lösungen, die es vorher so nicht gab. Dazu kommt: Du unterscheidest zwischen „funktioniert“ und „ist wirklich gut“ – und hast Freude daran, Letzteres zu erreichen. Du bist offen für Feedback, auch wenn es mal unbequem ist. Du lernst schnell und probierst gern aus. Was du zusagst, hältst du – und wenn es mal nicht klappt, sagst du es früh. Must-Haves 🛍️ Shopify-Erfahrung: Du hast schon mit Shopify gearbeitet, im eigenen Shop, bei einem Händler oder in einer Agentur. Themes und Apps sind dir vertraut, Liquid musst du noch nicht perfekt beherrschen. ⚙️ Workflows und Automatisierung: Du hast schon Abläufe automatisiert, mit n8n, Make, Zapier, Custom GPTs oder vergleichbaren Tools. 🔎 AI-Begeisterung: Du nutzt ChatGPT, Claude, Gemini oder Perplexity täglich und willst verstehen, wie Marken in KI-Antworten sichtbar werden. 📈 Content & Marketing: Erfahrung in Content-Strategie, SEO oder digitalem Marketing – idealerweise mit messbaren Ergebnissen. 💻 Technisches Grundverständnis: HTML und CSS schrecken dich nicht ab. 🇩🇪 Deutsch auf C2-Niveau: Einwandfreies schriftliches und mündliches Ausdrucksvermögen. 🚀 Hands-on-Mentalität: Du setzt selbst um, übernimmst Verantwortung und willst Ergebnisse sehen – nicht nur Konzepte präsentieren. Nice-to-have 📣 Ads: Du hast schon Kampagnen geschaltet, über Meta Ads, Google Ads oder Shopping-Kampagnen. 🎤 Kundentermine: Erste Erfahrung mit Kundenterminen oder Workshops. Benefits Warum NETSHAKE? 🤖 AI-First – dein Vorsprung für die Zukunft Du arbeitest mit Premium-AI-Tools, lernst in regelmäßigen Trainings und Deep-Dives die neuesten Modelle, GEO-Techniken und AI-Workflows kennen. Unser Anspruch: AI so einzusetzen, dass du mehr Output in kürzerer Zeit lieferst. 🚀 Karriere nach Leistung, nicht nach Wartezeit Vom Rookie zum Expert bis zum Senior Expert: Deine Entwicklung richtet sich nach deinen Skills, deinem Output und deinem Beitrag zur Teamkultur – nicht nach künstlichen Wartezeiten. 💸 Ungedeckelter Performance-Bonus Attraktives Grundgehalt plus Bonus ohne Obergrenze. Deine Performance wird quartalsweise anhand unseres NETSHAKE Performance Frameworks bewertet: Output, Skills & Culture. Wer konstant liefert, kann entsprechend wachsen. 🎯 Verantwortung ab Tag 1 Eigene Händler, eigene Projekte, echte Entscheidungen. Du bekommst Gestaltungsspielraum, kurze Entscheidungswege und direktes Feedback – in Stunden statt Wochen. 📚 26 Jahre E-Commerce-Expertise Über 1.700 Projekte und Erfahrung aus unterschiedlichsten Wachstumsphasen. Du lernst von Profis, erhältst intensive Schulungen zu Shopify, E-Commerce und AI und entwickelst dich fachlich wie persönlich schnell weiter. 🤝 Ein Team, das gemeinsam wächst Deine Ideen zählen. Wir fördern Eigeninitiative, experimentieren, teilen Wissen und unterstützen uns gegenseitig. Du gestaltest NETSHAKE aktiv mit, statt nur Aufgaben abzuarbeiten. 🌍 Remote-Flexibilität mit Office in Dubai Arbeite remote oder nutze unser modernes Office im Herzen von Business Bay. Du entscheidest, wo du am produktivsten bist. Dein Anspruch ist Wachstum? Unserer auch. Bei NETSHAKE verbindest du E-Commerce-Expertise mit AI-Kompetenz, übernimmst Verantwortung und gestaltest die Zukunft aktiv mit. Klingt das gut? Dann bewirb dich jetzt. Ein letzter Hinweis: Du suchst nach einem einfachen Job, in dem du dich nicht einbringen musst? Dann ist diese Stelle nichts für dich! Wir setzen auf Eigenverantwortung, Engagement, AI-Begeisterung und den Wunsch, in einem leistungsstarken, zukunftsorientierten Umfeld zu wachsen. Wenn du genau das suchst, bist du bei uns exakt richtig! Let’s go — wir freuen uns auf dich! 🚀 Find Jobs in Germany on Arbeitnow",
+    "description": "Du packst an, denkst mit und liebst Shopify & AI? Du bist organisiert, lösungsorientiert und kommunikationsstark? Dann bist du bei uns richtig! Wir sind NETSHAKE – die AI-First E-Commerce Agentur Als Shopify Premier Partner und eine der führenden AI-First-Agenturen Europas verbinden wir E-Commerce-Expertise mit künstlicher Intelligenz. Unser Anspruch: bessere Ergebnisse, schneller umgesetzt, mit maximalem Output. Deine Rolle: Shopify & AI Traffic Als Junior E-Commerce Manager verbindest du Shopify mit AI Traffic : Du entwickelst und optimierst Shops und sorgst dafür, dass sie in Google, ChatGPT, Perplexity und Gemini gefunden und empfohlen werden. Du bist der Single Point of Contact für deine Kunden , führst Workshops, definierst Ziele und verantwortest die Umsetzung deiner Projekte eigenständig. Dein Teamlead gibt die Richtung vor – du bringst die Projekte ins Ziel. Unsere DNA: AI First Bei NETSHAKE ist AI kein Add-on, sondern unser Betriebssystem. Wir denken Prozesse neu, automatisieren intelligent und investieren gezielt in deine AI-Kompetenz. Denn wer AI meisterhaft einsetzt, wird nicht ersetzt – sondern unverzichtbar. Du willst Verantwortung übernehmen, schnell wachsen und die Zukunft des E-Commerce mitgestalten? Dann bewirb dich jetzt bei NETSHAKE! Aufgaben 🛍️ Shopify-Shops: Du baust Shops von der Konzeption bis zum Go-live, mit Theme-Architektur, Liquid, App-Integrationen und Shopify Functions. 🤝 Beratung & Workshops: Du berätst Händler verständlich und ehrlich zu Shop-Struktur, Funktionalität und Technik und führst Workshops mit Fokus auf messbaren Projekterfolg. 🎯 Projektverantwortung: Du verantwortest das Gesamtergebnis deiner Projekte und kommunizierst so proaktiv, dass niemand nach dem Stand fragen muss. 🔎 GEO & KI-Sichtbarkeit: Du sorgst mit strukturierten Daten, Schema Markup, Feeds und Content dafür, dass Kundenshops in ChatGPT, Perplexity, Gemini & Co. empfohlen werden. 📊 Analyse & Optimierung: Du führst KI-Shop-Analysen durch, leitest konkrete Maßnahmen ab und optimierst datenbasiert. ✍️ Content: Du erstellst und pflegst Inhalte, die in Suchmaschinen und generativen KI-Systemen performen. 📈 Reporting & Ads: Du erstellst monatliche Performance-Reportings mit klaren nächsten Schritten und setzt Ads-Kampagnen mit auf. ⚙️ AI & Automation: Du setzt AI in jedem Arbeitsschritt ein, baust automatisierte Workflows und bringst neue AI-Tools mit konkretem Anwendungsfall ins Team. Qualifikation 🎯 Ownership. Du suchst Lösungen statt Schuldige und fühlst dich für das Gesamtergebnis und den Erfolg des ganzen Teams mitverantwortlich. ⚡ Eigenverantwortung. Du bekommst am Montag ein Ziel, planst selbst, wie du bis Freitag dorthin kommst, und sprichst Risiken früh an. 💡 Über den Tellerrand. Du siehst Probleme, bevor sie entstehen, und kommst nicht mit Fragen, sondern mit Optionen und einer klaren Empfehlung. 🤖 AI-fit. AI ist für dich eine Denkweise: Du weißt, welches Tool wo den größten Hebel hat, und kombinierst Tools, APIs und KI zu neuen Lösungen. Dazu kommt: Du unterscheidest zwischen „funktioniert“ und „ist wirklich gut“ – und hast Freude daran, Letzteres zu erreichen. Du bist offen für Feedback, auch wenn es mal unbequem ist. Du lernst schnell und probierst gern aus. Was du zusagst, hältst du – und wenn es mal nicht klappt, sagst du es früh. Must-Haves 🛍️ Shopify-Erfahrung: Du hast schon mit Shopify gearbeitet, im eigenen Shop, bei einem Händler oder in einer Agentur. Themes und Apps sind dir vertraut, Liquid musst du noch nicht perfekt beherrschen. ⚙️ Workflows und Automatisierung: Du hast schon Abläufe automatisiert, mit n8n, Make, Zapier, Custom GPTs oder vergleichbaren Tools. 🔎 AI-Begeisterung: Du nutzt ChatGPT, Claude, Gemini oder Perplexity täglich und willst verstehen, wie Marken in KI-Antworten sichtbar werden. 📈 Content & Marketing: Erfahrung in Content-Strategie, SEO oder digitalem Marketing – idealerweise mit messbaren Ergebnissen. 💻 Technisches Grundverständnis: HTML und CSS schrecken dich nicht ab. 🇩🇪 Deutsch auf C2-Niveau: Einwandfreies schriftliches und mündliches Ausdrucksvermögen. 🚀 Hands-on-Mentalität: Du setzt selbst um, übernimmst Verantwortung und willst Ergebnisse sehen – nicht nur Konzepte präsentieren. Nice-to-have 📣 Ads: Du hast schon Kampagnen geschaltet, über Meta Ads, Google Ads oder Shopping-Kampagnen. 🎤 Kundentermine: Erste Erfahrung mit Kundenterminen oder Workshops. Benefits Warum NETSHAKE? 🤖 AI-First – dein Vorsprung für die Zukunft Du arbeitest mit Premium-AI-Tools, lernst in regelmäßigen Trainings und Deep-Dives die neuesten Modelle, GEO-Techniken und AI-Workflows kennen. Unser Anspruch: AI so einzusetzen, dass du mehr Output in kürzerer Zeit lieferst. 🚀 Karriere nach Leistung, nicht nach Wartezeit Vom Rookie zum Expert bis zum Senior Expert: Deine Entwicklung richtet sich nach deinen Skills, deinem Output und deinem Beitrag zur Teamkultur – nicht nach künstlichen Wartezeiten. 💸 Ungedeckelter Performance-Bonus Attraktives Grundgehalt plus Bonus ohne Obergrenze. Deine Performance wird quartalsweise anhand unseres NETSHAKE Performance Frameworks bewertet: Output, Skills & Culture. Wer konstant liefert, kann entsprechend wachsen. 🎯 Verantwortung ab Tag 1 Eigene Händler, eigene Projekte, echte Entscheidungen. Du bekommst Gestaltungsspielraum, kurze Entscheidungswege und direktes Feedback – in Stunden statt Wochen. 📚 26 Jahre E-Commerce-Expertise Über 1.700 Projekte und Erfahrung aus unterschiedlichsten Wachstumsphasen. Du lernst von Profis, erhältst intensive Schulungen zu Shopify, E-Commerce und AI und entwickelst dich fachlich wie persönlich schnell weiter. 🤝 Ein Team, das gemeinsam wächst Deine Ideen zählen. Wir fördern Eigeninitiative, experimentieren, teilen Wissen und unterstützen uns gegenseitig. Du gestaltest NETSHAKE aktiv mit, statt nur Aufgaben abzuarbeiten. 🏡 Remote in Deutschland Du bist bei unserer deutschen Firma angestellt und arbeitest remote von Deutschland aus. Dein Anspruch ist Wachstum? Unserer auch. Bei NETSHAKE verbindest du E-Commerce-Expertise mit AI-Kompetenz, übernimmst Verantwortung und gestaltest die Zukunft aktiv mit. Klingt das gut? Dann bewirb dich jetzt. Let’s go — wir freuen uns auf dich! 🚀 Find more English Speaking Jobs in Germany on Arbeitnow",
     "required_skills": [
       "remote",
       "online marketing"
@@ -1166,7 +1220,7 @@
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Senior Product Engineer (m/f/x)&nbsp; Location: EU/UK&nbsp; (Remote)&nbsp; EUR 70,000 – EUR 100,000&nbsp; &nbsp; Who You’ll Work For : &nbsp; &nbsp; At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle intelligence platform, we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enables teams to design, prototype, and manufacture with transparency, efficiency, and responsibility—reducing environmental impact while optimizing performance.&nbsp; We're a fast-growing, innovative company that thrives on creativity, collaboration, and continuous learning. If you're passionate about technology, sustainability, and creating meaningful impact, we’d love to hear from you. Join us and be a part of shaping the future of manufacturing and product innovation.&nbsp; &nbsp; Who we're looking for: &nbsp; &nbsp; As part of our growing team, you will play a key role in shaping the future of sustainable product development. We’re looking for innovative, driven Product Engineers who are passionate about technology and sustainability to join us in building tools that enable companies to make smarter, more responsible decisions. In this role, you’ll have the opportunity to collaborate with talented professionals, contribute to cutting-edge projects, and help drive the digital transformation of industries worldwide. If you're ready to make an impact and contribute to meaningful change, we want to hear from you!&nbsp; This role is a fixed, permanent position. All successful applicants will receive a permanent employment contract regardless of location.&nbsp;&nbsp; &nbsp; The role:&nbsp; &nbsp; Set product direction: Define and drive the direction for product initiatives, translating business objectives, customer needs and industry developments into clear strategies and actionable roadmaps.&nbsp; Lead implementation: Take ownership of complex product initiatives from concept through delivery, leading design, implementation and execution while ensuring high standards of quality, scalability and maintainability.&nbsp; Engage directly with customers: Work closely with customers to understand their needs, challenges and workflows, gather feedback, communicate solutions and translate insights into product improvements.&nbsp; Manage industry stakeholders and initiatives: Represent the Mattermaps team in industry-wide initiatives, collaborating with external stakeholders, partners and industry participants to align on requirements, coordinate delivery and drive shared outcomes.&nbsp; Provide advanced technical support (L3/L4): Act as an escalation point for complex product issues, leading root-cause analysis, troubleshooting and resolution of critical incidents. Drive permanent fixes and improvements to prevent recurrence.&nbsp; Bridge product, engineering and business: Collaborate across product, design, commercial and operational teams to ensure technical decisions align with business priorities and deliver meaningful customer and industry value.&nbsp; Contribute to technical decision-making: Understand and follow technical directions set by acting as a sparring partner in architecture discussions.&nbsp; Deliver solutions end to end: Ship bug fixes and new features alike, with the help of coding agents.&nbsp; Strong communication and stakeholder management: Excellent verbal and written communication skills, with the ability to engage effectively with customers, business stakeholders, industry partners and technical teams.&nbsp; Software development experience: Strong hands-on experience with Java (important) and Angular (preferred).&nbsp; Technical architecture: Good understanding of software architecture, system design, integration patterns, scalability and maintainability, with the ability to evaluate technical solutions.&nbsp; Professional experience: 3–5 years of relevant professional experience in software engineering, product management or a similar technical role.&nbsp; B2B SaaS experience: Experience working in a B2B SaaS environment, with an understanding of enterprise customer requirements, product delivery and complex business workflows.&nbsp; Manufacturing domain understanding: Ability to understand and engage with non-technical manufacturing domains, including business processes, operational workflows, industry terminology and customer challenges, and translate these into meaningful product and technical requirements.&nbsp; Customer-centric mindset: Comfortable engaging directly with customers, understanding their business challenges and translating feedback into practical product improvements.&nbsp; Problem-solving and ownership: Strong analytical and problem-solving skills, with the ability to independently investigate complex issues, take ownership of outcomes and drive solutions through to completion.&nbsp; Residing in and legally permitted to work in the EU/UK.&nbsp; &nbsp; What We Offer: &nbsp; &nbsp; Competitive Salary – We reward your skills and experience with a compensation package that reflects your value.&nbsp; 30 Days Paid Time Off – Take the time you need to recharge and maintain a healthy work-life balance.&nbsp; Remote-First Flexibility – Work from anywhere in the EU, with the option to collaborate in person at our offices in Stuttgart, Berlin (role dependent).&nbsp; Generous Learning &amp; Development Budget – We invest in your growth, providing ample resources for personal and professional development.&nbsp; Choose Your Ideal Work Equipment – Whether you prefer Apple or Microsoft, we’ll equip you with the tools you need to excel.&nbsp; &nbsp; The Experience: &nbsp; &nbsp; Purpose-Driven Work – Build something meaningful. Here, you’re not just creating another app; you’re contributing to a transformative vision that you can be proud of.&nbsp; Great Colleagues – Join a team that’s open, transparent, and international. We value inclusivity and foster a culture of collaboration and mutual respect.&nbsp; Work-Life Balance – As a remote-first company, we trust you to do your best work, your way. You have the flexibility to work when it suits you, ensuring a healthy balance between personal and professional life.&nbsp; Pride in Impact – We're already making a significant difference with global, well-known customers who share our vision. Be part of something that matters.&nbsp; Stability with Ambition – With realistic growth plans, we’re committed to changing the way things are made—without sacrificing our ambitious goals for innovation and impact.&nbsp; If you want to find out more about what it’s like to work at Makersite, check out our Careers Page here &nbsp; &nbsp;&nbsp; Diversity and Inclusion &nbsp; If you have a medical condition or an individual need for an adjustment to our process, and you believe this may affect your ability to be at your best – please let us know so we can talk about how we can best support you and make any adjustments that may be needed.&nbsp;&nbsp; &nbsp; At Makersite, we are dedicated to fostering an environment that champions diversity, equity, inclusion, and belonging. We believe that diverse teams drive innovation and success, and we are proud to be an equal opportunity employer. We welcome applicants from all backgrounds and will consider all applications regardless of age, disability, gender identity, marital status, pregnancy or maternity, race, nationality, religion, sex, sexual orientation, or any other status protected by applicable law. Rest assured, all applications will be handled with the utmost confidentiality. &nbsp; Find more English Speaking Jobs in Germany on Arbeitnow",
+    "description": "Senior Product Engineer (m/f/x)&nbsp; Location: EU/UK&nbsp; (Remote)&nbsp; EUR 70,000 – EUR 100,000&nbsp; &nbsp; Who You’ll Work For : &nbsp; &nbsp; At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle intelligence platform, we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enables teams to design, prototype, and manufacture with transparency, efficiency, and responsibility—reducing environmental impact while optimizing performance.&nbsp; We're a fast-growing, innovative company that thrives on creativity, collaboration, and continuous learning. If you're passionate about technology, sustainability, and creating meaningful impact, we’d love to hear from you. Join us and be a part of shaping the future of manufacturing and product innovation.&nbsp; &nbsp; Who we're looking for: &nbsp; &nbsp; As part of our growing team, you will play a key role in shaping the future of sustainable product development. We’re looking for innovative, driven Product Engineers who are passionate about technology and sustainability to join us in building tools that enable companies to make smarter, more responsible decisions. In this role, you’ll have the opportunity to collaborate with talented professionals, contribute to cutting-edge projects, and help drive the digital transformation of industries worldwide. If you're ready to make an impact and contribute to meaningful change, we want to hear from you!&nbsp; This role is a fixed, permanent position. All successful applicants will receive a permanent employment contract regardless of location.&nbsp;&nbsp; &nbsp; The role:&nbsp; &nbsp; Set product direction: Define and drive the direction for product initiatives, translating business objectives, customer needs and industry developments into clear strategies and actionable roadmaps.&nbsp; Lead implementation: Take ownership of complex product initiatives from concept through delivery, leading design, implementation and execution while ensuring high standards of quality, scalability and maintainability.&nbsp; Engage directly with customers: Work closely with customers to understand their needs, challenges and workflows, gather feedback, communicate solutions and translate insights into product improvements.&nbsp; Manage industry stakeholders and initiatives: Represent the Mattermaps team in industry-wide initiatives, collaborating with external stakeholders, partners and industry participants to align on requirements, coordinate delivery and drive shared outcomes.&nbsp; Provide advanced technical support (L3/L4): Act as an escalation point for complex product issues, leading root-cause analysis, troubleshooting and resolution of critical incidents. Drive permanent fixes and improvements to prevent recurrence.&nbsp; Bridge product, engineering and business: Collaborate across product, design, commercial and operational teams to ensure technical decisions align with business priorities and deliver meaningful customer and industry value.&nbsp; Contribute to technical decision-making: Understand and follow technical directions set by acting as a sparring partner in architecture discussions.&nbsp; Deliver solutions end to end: Ship bug fixes and new features alike, with the help of coding agents.&nbsp; Strong communication and stakeholder management: Excellent verbal and written communication skills, with the ability to engage effectively with customers, business stakeholders, industry partners and technical teams.&nbsp; Software development experience: Strong hands-on experience with Java (important) and Angular (preferred).&nbsp; Technical architecture: Good understanding of software architecture, system design, integration patterns, scalability and maintainability, with the ability to evaluate technical solutions.&nbsp; Professional experience: 3–5 years of relevant professional experience in software engineering, product management or a similar technical role.&nbsp; B2B SaaS experience: Experience working in a B2B SaaS environment, with an understanding of enterprise customer requirements, product delivery and complex business workflows.&nbsp; Manufacturing domain understanding: Ability to understand and engage with non-technical manufacturing domains, including business processes, operational workflows, industry terminology and customer challenges, and translate these into meaningful product and technical requirements.&nbsp; Customer-centric mindset: Comfortable engaging directly with customers, understanding their business challenges and translating feedback into practical product improvements.&nbsp; Problem-solving and ownership: Strong analytical and problem-solving skills, with the ability to independently investigate complex issues, take ownership of outcomes and drive solutions through to completion.&nbsp; Residing in and legally permitted to work in the EU/UK.&nbsp; &nbsp; What We Offer: &nbsp; &nbsp; Competitive Salary – We reward your skills and experience with a compensation package that reflects your value.&nbsp; 30 Days Paid Time Off – Take the time you need to recharge and maintain a healthy work-life balance.&nbsp; Remote-First Flexibility – Work from anywhere in the EU, with the option to collaborate in person at our offices in Stuttgart, Berlin (role dependent).&nbsp; Generous Learning &amp; Development Budget – We invest in your growth, providing ample resources for personal and professional development.&nbsp; Choose Your Ideal Work Equipment – Whether you prefer Apple or Microsoft, we’ll equip you with the tools you need to excel.&nbsp; &nbsp; The Experience: &nbsp; &nbsp; Purpose-Driven Work – Build something meaningful. Here, you’re not just creating another app; you’re contributing to a transformative vision that you can be proud of.&nbsp; Great Colleagues – Join a team that’s open, transparent, and international. We value inclusivity and foster a culture of collaboration and mutual respect.&nbsp; Work-Life Balance – As a remote-first company, we trust you to do your best work, your way. You have the flexibility to work when it suits you, ensuring a healthy balance between personal and professional life.&nbsp; Pride in Impact – We're already making a significant difference with global, well-known customers who share our vision. Be part of something that matters.&nbsp; Stability with Ambition – With realistic growth plans, we’re committed to changing the way things are made—without sacrificing our ambitious goals for innovation and impact.&nbsp; If you want to find out more about what it’s like to work at Makersite, check out our Careers Page here &nbsp; &nbsp;&nbsp; Diversity and Inclusion &nbsp; If you have a medical condition or an individual need for an adjustment to our process, and you believe this may affect your ability to be at your best – please let us know so we can talk about how we can best support you and make any adjustments that may be needed.&nbsp;&nbsp; &nbsp; At Makersite, we are dedicated to fostering an environment that champions diversity, equity, inclusion, and belonging. We believe that diverse teams drive innovation and success, and we are proud to be an equal opportunity employer. We welcome applicants from all backgrounds and will consider all applications regardless of age, disability, gender identity, marital status, pregnancy or maternity, race, nationality, religion, sex, sexual orientation, or any other status protected by applicable law. Rest assured, all applications will be handled with the utmost confidentiality. &nbsp; Find Jobs in Germany on Arbeitnow",
     "required_skills": [
       "product",
       "remote"
@@ -1184,7 +1238,7 @@
     "remote": true,
     "location_restriction": null,
     "salary": null,
-    "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Strategic Account Manager Public Sector (m/w/d) verantwortest Du die strategische Weiterentwicklung ausgewählter Großkunden auf Bundesebene. Mit Deinem Netzwerk, Deinem Marktverständnis und Deiner Vertriebsexpertise baust Du langfristige Kundenbeziehungen auf, identifizierst neue Geschäftspotenziale und begleitest komplexe Vergabevorhaben. Dabei verbindest Du strategisches Account Management mit operativer Kundenbetreuung und kaufmännischer Verantwortung. Du steuerst die Entwicklung Deiner Accounts, entwickelst neue Geschäftsmöglichkeiten und treibst die Digitalisierung der öffentlichen Verwaltung und ihrer IT-Infrastruktur aktiv voran. Deine Aufgaben; Du baust Beziehungen zu Entscheidungs- und Leitungsebenen in Bundesministerien und Bundesbehörden auf und entwickelst bestehende Kontakte nachhaltig weiter. Du kennst Deine Kunden, ihre Bedürfnisse und ihre strategischen Ziele, pflegst die Kundenbeziehungen und erkennst neue Positionen sowie Geschäftsthemen. Du entwickelst Strategien zur Kundenentwicklung, identifizierst neue Projekte und Geschäftspotenziale bei bestehenden Kunden und nutzt Cross- und Upselling-Möglichkeiten. Du gewinnst neue Kunden und Geschäftsmöglichkeiten, unter anderem durch gezieltes Target Account Selling. Du präsentierst das Leistungsportfolio von virtual7 und baust strategische Partnerschaften auf und aus. Du identifizierst relevante Ausschreibungen und Projekte, triffst Bid-/No-Bid-Entscheidungen und bearbeitest Vergabeverfahren gemeinsam mit dem Bid-Management-Team. Du erstellst Angebote, legst Preise fest, verhandelst Verträge und begleitest Vertriebschancen bis zum erfolgreichen Abschluss. Du identifizierst Geschäftsmöglichkeiten über bestehende Rahmenverträge und steuerst entsprechende Abrufe, Verlängerungen und Änderungen. Du holst Planungsprognosen für externe Ressourcen ein und steuerst Projektbudgets sowie den Aufwand externer Mitarbeitender. Du unterstützt Deine Accounts kaufmännisch und strategisch und steuerst bei Bedarf den Eskalationsprozess für Kundenprojekte. Du verantwortest die Bestandskunden- und Vertriebsplanung sowie die Umsatz- und Gross-Margin-Planung und den Forecast-Prozess. Du überwachst und optimierst die Gross Margin auf Account-Ebene, identifizierst wirtschaftliche Risiken und leitest geeignete Gegenmaßnahmen ein. Du wirkst an der Staffing- und Ressourcenplanung mit, entscheidest über geeignete Besetzungen und die Auswahl von Subunternehmern oder Partnern. Du berätst bei der Personalplanung und einzelnen Einstellungsentscheidungen. Du wählst relevante Vertriebsveranstaltungen aus und repräsentierst virtual7 auf Messen und Kongressen. DAS IST UNS WICHTIG Mindestens 10 Jahre Berufserfahrung, davon mehrere Jahre im öffentlichen Sektor. Ein belastbares Netzwerk und Zugang zu Entscheidungs- und Leitungsebenen auf Bundesebene. Erfahrung mit öffentlichen Vergabeverfahren und langen Vertriebszyklen. Erfahrung mit Digitalisierungsthemen und Rechenzentren, beispielsweise OZG, Registermodernisierung, NOOTS, Deutschland-Stack und Digitale Souveränität. Erfahrung in Beratungs- oder Systemhäusern. Deutsch- und Englischkenntnisse. Nice-to-have: Netzwerk in Bundes- und Landesverwaltungen. Kenntnisse der Beschaffungs- und Rahmenvertragsstrukturen des Bundes. Erfahrung im Aufbau neuer Accounts. Kenntnisse der Haushalts- und Beschaffungsplanung des Bundes. Kenntnisse der Rahmenvertragsstrukturen und Subunternehmerstrukturen. Kenntnisse der Rechenzentrumslandschaft im öffentlichen Sektor. Führungsverantwortung auf rollenbasierter Basis (optional). DEIN NEUER ARBEITSPLATZ Was bei uns zählt? Klar definierte Rollen, echtes Miteinander und ein gemeinsames Ziel. Wir nennen das Responsiveness – transparent, wertschätzend und zielorientiert. Hier bist du am Wandel direkt beteiligt, wenn du möchtest. – Nimm Teil an Projekten, die uns als Unternehmen weiterentwickeln. Flexible Arbeitszeiten und Remote Work? – Sind selbstverständlich. Individuelles Hardware-Budget? – Stell dir deinen Arbeitsplatz so zusammen, wie du dich am wohlsten fühlst. Mental Health? – Dein mentales Wohlbefinden ist uns wichtig. Mit OpenUp unterstützen wir dich und bieten dir jederzeit kostenlosen Zugang zu professioneller psychologischer Unterstützung. Individuelles Weiterbildungsbudget? – Egal ob die nächste Zertifizierung oder ein lang ersehnter Sprachkurs – du entscheidest, worin und wann du dich weiterbildest. Mitarbeiter:innen-PC-Programm? – Lease dir dein nächstes Device zur rein privaten Nutzung einfach über virtual7. JobRad oder Firmenwagen? – Wir helfen dir dabei, so mobil zu sein, wie du es brauchst. Erzähl mir, wer du bist und wann du anfangen kannst. Gerne auch über Julia Tismer Principal Recruiting Specialist +49 151 52330481 Find more English Speaking Jobs in Germany on Arbeitnow",
+    "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Core Clusters Sales. DEINE MISSION Als Strategic Account Manager Public Sector (m/w/d) verantwortest Du die strategische Weiterentwicklung ausgewählter Großkunden auf Bundesebene. Mit Deinem Netzwerk, Deinem Marktverständnis und Deiner Vertriebsexpertise baust Du langfristige Kundenbeziehungen auf, identifizierst neue Geschäftspotenziale und begleitest komplexe Vergabevorhaben. Dabei verbindest Du strategisches Account Management mit operativer Kundenbetreuung und kaufmännischer Verantwortung. Du steuerst die Entwicklung Deiner Accounts, entwickelst neue Geschäftsmöglichkeiten und treibst die Digitalisierung der öffentlichen Verwaltung und ihrer IT-Infrastruktur aktiv voran. Deine Aufgaben; Du baust Beziehungen zu Entscheidungs- und Leitungsebenen in Bundesministerien und Bundesbehörden auf und entwickelst bestehende Kontakte nachhaltig weiter. Du kennst Deine Kunden, ihre Bedürfnisse und ihre strategischen Ziele, pflegst die Kundenbeziehungen und erkennst neue Positionen sowie Geschäftsthemen. Du entwickelst Strategien zur Kundenentwicklung, identifizierst neue Projekte und Geschäftspotenziale bei bestehenden Kunden und nutzt Cross- und Upselling-Möglichkeiten. Du gewinnst neue Kunden und Geschäftsmöglichkeiten, unter anderem durch gezieltes Target Account Selling. Du präsentierst das Leistungsportfolio von virtual7 und baust strategische Partnerschaften auf und aus. Du identifizierst relevante Ausschreibungen und Projekte, triffst Bid-/No-Bid-Entscheidungen und bearbeitest Vergabeverfahren gemeinsam mit dem Bid-Management-Team. Du erstellst Angebote, legst Preise fest, verhandelst Verträge und begleitest Vertriebschancen bis zum erfolgreichen Abschluss. Du identifizierst Geschäftsmöglichkeiten über bestehende Rahmenverträge und steuerst entsprechende Abrufe, Verlängerungen und Änderungen. Du holst Planungsprognosen für externe Ressourcen ein und steuerst Projektbudgets sowie den Aufwand externer Mitarbeitender. Du unterstützt Deine Accounts kaufmännisch und strategisch und steuerst bei Bedarf den Eskalationsprozess für Kundenprojekte. Du verantwortest die Bestandskunden- und Vertriebsplanung sowie die Umsatz- und Gross-Margin-Planung und den Forecast-Prozess. Du überwachst und optimierst die Gross Margin auf Account-Ebene, identifizierst wirtschaftliche Risiken und leitest geeignete Gegenmaßnahmen ein. Du wirkst an der Staffing- und Ressourcenplanung mit, entscheidest über geeignete Besetzungen und die Auswahl von Subunternehmern oder Partnern. Du berätst bei der Personalplanung und einzelnen Einstellungsentscheidungen. Du wählst relevante Vertriebsveranstaltungen aus und repräsentierst virtual7 auf Messen und Kongressen. DAS IST UNS WICHTIG Mindestens 10 Jahre Berufserfahrung, davon mehrere Jahre im öffentlichen Sektor. Ein belastbares Netzwerk und Zugang zu Entscheidungs- und Leitungsebenen auf Bundesebene. Erfahrung mit öffentlichen Vergabeverfahren und langen Vertriebszyklen. Erfahrung mit Digitalisierungsthemen und Rechenzentren, beispielsweise OZG, Registermodernisierung, NOOTS, Deutschland-Stack und Digitale Souveränität. Erfahrung in Beratungs- oder Systemhäusern. Deutsch- und Englischkenntnisse. Nice-to-have: Netzwerk in Bundes- und Landesverwaltungen. Kenntnisse der Beschaffungs- und Rahmenvertragsstrukturen des Bundes. Erfahrung im Aufbau neuer Accounts. Kenntnisse der Haushalts- und Beschaffungsplanung des Bundes. Kenntnisse der Rahmenvertragsstrukturen und Subunternehmerstrukturen. Kenntnisse der Rechenzentrumslandschaft im öffentlichen Sektor. Führungsverantwortung auf rollenbasierter Basis (optional). DEIN NEUER ARBEITSPLATZ Was bei uns zählt? Klar definierte Rollen, echtes Miteinander und ein gemeinsames Ziel. Wir nennen das Responsiveness – transparent, wertschätzend und zielorientiert. Hier bist du am Wandel direkt beteiligt, wenn du möchtest. – Nimm Teil an Projekten, die uns als Unternehmen weiterentwickeln. Flexible Arbeitszeiten und Remote Work? – Sind selbstverständlich. Individuelles Hardware-Budget? – Stell dir deinen Arbeitsplatz so zusammen, wie du dich am wohlsten fühlst. Mental Health? – Dein mentales Wohlbefinden ist uns wichtig. Mit OpenUp unterstützen wir dich und bieten dir jederzeit kostenlosen Zugang zu professioneller psychologischer Unterstützung. Individuelles Weiterbildungsbudget? – Egal ob die nächste Zertifizierung oder ein lang ersehnter Sprachkurs – du entscheidest, worin und wann du dich weiterbildest. Mitarbeiter:innen-PC-Programm? – Lease dir dein nächstes Device zur rein privaten Nutzung einfach über virtual7. JobRad oder Firmenwagen? – Wir helfen dir dabei, so mobil zu sein, wie du es brauchst. Erzähl mir, wer du bist und wann du anfangen kannst. Gerne auch über Julia Tismer Principal Recruiting Specialist +49 151 52330481 Find Jobs in Germany on Arbeitnow",
     "required_skills": [
       "core cluster sales",
       "remote"
@@ -1210,92 +1264,6 @@
     "requirements": [],
     "source": "Arbeitnow",
     "url": "https://www.arbeitnow.com/jobs/companies/innova-market-insights/remote-account-executive-deutschland-dusseldorf-52339",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-40ee5d0a3150",
-    "title": "Solution Consulting Manager",
-    "company": "Rillet",
-    "location": "Remote",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams. We help companies automate the most critical parts of finance, from closing the books and recognizing revenue to consolidating entities and reporting to investors. More than 700 companies run on Rillet, including Mercor, Scribe, and Function Health, and we partner with leading accounting firms including EY and KPMG. We’re building in one of the largest software markets in the world, with the momentum to match. Rillet has raised more than $200M, is valued at $1B, and is backed by Sequoia, a16z, ICONIQ, Bain Capital Ventures, Oak HC/FT, and other leading investors. We’re using that backing to build the financial infrastructure for the next generation of companies and help every business run its numbers at the speed of AI. Who We Are Rillet’s pace is not for everyone. Intelligence is table stakes. To succeed here, you need extreme speed, agency, and flexibility. The people who thrive at Rillet do not wait for assignments. They internalize the mission, design a strategy, and bring back results that are better, faster, and more creative than a manager could have asked for. Our work revolves around our customers. The people who succeed here are energized by delivering what matters most, even when it was not part of the original plan. Rillet is built on deep accounting expertise, and it takes people from many disciplines to build a category-defining company. You do not need to be an accountant to thrive here. You do need to care deeply about the problems we solve and the impact our customers can create. Together, we combine the precision of accounting with the speed, creativity, and ambition of AI-native software to power the financial core of the world’s fastest-growing companies while redefining what finance teams should expect from their software. The Role We have grown quickly, and our Solution Consulting team is at the center of how prospects evaluate Rillet as their next ERP. We are looking for a Solution Consulting Manager to lead and scale that team. This is a player-coach role weighted heavily toward coaching. You will spend roughly 25% of your time running your own sales cycles (staying sharp, credible and close to the customer and product) and roughly 75% of your time coaching, mentoring and developing your team , primarily by riding shotgun on live deals and giving real-time feedback. You will also be a key voice in shaping the product and building the Solution Consulting infrastructure that lets the organization scale. You will work directly with the CEO, GTM leadership and the Product team. Responsibilities Coach, mentor and develop the team (~75%) Ride shotgun on deals. Join discovery calls, demos, technical validations and POCs to observe, step in when needed, and give specific, real-time feedback. Run tight pre-call prep and post-call debriefs so every deal is a learning opportunity. Raise the bar on craft. Coach Solution Consultants on discovery, value selling, storytelling, demo design, handling technical objections, and tailoring sandbox environments to each customer's use cases. Grow each person individually. Set clear expectations and development plans, give regular honest feedback, and help each Solution Consultant build deep product and accounting domain expertise and advance in their career. Hire and onboard. Recruit, interview and ramp new Solution Consultants, and build an onboarding program that gets them deal-ready quickly. Partner on deal strategy. Work with Account Executives and sales leadership to staff deals, pressure-test strategy on complex ERP evaluations, and keep technical wins on track. Run your own sales cycles (~25%) Remove technical objections. Take on strategic and complex opportunities, understanding the prospect's business requirements and existing technology stack, and clearly articulating how Rillet integrates and improves their processes. Deliver high-impact demos. Set up and tailor the sandbox environment, answer questions in real time, and act as the prospect's trusted consultant throughout the purchase process. Represent Rillet. Be the face of the company, applying high customer empathy and structured problem-solving to ensure every prospect interaction is excellent, including with finance and accounting leaders. Inform product and build for scale Be the voice of the prospect. Synthesize front-line feedback, objections, competitive intel and feature gaps from across the team, and bring it to founders and Product in close to real time, with clear patterns and prioritization. Influence the roadmap. Partner with Product on discovery, early feedback on new features, and how capabilities are positioned and demoed. Build Solution Consulting infrastructure. Create the systems, playbooks and tools that help the team scale, such as discovery frameworks, demo standards and reusable assets, sandbox and demo-data templates, technical FAQs and objection libraries, POC and technical-validation processes, a deal-review cadence, and enablement and certification paths. Measure what matters. Define and track team metrics (technical win rate, ramp time, deal coverage, cycle time) and use them to improve how the team operates. Qualifications 2+ years managing or formally mentoring pre-sales, solutions consulting or sales engineering teams, with a track record of developing people. 3+ years of industry accounting experience across areas such as revenue recognition, month-end close and multi-entity consolidation. 3+ years supporting complex ERP sales cycles with implementation and/or customer support for accounting or financial solutions. Deep knowledge of the ecosystem of tools in the office of the CFO. Excellent communicator who makes complex concepts easy to understand, and who can give direct, constructive feedback in the moment. Experience building processes, enablement or tooling for a growing team, ideally in an early-stage, fast-moving environment. Thrives in a dynamic environment while keeping high attention to detail. CPA certification or having started your career in audit is a plus. Note : All official Rillet recruiting communications will come from an @ rillet.com email address. If you’re contacted from another domain, please disregard the message and report it as spam. Rillet is an equal opportunity employer and is committed to providing reasonable accommodations for candidates with disabilities throughout our hiring process. If you need an accommodation to apply or interview, please contact Applicant Privacy Notice For information on how Rillet collects, uses, and processes your personal information throughout the recruitment process, including your applicable privacy rights, please review our Applicant Privacy Notice . Life at Rillet Grow with us. Take meaningful ownership, expand your scope, and make an impact as Rillet scales. Competitive pay and meaningful equity. Be rewarded for the value you help create. Benefits that support you. We offer competitive benefits designed to support your health, wellbeing, time away from work, family, and long-term financial goals. Better together. We value collaboration, connection, and spending meaningful time together as a team. We regularly create opportunities to connect through team meals, events, and company gatherings. Compensation: $210K – $320K • Offers Equity • Multiple Ranges Zone A • OTE $225K – $320K • Offers Equity Zone B • OTE $210K – $290K • Offers Equity Zone C • OTE $210K – $290K • Offers Equity Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "gtm"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-solution-consulting-manager-175336",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-27500474bbbd",
-    "title": "Information Security Engineer - Application Security",
-    "company": "Camunda",
-    "location": "Remote",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences. Fully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team. Named GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in 2025 Gartner® Magic Quadrant™ for Business Orchestration and Automation Technologies. ranked 3rd in Flexa's 2026 Most Flexible Companies , We’re growing fast and looking for top talent to join our team. If you want meaningful work, visible impact and put something genuinely rare on your CV, keep reading. About the Role: Hi there! We're hiring an Information Security Engineer with a focus on Application Security to join our Information Security team at Camunda. We are a team that takes security seriously without making it feel like a locked door. We work in a transparent, straightforward way, and we care about doing the work right rather than just checking a compliance box. You will work side by side with our R&amp;D engineers: reviewing designs, threat modeling new features, digging into code and helping teams make good, risk-based decisions about the vulnerabilities that come in. You'll also help build the internal tools that make this work scale, including our CVE registry and the LLM-assisted workflows we use to analyse code and triage findings. Camunda is an AI-first company, and InfoSec is no exception: AI agents are part of how we review code, assess vulnerabilities, and build our tools. You will help shape how that works. This is a hands-on role for someone who already has solid AppSec foundations and wants to grow. We are a generalist team, so you will also take part in our on-call rotation and incident response, and get exposure to other areas of security. But most of your time will be spent with engineers and building and maintaining internal tools and processes. What You Will Do Vulnerability management : triage findings from SCA, container and code scanning, external reports and internal security testing; assess whether Camunda is actually affected; agree fix / mitigate / accept with engineering and follow through to release. Threat modeling and security reviews : run threat modeling sessions and design reviews with R&amp;D teams for new features and architecture changes, and turn the results into concrete, prioritised actions. Code analysis with LLMs : use and improve LLM-assisted tooling (agents, prompts, reusable skills) to review code, validate findings and reproduce issues, while applying your own judgement to know when the model is wrong. Build internal security tooling : contribute to the CVE registry and related automation that connects scanners, engineering teams, and customer communication. Much of it is built on Camunda itself. Help engineers do the secure thing by default : answer questions, review pull requests, improve guidelines and occasionally run a session or workshop. On-call and incident response : share the InfoSec on-call rotation with the other engineers and help investigate and resolve security incidents. Support the wider team : help write security advisories for our customers, answer customer security questions and support audits. What You Will Bring to the Role Around 3+ years in security or software engineering , with at least 2 of them working on application or product security (AppSec, product security, pentesting, or a security-focused developer role all count). Experience at a SaaS or software product company , working closely with engineering teams that ship often through modern CI/CD and cloud environments. Hands-on vulnerability triage : you've worked with tools like Snyk, Trivy, Semgrep, CodeQL or similar, can tell a real issue from a false positive, and can explain how exploitable something actually is in context (CVSS, exploitability, configuration). Threat modeling and design review experience (e.g. STRIDE) on real systems, ideally web apps, APIs, or distributed services. You read and write code. You're comfortable reading Java (Camunda is built on it) well enough to follow a data flow and spot a security bug. You can write scripts and small tools and contribute to an existing codebase with review. You build with AI, not just chat with it. You use AI coding agents (Claude Code, Cursor, Copilot or similar) in your daily work to write tools, analyse code or automate tasks. And you know their output still needs a second look, especially when it comes to security. Clear, friendly communication with engineers. You see yourself as an enabler, not a gatekeeper, and you can explain risk to people who aren't security specialists. Nice to haves Some Python and/or JavaScript experience, or experience building internal tools. Willingness to learn and use Camunda, since we build a lot of our own security automation on it. Prior BPMN / workflow experience is a plus. Experience responding to security incidents or being part of an on-call rotation. Exposure to security advisories, CVE disclosure or bug bounty programmes. Knowledge of AI/LLM security risks (OWASP Top 10 for LLMs / agentic apps, prompt injection, tool abuse). Experience securing Kubernetes or container-based workloads, or open-source / B2B software. This role is an existing vacancy #LI-SG1 #LI-Remote #C1 #USEAST What We Have to Offer: Compensation We offer competitive, fair, and transparent compensation. Salary ranges are location-based, with Standard and Major markets (global tech hubs) reflecting local competition. The Annual Total Target Cash (base salary + 100% variable target, where applicable) shown below spans from the minimum in a Standard market to the maximum in a Major market. Final offers depend on skills , experience , and location , and we typically hire in the first half of the range to allow room for growth: United States: $119,900.00 to $193,200.00 United Kingdom: £75,300.00 to £123,800.00 Singapore: S$148,900.00 to S$223,300.00 If you’re based elsewhere, you’ll be hired via Remote.com (our global employer partner), and your Talent Acquisition Partner will provide a personalized Total Rewards Calculator after your first interview. Equity: We also offer equity (where applicable) through our Virtual Stock Option Plan (VSOP) . Benefits &amp; Perks We invest in your wellbeing, growth, and ability to connect, along with perks that support you no matter where you’re based. Our benefits are globally designed and locally delivered where applicable. Remote &amp; Flexible: Work from anywhere with the setup that suits you, home office budget, co-working space support, and flexible time off to recharge when you need it. In Person Connection: We invest in meaningful face time through our Annual Kickoff (Vienna in 2025, Madrid in 2026!), team offsites, and Camundi Connection Budgets , including contributing to meetups while travelling,, and local gatherings with fellow Camundi. Health &amp; Wellbeing: Access locally tailored healthcare, Modern Health for global mental wellbeing, and our Live Well Lifestyle Spending Account (LSA), a flexible, global benefit that puts you in control of your whole life, not just work, from: staying active, to caring for family, exploring personal passions, meaningful experiences, and investing in your financial wellbeing. The Live Well program launches in 2026 and scales to €1,000 annually from 2027 . Financial Security: Retirement and pension plans (often with company contributions), plus life and disability insurance where relevant. Professional Growth: Up to $/€/£1,000 per year for self-driven learning: courses, certifications, books, you decide! AI in our hiring process : Camunda may use AI tools to aid the screening of applications and during the interview process. You can learn more here ”Everyone is welcome at Camunda” — it’s a celebrated component of our culture. We strive to create an inclusive environment that empowers our people. At Camunda, we honour diverse cultures and backgrounds and are proud to be an equal opportunity employer. All qualified applicants will receive consideration without regard to gender, race, ethnicity, religion, belief, sexual orientation, age, disability or any other protected characteristics under applicable law. We are looking forward to your application! Come join us and be part of Camunda’s incredible journey: Make an impact at a pivotal moment in our story! Please be aware that scammers may impersonate Camunda by reaching out about job opportunities. Camunda will only contact candidates from an email address ending in @ camunda.com or @ talent.camunda.com . We will never ask candidates for bank account details, checks, payment, or other sensitive financial information as part of our hiring process. If you receive a suspicious message, please do not respond, click any links, or share personal information. Note for recruiting and placement agencies: Camunda does not accept unsolicited agency resumes. Please do not forward resumes to our careers site, employees, or any other Camunda contact unless we have specifically engaged your firm for that search. Camunda will not pay fees related to unsolicited resumes. For information about how your personal data is processed, please refer to Camunda’s Applicant Privacy Policy . We note that phone numbers and SMS opt-in data are not shared, sold, or rented to third parties or affiliates for marketing or promotional purposes. By opting in to SMS use, please be aware that: Text message frequency may vary; Standard text message and data rates may apply; and By opting in, you will be enrolled directly in ongoing recruiting text messages from Camunda. To opt-out, simply select 'No' when prompted during your application. You can also change your preferences at any time by contacting ----- style=\"min-height:1.5em\"> Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "products"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-information-security-engineer-application-security-60610",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-b5b8d9f8fa6b",
-    "title": "Product Builder",
-    "company": "Camunda",
-    "location": "Remote",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences. Fully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team. Named GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in 2025 Gartner® Magic Quadrant™ for Business Orchestration and Automation Technologies. ranked 3rd in Flexa's 2026 Most Flexible Companies , We’re growing fast and looking for top talent to join our team. If you want meaningful work, visible impact and put something genuinely rare on your CV, keep reading. About the role: Curious about the kind of challenges you'll work on at Camunda? Watch this quick 30-minute talk from our engineers to learn more about the new Camunda Exporter and how we’re solving complex problems at scale What You’ll Be Doing: We are looking for a Product Builder to join the IDP &amp; RPA pod. You will take real problems from customers, decide what is worth solving, and build and ship the solution yourself, using AI tools to get from idea to production quickly without lowering the bar. Product Building is how Camunda's Experience organization builds the applications people use on top of Camunda 8, such as Hub, Operate, and ProcessOS. Small pods of builders own a product area from customer problem to shipped change, with no hand-offs between product management, design, and engineering. We are setting this model up now, so you will help shape how it works. The IDP &amp; RPA pod builds how Camunda processes work with documents and legacy applications. With intelligent document processing (IDP), customers create extraction and classification templates in Camunda Hub and publish them so a process can use AI to turn invoices and other documents into structured data. With robotic process automation (RPA), customers integrate legacy applications that have no APIs, using Robot Framework scripts on a standalone RPA worker. The hard problems come with putting LLMs into customer processes: extraction quality, model and prompt choices, testing and trust, and working for AI agents as well as for people. What You Will Do Help shape product direction for IDP &amp; RPA by combining customer input, usage data, and field feedback into clear priorities. Partner with the other builders and product strategy to turn problems into shipped features, using short written proposals and prototypes to align early. Make judgment calls with incomplete information within your scope and own the outcome. Communicate trade-offs and decisions clearly to stakeholders who don't live in the details the way you do. Use AI tools across the whole loop, from specs to prototypes to production-ready code, and hold a high bar for what you ship by reviewing and improving the output rather than accepting it. Build, test, and ship improvements to the IDP &amp; RPA experience, reading errors and tracing issues far enough to give your pod useful context. Talk to customers and to support and customer success colleagues about how IDP is used and where it breaks, and turn what you learn into decisions about what to build next. Pick up customer incidents and trace them across Hub, the connectors, and the deployed process of the customer. Track what you ship against real outcomes and adjust when the data tells you to. What You Bring: Ability and/or willingness to use our product This role is an existing vacancy #LI-SG1 #LI-Remote #USEAST #C1 What We Have to Offer: Compensation We offer competitive, fair, and transparent compensation. Salary ranges are location-based, with Standard and Major markets (global tech hubs) reflecting local competition. The Annual Total Target Cash (base salary + 100% variable target, where applicable) shown below spans from the minimum in a Standard market to the maximum in a Major market. Final offers depend on skills , experience , and location , and we typically hire in the first half of the range to allow room for growth: United States: $119,900.00 to $193,200.00 United Kingdom: £75,300.00 to £123,800.00 Singapore: S$148,900.00 to S$223,300.00Singapore: Canada: C$127,300.00 to C$209,300.00 If you’re based elsewhere, you’ll be hired via Remote.com (our global employer partner), and your Talent Acquisition Partner will provide a personalized Total Rewards Calculator after your first interview. Equity: We also offer equity (where applicable) through our Virtual Stock Option Plan (VSOP) . Benefits &amp; Perks We invest in your wellbeing, growth, and ability to connect, along with perks that support you no matter where you’re based. Our benefits are globally designed and locally delivered where applicable. Remote &amp; Flexible: Work from anywhere with the setup that suits you, home office budget, co-working space support, and flexible time off to recharge when you need it. In Person Connection: We invest in meaningful face time through our Annual Kickoff (Vienna in 2025, Madrid in 2026!), team offsites, and Camundi Connection Budgets , including contributing to meetups while travelling,, and local gatherings with fellow Camundi. Health &amp; Wellbeing: Access locally tailored healthcare, Modern Health for global mental wellbeing, and our Live Well Lifestyle Spending Account (LSA), a flexible, global benefit that puts you in control of your whole life, not just work, from: staying active, to caring for family, exploring personal passions, meaningful experiences, and investing in your financial wellbeing. The Live Well program launches in 2026 and scales to €1,000 annually from 2027 . Financial Security: Retirement and pension plans (often with company contributions), plus life and disability insurance where relevant. Professional Growth: Up to $/€/£1,000 per year for self-driven learning: courses, certifications, books, you decide! AI in our hiring process : Camunda may use AI tools to aid the screening of applications and during the interview process. You can learn more here ”Everyone is welcome at Camunda” — it’s a celebrated component of our culture. We strive to create an inclusive environment that empowers our people. At Camunda, we honour diverse cultures and backgrounds and are proud to be an equal opportunity employer. All qualified applicants will receive consideration without regard to gender, race, ethnicity, religion, belief, sexual orientation, age, disability or any other protected characteristics under applicable law. We are looking forward to your application! Come join us and be part of Camunda’s incredible journey: Make an impact at a pivotal moment in our story! Please be aware that scammers may impersonate Camunda by reaching out about job opportunities. Camunda will only contact candidates from an email address ending in @ camunda.com or @ talent.camunda.com . We will never ask candidates for bank account details, checks, payment, or other sensitive financial information as part of our hiring process. If you receive a suspicious message, please do not respond, click any links, or share personal information. Note for recruiting and placement agencies: Camunda does not accept unsolicited agency resumes. Please do not forward resumes to our careers site, employees, or any other Camunda contact unless we have specifically engaged your firm for that search. Camunda will not pay fees related to unsolicited resumes. For information about how your personal data is processed, please refer to Camunda’s Applicant Privacy Policy . We note that phone numbers and SMS opt-in data are not shared, sold, or rented to third parties or affiliates for marketing or promotional purposes. By opting in to SMS use, please be aware that: Text message frequency may vary; Standard text message and data rates may apply; and By opting in, you will be enrolled directly in ongoing recruiting text messages from Camunda. To opt-out, simply select 'No' when prompted during your application. You can also change your preferences at any time by contacting ----- style=\"min-height:1.5em\"> Find Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "products"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-product-builder-367497",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-c680ae12438e",
-    "title": "Senior Clinical Research Associate",
-    "company": "Precisionmedicinegroup",
-    "location": "Remote",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "&lt;p&gt;At Precision for Medicine, we are always looking to connect with exceptional talents, and we are currently seeking &lt;strong&gt;Senior Clinical Research Associates&lt;/strong&gt; in &lt;strong&gt;Poland, Hungary, United Kingdom, France and Germany&lt;/strong&gt; to support a dedicated &lt;strong&gt;FSP partnership&lt;/strong&gt;, working closely with a strategic sponsor in a highly collaborative and quality-focused environment.&amp;nbsp;&lt;/p&gt; &lt;p&gt;This evergreen posting is part of our ongoing talent pipeline strategy and enables interested candidates to be considered for future opportunities aligned with upcoming project requirements. While there may not be an immediate opening, candidates whose experience matches our anticipated needs will be considered for future opportunities as they arise.&lt;/p&gt; &lt;p&gt;This position can be offered fully home-based within Germany.&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;About you:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;You are calm, thoughtful, and responsive when things don’t go as planned.&lt;/li&gt; &lt;li&gt;You are well-prepared, whether it be for an investigator meeting, site visit or project team update, always staying two steps ahead of the game.&lt;/li&gt; &lt;li&gt;You find quick and creative ways of overcoming difficulties.&lt;/li&gt; &lt;li&gt;You have an impeccable eye for detail.&lt;/li&gt; &lt;li&gt;You identify potential study risks and propose solutions on how to mitigate them.&lt;/li&gt; &lt;li&gt;You take responsibility in the quality and outcomes of your work.&lt;/li&gt; &lt;li&gt;You are adept at handling conflict by using tried and true resolution strategies.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;How we will keep you busy and support your growth:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;You will monitor and own the progress of clinical studies at investigative sites and ensure that clinical studies are conducted, recorded, and reported per protocol, SOPs, ICH-GCP, and all applicable regulations and standards. You will coordinate all necessary activities required to set up and monitor a study (i.e., identify investigators; helping prepare regulatory submissions, conducting pre-study and initiation visits, etc.).&lt;/p&gt; &lt;p&gt;Senior CRAs handle appropriately sized clinical trials, and support clinical study teams with trials that are larger in scope. You will also have the opportunity to train and mentor junior staff members. You will interact directly with clients, initiate payments, and participate in proposal activities, including development and client presentations.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Qualifications:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;u&gt;Minimum Required&lt;/u&gt;:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;4-year college degree or equivalent experience&lt;/li&gt; &lt;li&gt;Holder of CRA certificate&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;u&gt;Other Required&lt;/u&gt;:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Minimum 5 years of CRA/SCRA&lt;/strong&gt; experience within a CRO, pharmaceutical, biotechnology, or medical device environment&lt;/li&gt; &lt;li&gt;Experience monitoring clinical trials across a variety of therapeutic areas.&lt;/li&gt; &lt;li&gt;Availability for domestic travel including overnight stays, which may constitute up to approximately 50-60% travel commitment (international travel may be required for some senior level positions)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Fluency in English and the local language&lt;/strong&gt; is required&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Additional language(s) will be considered an asset &lt;/strong&gt;&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;u&gt;Preferred&lt;/u&gt;:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Graduate or postgraduate degree with a concentration in a scientific or healthcare discipline&lt;/li&gt; &lt;li&gt;Study start up activities experience&lt;/li&gt; &lt;li&gt;For Senior CRAs, understanding of financial management&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;Why Precision for Medicine?&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;At Precision for Medicine, we combine the agility and collaboration of a specialized CRO with the scientific expertise needed to support innovative clinical development programmes. Our employees are empowered to make an impact, build meaningful client relationships, and grow their careers in an environment that values quality, accountability, and professional development.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Please note:&lt;/strong&gt; This is an evergreen opportunity intended to build our network of experienced clinical research professionals for future project requirements. Hiring decisions and timelines will be dependent upon business needs and upcoming study opportunities.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Please, apply in English.&amp;nbsp;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;#LI-EK1 #LI-Remote&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;hr&gt; &lt;p&gt;Any data provided as a part of this application will be stored in accordance with our&amp;nbsp;&lt;a href=&quot;https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.precisionmedicinegrp.com%2Fprivacy-policy%2F&amp;amp;data=05%7C01%7Czeta.larcon%40precisionmedicinegrp.com%7Cb58fe8b0c3ea4dd2e79d08db5bd09a25%7Cb71ff3f628164ca8a9b938f820f91ad1%7C0%7C0%7C638204723732367131%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;amp;sdata=9DgboiHTFPrNYVhdKhyfdwVyNYwUvZbP%2FroLdWIIfxw%3D&amp;amp;reserved=0&quot;&gt;Privacy Policy.&lt;/a&gt;&amp;nbsp;For CA applicants, please also refer to our&amp;nbsp;&lt;a href=&quot;https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.precisionmedicinegrp.com%2Fca-applicants-privacy-notice%2F&amp;amp;data=05%7C01%7Czeta.larcon%40precisionmedicinegrp.com%7Cb58fe8b0c3ea4dd2e79d08db5bd09a25%7Cb71ff3f628164ca8a9b938f820f91ad1%7C0%7C0%7C638204723732367131%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;amp;sdata=tfAqqMZsG%2B11IchL45HFFVbfECCkYqQpNr0PQxrMFJU%3D&amp;amp;reserved=0&quot;&gt;CA Privacy Notice&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;Precision Medicine Group is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, age, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status or other characteristics protected by law.&lt;/p&gt; &lt;p&gt;If you are an individual with a disability and require a reasonable accommodation to complete any part of the application process or are limited in the ability or unable to access or use this online application process and need an alternative method for applying, you may contact Precision Medicine Group at &lt;a ---------- &lt;p&gt;&lt;span data-teams=&quot;true&quot;&gt;&lt;strong&gt;Recruitment Fraud Warning: &lt;/strong&gt;Please be aware that fraudulent individuals and websites may impersonate Precision Medicine Group or its affiliates and attempt to obtain personal, financial, or banking information through fake job postings or employment offers. Precision Medicine Group will never request payment, banking details, or other sensitive financial information as part of the recruitment process. If you believe you have been targeted by a recruitment scam, we encourage you to report the incident to your local law enforcement authorities, consumer protection agency, or relevant cybercrime reporting organization in your country. Please also notify us at &lt;a id=&quot;menur2oq&quot; class=&quot;fui-Link ___1q1shib f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 f1o700av f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn&quot; ----- ----- so we can investigate and take appropriate action.&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;span data-teams=&quot;true&quot;&gt;&lt;strong&gt;&lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;Candidates must be legally authorized to work in the country of employment without employer sponsorship.&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt; Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "clinical solutions"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/precisionmedicinegroup/remote-senior-clinical-research-associate-193802",
-    "date_posted": null
-  },
-  {
-    "id": "arbeitnow-245b7f8a5ab4",
-    "title": "Account Executive DACH",
-    "company": "Aikido Security",
-    "location": "Remote job",
-    "remote": true,
-    "location_restriction": null,
-    "salary": null,
-    "description": "🌍 We’re building self-securing software. The world is changing; AI has made finding vulnerabilities cheap for attackers and defenders alike. The advantage now goes to whoever fixes fastest. Aikido finds, verifies, fixes and deploys autonomously, so defenders stay ahead and builders get back to building. That’s self-securing software. Security is now an everyone problem. That’s why thousands of organizations, from startups to global enterprises, rely on Aikido. Founded in 2022 by third-time founders, we’ve raised a $370M Series C at a $4B valuation, making us Europe’s most valuable cyber company and one of the fastest-growing in the world. We’re replacing the legacy tools security teams have outgrown, and we’re winning. And we’re just getting started. Join us at the frontier of AI security, take real ownership and build the platform that defines how software gets secured next. We're looking for an all-round salesperson in the DACH region to join us as we enter our next phase of growth. As we rapidly expand, you’ll take on a dynamic, high-impact role and partner on key commercial initiatives across the region. Responsibilities Manage sales opportunities Follow up on inbound leads Outbound and prospect Help with, and execute growth initiatives Medior/Senior profile familiar with dev / security industry&nbsp; Experience selling in DACH region Experience with CRM, outbounding, prospecting, sequences, (cold) calling, ... Very tech-savvy Hungry and 'get stuff done' mentality Self-starter and independent What you can expect Short decision lines. Big ownership. Shape the projects that matter and ship fast. Grow as fast as we do. Take on more, own more, and carve out your own path. Top-tier tech pay and equity. High trust, strong values, zero corporate BS. Flexibility in working hours. A company that sticks to its values in an open and informal atmosphere. We hire for talent, drive, and potential. Everything else is noise. Find more English Speaking Jobs in Germany on Arbeitnow",
-    "required_skills": [
-      "sales",
-      "remote"
-    ],
-    "requirements": [],
-    "source": "Arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/aikido-security/remote-account-executive-dach-munich-98880",
     "date_posted": null
   }
 ]
